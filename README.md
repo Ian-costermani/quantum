@@ -96,14 +96,6 @@ estrategia 2: Para esta etapa, utilizou-se um Jupyter Notebook com a biblioteca 
 #### 3.3. Etapa 3: Leitura de Campos Específicos
 
 *   **Estratégias de Extração:**
-    *   A extração de campos específicos pode envolver diferentes estratégias dependendo da natureza e dificuldade do campo [3, 7].
-    *   **Campos Fáceis:** Para campos como "nome do fundo" ou "forma de condomínio" [15], a estratégia pode envolver a busca por palavras-chave específicas ou frases que geralmente precedem ou contêm essa informação. Expressões regulares podem ser eficazes aqui.
-    *   **Campos Médios:** A extração do "objetivo" ou informações sobre a "gestão" [16, 17] pode exigir uma análise mais contextual do texto. Podem ser utilizadas técnicas de PLN para identificar a definição do objetivo ou para encontrar a razão social e o CNPJ da instituição gestora.
-    *   **Campos Difíceis:** A extração dos "prazos de liquidez" [17-21] apresenta um desafio maior devido aos formatos específicos ("D+X", "D+X du") e às diferentes formas como essas informações podem ser expressas no texto. A estratégia aqui pode envolver uma combinação de busca por palavras-chave ("resgate", "aplicação", "dias úteis", "dias corridos"), análise da estrutura das frases e a aplicação de lógica para formatar a saída corretamente. Em casos de informações relativas a "x dias úteis/corridos da aplicação/resgate", pode ser necessário identificar o número de dias do evento principal (aplicação ou resgate) e somá-lo ao valor informado [14, 19].
-    *   A API do GPT [3] pode ser uma ferramenta poderosa para extrair esses campos, especialmente os mais complexos, fornecendo instruções claras sobre o campo a ser extraído e o formato esperado.
-*   **Associação a Partes do Documento:**
-    *   É crucial associar os campos extraídos à parte específica do documento onde foram encontrados (regulamento, anexo ou apêndice) [7, 8]. Isso pode ser feito mantendo o contexto da seção durante o processo de leitura e extração.
-*   **Formato de Saída:**
-    *   O resultado final é um JSON que incorpora as informações das etapas anteriores e adiciona os campos extraídos com seus respectivos valores, seguindo as chaves JSON e formatos especificados [8-12]. Para campos compostos como "performance" ou "prazos_liquidez", a estrutura JSON aninhada é utilizada para representar os subcampos [12, 17].
-
-Lembre-se que a eficiência e o custo da solução também são critérios de avaliação [3]. Portanto, a escolha das ferramentas e estratégias deve levar em consideração esses fatores. A documentação detalhada do código no pen drive de 32GB fornecerá informações mais precisas sobre as estratégias específicas implementadas pela equipe [13, 14].
+    *   A extração de campos específicos pode envolver diferentes estratégias dependendo da natureza e dificuldade do campo, utilizando estratégias envolvendo LLMs e algoritmos de NLP.
+    *   Utilizando a API da OpenAI, com um prompt e inputs adequados, seria possível encontrar estratégias para completar as demais informadas buscadas.
+    *   Entretanto, o custo é uma questão que deve ser levada em conta. Logo, passar todo o conteúdo de um PDF para buscar essas informações é inviável. O ideal seria, então, encontrarmos trechos do PDF que estariam relacionados ao tópico a ser preenchido para cada parte.
