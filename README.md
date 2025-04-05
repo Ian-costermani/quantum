@@ -36,6 +36,7 @@ Antes de executar o projeto, certifique-se de ter o Python instalado em seu ambi
     python etapa2.py <arquivo_saida_etapa1.json>
     python etapa3.py <arquivo_saida_etapa2.json>
     ```
+3. Caso o arquivo seja um Jupyter Notebook, como "etapa2_estrategia2.ipynb", basta executar para rodar todas as células. Isso é devidamente importante, pois algumas funções dependem de outras funções auxiliares.
 
 ### 3. Estratégias Detalhadas por Etapa do Projeto
 
