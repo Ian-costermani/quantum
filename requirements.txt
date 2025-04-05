@@ -1,4 +1,5 @@
-pdfplumber
 gensim
 nltk
+openai
+pdfplumber
 scikit-learn
