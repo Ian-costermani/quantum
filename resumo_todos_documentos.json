@@ -1,0 +1,129 @@
+[
+  {
+    "arquivo": "R53273245000159.pdf",
+    "segmentos": {
+      "regulamento": {
+        "pagina_inicio": 1,
+        "pagina_fim": 42,
+        "titulo_parte": "REGULAMENTO",
+        "topicos": [
+          "fundo",
+          "classe",
+          "direitos",
+          "cotistas",
+          "creditórios"
+        ]
+      },
+      "anexos": [
+        {
+          "pagina_inicio": 43,
+          "pagina_fim": 69,
+          "titulo_parte": "ANEXO I",
+          "topicos": [
+            "classe",
+            "direitos",
+            "creditórios",
+            "cotistas",
+            "cotas"
+          ]
+        },
+        {
+          "pagina_inicio": 70,
+          "pagina_fim": 73,
+          "titulo_parte": "ANEXO II",
+          "topicos": [
+            "completar",
+            "cotas",
+            "emissão",
+            "regulamento",
+            "fundo"
+          ]
+        }
+      ],
+      "apendices": []
+    }
+  },
+  {
+    "arquivo": "R46521568000159.pdf",
+    "segmentos": {
+      "regulamento": {
+        "pagina_inicio": 1,
+        "pagina_fim": 23,
+        "titulo_parte": "ATA DA ASSEMBLEIA GERAL DE COTISTAS DO REAL INVESTOR CRÉDITO ESTRUTURADO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO",
+        "topicos": [
+          "fundo",
+          "investimento",
+          "fundos",
+          "cotas",
+          "crédito"
+        ]
+      },
+      "anexos": [],
+      "apendices": []
+    }
+  },
+  {
+    "arquivo": "R52348734000160.pdf",
+    "segmentos": {
+      "regulamento": {
+        "pagina_inicio": 1,
+        "pagina_fim": 21,
+        "titulo_parte": "PARTE GERAL DO REGULAMENTO DO VINCI PORTFOLIO CREDITO III FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
+        "topicos": [
+          "fundo",
+          "classe",
+          "cvm",
+          "cotas",
+          "administradora"
+        ]
+      },
+      "anexos": [
+        {
+          "pagina_inicio": 22,
+          "pagina_fim": 42,
+          "titulo_parte": "ANEXO – CLASSE ÚNICA DE COTAS DO",
+          "topicos": [
+            "cotas",
+            "classe",
+            "serviços",
+            "investidas",
+            "ativos"
+          ]
+        }
+      ],
+      "apendices": []
+    }
+  },
+  {
+    "arquivo": "R52740729000106.pdf",
+    "segmentos": {
+      "regulamento": {
+        "pagina_inicio": 1,
+        "pagina_fim": 7,
+        "titulo_parte": "INSTRUMENTO PARTICULAR DE DELIBERAÇÃO CONJUNTA DE CONSTITUIÇÃO DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO",
+        "topicos": [
+          "fundo",
+          "cotas",
+          "investimento",
+          "serviços",
+          "classe"
+        ]
+      },
+      "anexos": [
+        {
+          "pagina_inicio": 8,
+          "pagina_fim": 14,
+          "titulo_parte": "ANEXO I",
+          "topicos": [
+            "cotas",
+            "classe",
+            "investimento",
+            "cotistas",
+            "limites"
+          ]
+        }
+      ],
+      "apendices": []
+    }
+  }
+]
