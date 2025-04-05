@@ -65,7 +65,7 @@ estrategia 2: Para esta etapa, utilizou-se um Jupyter Notebook com a biblioteca 
 #### 3.2. Etapa 2: Identificação de Assuntos/Tópicos
 
 *   **Análise de Conteúdo:**
-    *   Para identificar os principais assuntos/tópicos, podem ter sido utilizadas técnicas de Processamento de Linguagem Natural (PLN).
+    *   Para identificar os principais assuntos/tópicos, podem ter sido utilizadas técnicas de NLP.
     *   Uma estratégia pode envolver a tokenização do texto de cada parte, a remoção de stopwords (palavras comuns sem muito significado) e a contagem da frequência das palavras restantes. Os termos mais frequentes poderiam ser considerados como tópicos principais.
     *   Modelos de Machine Learning para análise de texto, como a identificação de entidades nomeadas ou a aplicação de algoritmos de agrupamento (clustering) de palavras, também poderiam ter sido utilizados (embora não explicitamente listados em `requirements.txt`, outras ferramentas são permitidas).
     *   A seleção dos 5 principais tópicos pode ser baseada na frequência dos termos ou na relevância identificada por modelos de PLN.
@@ -74,26 +74,25 @@ estrategia 2: Para esta etapa, utilizou-se um Jupyter Notebook com a biblioteca 
     ---
     #### Etapa 2: Identificação de Assuntos/Tópicos (Estratégia 1)
 
-    Nesta etapa, o conteúdo textual extraído e segmentado na Etapa 1 foi analisado utilizando técnicas de Processamento de Linguagem Natural (PLN):
+    Nesta etapa, o conteúdo textual extraído e segmentado na Etapa 1 foi analisado utilizando técnicas de NLP:
 
     - **Tokenização e TF-IDF:** Para identificar as palavras mais relevantes em cada segmento, utilizou-se a técnica TF-IDF (`TfidfVectorizer`) com a remoção de stopwords em português, obtidas através do pacote `nltk`.
-
+      
+    - **Latent Dirichlet Allocation:** Identificar tópicos e palavras relevantes de cada trecho é uma estratégia. Para o teste foi utilizada a biblioteca gensim.
+ 
     - **Redução de Dimensionalidade:** Com a aplicação de `TruncatedSVD`, foi possível reduzir a dimensionalidade dos dados textuais, destacando assim os tópicos mais relevantes para cada parte do documento.
 
     - **Seleção dos tópicos principais:** Para cada segmento (regulamento, anexos, apêndices), foram extraídas automaticamente as 5 palavras mais significativas que representam os principais tópicos ou assuntos tratados na parte analisada.
 
-    - **Saída estruturada:** O resultado dessa análise foi incorporado ao JSON produzido na Etapa 1, formando uma saída final estruturada, que incluiu a identificação dos tópicos mais relevantes para cada parte do documento, facilitando a etapa seguinte de leitura de campos específicos. **Entretanto, a saída não está 100% correta, visto que a segmentação de cada parte é feita com base na presença de um título, em maíusculo, onde nem sempre é o caso nesses documentos. 
+    - **Saída estruturada:** O resultado dessa análise foi incorporado ao JSON produzido na Etapa 1, formando uma saída final estruturada, que incluiu a identificação dos tópicos mais relevantes para cada parte do documento, facilitando a etapa seguinte de leitura de campos específicos.
+ 
+  
+    - **Entretanto, com a estratégia adotada, a saída não está 100% correta, visto que a segmentação de cada parte é feita com base na presença de um título, em maíusculo, onde nem sempre é o caso nesses documentos. 
 
 
 #### 3.3. Etapa 3: Leitura de Campos Específicos
 
 *   **Estratégias de Extração:**
-    *   A extração de campos específicos pode envolver diferentes estratégias dependendo da natureza e dificuldade do campo.
-    *   **Campos Fáceis:** Para campos como "nome do fundo" ou "forma de condomínio", a estratégia pode envolver a busca por palavras-chave específicas ou frases que geralmente precedem ou contêm essa informação. Expressões regulares podem ser eficazes aqui.
-    *   **Campos Médios:** A extração do "objetivo" ou informações sobre a "gestão" pode exigir uma análise mais contextual do texto. Podem ser utilizadas técnicas de PLN para identificar a definição do objetivo ou para encontrar a razão social e o CNPJ da instituição gestora.
-    *   **Campos Difíceis:** A extração dos "prazos de liquidez" apresenta um desafio maior devido aos formatos específicos ("D+X", "D+X du") e às diferentes formas como essas informações podem ser expressas no texto. A estratégia aqui pode envolver uma combinação de busca por palavras-chave ("resgate", "aplicação", "dias úteis", "dias corridos"), análise da estrutura das frases e a aplicação de lógica para formatar a saída corretamente. Em casos de informações relativas a "x dias úteis/corridos da aplicação/resgate", pode ser necessário identificar o número de dias do evento principal (aplicação ou resgate) e somá-lo ao valor informado.
-    *   A API do GPT pode ser uma ferramenta poderosa para extrair esses campos, especialmente os mais complexos, fornecendo instruções claras sobre o campo a ser extraído e o formato esperado.
-*   **Associação a Partes do Documento:**
-    *   É crucial associar os campos extraídos à parte específica do documento onde foram encontrados (regulamento, anexo ou apêndice). Isso pode ser feito mantendo o contexto da seção durante o processo de leitura e extração.
-*   **Formato de Saída:**
-    *   O resultado final é um JSON que incorpora as informações das etapas anteriores e adiciona os campos extraídos com seus respectivos valores, seguindo as chaves JSON e formatos especificados. Para campos compostos como "performance" ou "prazos_liquidez", a estrutura JSON aninhada é utilizada para representar os subcampos.
+    *   A extração de campos específicos pode envolver diferentes estratégias dependendo da natureza e dificuldade do campo, utilizando estratégias envolvendo LLMs e algoritmos de NLP.
+    *   Utilizando a API da OpenAI, com um prompt e inputs adequados, seria possível encontrar estratégias para completar as demais informadas buscadas.
+    *   Entretanto, o custo é uma questão que deve ser levada em conta. Logo, passar todo o conteúdo de um PDF para buscar essas informações é inviável. O ideal seria, então, encontrarmos trechos do PDF que estariam relacionados ao tópico a ser preenchido para cada parte.
