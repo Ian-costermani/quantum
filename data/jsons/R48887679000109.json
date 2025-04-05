@@ -1,0 +1,20 @@
+{
+  "regulamento": {
+    "pagina_inicio": 1,
+    "pagina_fim": 78,
+    "titulo_parte": "REGULAMENTO"
+  },
+  "anexos": [
+    {
+      "pagina_inicio": 79,
+      "pagina_fim": 80,
+      "titulo_parte": "ANEXO I - ATIVOS EXCLUÍDOS"
+    },
+    {
+      "pagina_inicio": 81,
+      "pagina_fim": 81,
+      "titulo_parte": "ANEXO II - PARÂMETROS PARA A VERIFICAÇÃO DO LASTRO POR AMOSTRAGEM"
+    }
+  ],
+  "apendices": []
+}

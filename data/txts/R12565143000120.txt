@@ -1,0 +1,1001 @@
+[PAGINA 1]
+REGULAMENTO DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA
+CNPJ: 12.565.143/0001-20
+(“FUNDO”)
+Capítulo I. Da Interpretação da Estrutura do FUNDO
+Artigo 1º. ESTE FUNDO É REGIDO PELA RESOLUÇÃO CVM 175, DE 23 DE DEZEMBRO DE 2022, EM CONJUNTO
+COM O RESPECTIVO ANEXO NORMATIVO II E ALTERAÇÕES POSTERIORES (“Resolução”), SEM PREJUÍZO
+DAS DEMAIS NORMAS E DIRETRIZES REGULATÓRIAS E DA AUTORREGULAÇÃO, CONFORME APLICÁVEL.
+PARA PERMITIR UMA TOTAL COMPREENSÃO DAS CARACTERÍSTICAS, OBJETIVOS E RISCOS
+RELACIONADOS AO INVESTIMENTO EM COTAS DO FUNDO, ESTE REGULAMENTO DEVE SER LIDO E
+INTERPRETADO EM CONJUNTO COM SEUS ANEXOS, APÊNDICES, SUPLEMENTOS E LÂMINAS DE
+INFORMAÇÕES BÁSICAS, SE HOUVER (disponível em https://servicosfinanceiros.bnymellon.com/).
+Capítulo II. Da Definição da Estrutura
+Artigo 2º. Este Regulamento dispõe sobre informações gerais do FUNDO e comuns às suas classes, doravante
+denominadas individualmente “CLASSE” e no plural, “CLASSES”.
+Parágrafo Primeiro - Cada Anexo que integra o presente Regulamento dispõe sobre informações específicas de cada
+CLASSE, e comuns às suas subclasses, doravante denominadas individualmente “SUBCLASSE” e no plural,
+“SUBCLASSES”, quando houver.
+Parágrafo Segundo - O Apêndice que integra o Anexo dispõe sobre informações específicas de cada SUBCLASSE,
+quando houver.
+Parágrafo Terceiro - O Suplemento que integra o Apêndice dispõe sobre informações específicas de cada SÉRIE das
+SUBCLASSES, quando houver, doravante denominadas individualmente “SÉRIE” e no plural, “SÉRIES”.
+Parágrafo Quarto - Considerando que o FUNDO poderá ter diferentes CLASSES no futuro, bem como SUBCLASSES
+e SÉRIES de cotas, observados os termos e condições da Resolução, na interpretação deste Regulamento, termos
+como “CLASSE”, “Anexo”, “SUBCLASSE”, “Apêndice”, “SÉRIE” e “Suplemento”, quando no plural, em conjunto com
+outros termos indicativos de multiplicidade de CLASSES, SUBCLASSES e/ou SÉRIES, devem ser interpretados no
+singular enquanto não houver diferentes CLASSES, SUBCLASSES e/ou SÉRIES no FUNDO.
+Capítulo III. Do FUNDO
+Artigo 3º. O FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA é uma comunhão de recursos, constituído sob a forma de
+condomínio de natureza especial, de CLASSE única de cotas e com prazo determinado de duração de 4 anos, contados
+a partir de 07 de junho de 2022, contados a partir da primeira integralização de cotas na única classe instituída, destinado
+à aplicação em cotas de FIDC que invistam em ativos financeiros e direitos de crédito, conforme aplicável e disposto em
+cada Anexo.
+Parágrafo Único – O administrador e a gestora (conforme abaixo definidos e, em conjunto, denominados “Prestadores
+de Serviços Essenciais”) poderão, no futuro, de comum acordo e a critério exclusivo destes, observados os termos e
+condições da Resolução, criar novas CLASSES e SUBCLASSES no FUNDO, contanto que não restrinjam os direitos
+atribuídos às CLASSES e SUBCLASSES existentes.
+Este Regulamento é parte integrante da ata da Assembleia Geral de Cotistas do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, que o alterou e consolidou em 26 de dezembro de
+2023.
+Página 1 de 25
+
+[PAGINA 2]
+REGULAMENTO DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA
+CNPJ: 12.565.143/0001-20
+(“FUNDO”)
+Capítulo IV. Dos Prestadores de Serviços Essenciais e Responsabilidades
+Artigo 4º. São Prestadores de Serviços Essenciais do FUNDO:
+I. ADMINISTRADOR: BNY MELLON SERVIÇOS FINANCEIROS DISTRIBUIDORA DE TÍTULOS E VALORES
+MOBILIÁRIOS S.A., com sede na Avenida Presidente Wilson, nº 231, 11º andar, Cidade e Estado do Rio de
+Janeiro, CNPJ nº 02.201.501/0001-61, Ato Declaratório nº 4.620, de 19/12/1997 (“ADMINISTRADOR”).
+SAC: sac@bnymellon.com.br, (21) 3219-2600, (11) 3050-8010 ou 0800 725 3219.
+Ouvidoria: www.bnymellon.com.br ou 0800 021 9512.
+Website: https://servicosfinanceiros.bnymellon.com/.
+II. GESTORA: BNY MELLON SERVIÇOS FINANCEIROS DISTRIBUIDORA DE TÍTULOS E VALORES
+MOBILIÁRIOS S.A., com sede na Avenida Presidente Wilson, nº 231, 11º andar, Cidade e Estado do Rio de
+Janeiro, CNPJ nº 02.201.501/0001-61, Ato Declaratório nº 4.620, de 19/12/1997 (“GESTORA”).
+Website: https://servicosfinanceiros.bnymellon.com/
+Parágrafo Primeiro – Desde 26/09/2016, o ADMINISTRADOR assumiu o exercício da atividade de gestão após a
+renúncia do gestor à época, conforme assembleia realizada em 26/08/2016, e sobretudo porque não houve a indicação
+pelos cotistas em assembleia de um novo gestor. Em 27/04/2021, o ADMINISTRADOR, por sua vez, renunciou ao
+exercício das atividades de gestão e de administração do FUNDO e/ou da CLASSE, e considerando que, após diversas
+assembleias realizadas, não houve a indicação de substitutos pelos cotistas, o ADMINISTRADOR passou a atuar, em
+caráter temporário e excepcional, como ADMINISTRADOR e GESTOR do FUNDO e/ou da CLASSE, limitando-se
+apenas ao gerenciamento dos ativos já existentes na carteira do FUNDO e da CLASSE, sem aquisição de novos
+investimentos e sendo admitida eventual gestão de caixa em ativos financeiros para fazer frente a eventuais despesas,
+de forma a promover as medidas necessárias para a futura liquidação ou transferência do FUNDO e/ou da CLASSE.
+Parágrafo Segundo– Cada Prestador de Serviços Essenciais deverá contratar os demais prestadores de serviços do
+FUNDO (em conjunto com os Prestadores de Serviços Essenciais, denominados “Prestadores de Serviços”), conforme
+atribuído a cada um nos termos da Resolução.
+Parágrafo Terceiro – A responsabilidade de cada Prestador de Serviços perante o FUNDO, CLASSES, SUBCLASSES
+e demais Prestadores de Serviços é individual e limitada, exclusivamente, ao cumprimento dos respectivos deveres
+previstos na Resolução, neste Regulamento, seus Anexos e Apêndices e, ainda, nos demais contratos relacionados ao
+FUNDO, CLASSES e/ou SUBCLASSES firmado com os demais prestadores de serviços, sem solidariedade, devendo
+a responsabilidade de cada Prestador de Serviços ser aferida exclusivamente em relação a tais deveres.
+Parágrafo Quarto – A avaliação da responsabilidade dos Prestadores de Serviços deverá levar sempre em
+consideração os riscos inerentes às aplicações nos mercados de atuação do FUNDO e CLASSES respectivas, bem
+como o fato de que os serviços são prestados em regime de melhores esforços e como obrigação de meio.
+Parágrafo Quarto – Os Prestadores de Serviços não poderão ser responsabilizados por qualquer resultado negativo na
+rentabilidade das CLASSES, depreciação dos ativos financeiros da carteira ou por eventuais prejuízos em caso de
+liquidação da CLASSE ou resgate de cotas com valor reduzido, dentre outros.
+Parágrafo Quinto – Cada Prestador de Serviços responderá, individualmente, somente pelas perdas ou prejuízos que
+sejam resultantes de comprovado dolo ou má-fé de sua parte nas respectivas esferas de atuação.
+Este Regulamento é parte integrante da ata da Assembleia Geral de Cotistas do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, que o alterou e consolidou em 26 de dezembro de
+2023.
+Página 2 de 25
+
+[PAGINA 3]
+REGULAMENTO DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA
+CNPJ: 12.565.143/0001-20
+(“FUNDO”)
+Capítulo V. Dos Fatores de Risco Comuns às CLASSES
+Artigo 5º. O FUNDO está sujeito a diversos fatores de risco. Os fatores descritos a seguir são comuns a todas as
+CLASSES do FUNDO. Os principais e específicos fatores de risco de cada CLASSE poderão ser encontrados no
+respectivo Anexo:
+I. RISCO DE MERCADO – Consiste no risco de variação no valor dos ativos financeiros da carteira da CLASSE.
+O valor destes ativos financeiros pode aumentar ou diminuir, de acordo com as condições políticas e econômicas
+nacionais e internacionais, as flutuações de preços e cotações de mercado, as taxas de juros, câmbio, os
+resultados das empresas emissoras e o cumprimento das obrigações de pagar tanto o principal como os
+respectivos juros de suas dívidas pelos emissores de ativos financeiros, entre outros. Em caso de queda do
+valor dos ativos financeiros que compõem a carteira da CLASSE, o patrimônio líquido da CLASSE pode ser
+afetado negativamente. A queda dos preços dos ativos financeiros integrantes da carteira da CLASSE pode ser
+temporária, não existindo, no entanto, garantia de que não se estendam por períodos longos e/ou
+indeterminados. Em determinados momentos de mercado, a volatilidade dos preços dos ativos financeiros e
+dos derivativos pode ser elevada, podendo acarretar oscilações bruscas no resultado da CLASSE. O patrimônio
+da CLASSE pode ser afetado negativamente em virtude da flutuação de preços e cotações de mercado dos
+ativos detidos pela CLASSE, bem como da oscilação das taxas de juros e do desempenho de seus emissores.
+II. RISCO DE LIQUIDEZ: Em virtude da redução ou inexistência de demanda pelos ativos detidos pela CLASSE
+nos respectivos mercados em que são negociados, a CLASSE pode não ser capaz de honrar eficientemente
+com suas obrigações esperadas e inesperadas, correntes e futuras, perante os Cotistas e terceiros, sem afetar
+suas operações, podendo incorrer em perdas significativas na negociação dos ativos, ou até mesmo entregar
+ativos financeiros integrantes da carteira da CLASSE visando satisfazer pedidos de resgate existentes
+irrealizáveis em moeda corrente nacional.
+III. RISCO DE CRÉDITO - O patrimônio da CLASSE pode ser afetado negativamente em virtude de perdas
+associadas ao não cumprimento pelo tomador ou contraparte de suas respectivas obrigações financeiras nos
+termos pactuados, à desvalorização do contrato de crédito decorrente de deterioração na classificação do risco
+do tomador, redução de ganhos ou remunerações, às vantagens concedidas na renegociação e aos custos da
+recuperação de crédito.
+IV. RISCO DE PRECIFICAÇÃO - As cotas poderão sofrer com aumento ou redução no seu valor em virtude da
+precificação dos ativos financeiros da carteira pelo ADMINISTRADOR, ou terceiros contratados, a ser realizada
+de acordo com os critérios e procedimentos estabelecidos na regulamentação em vigor.
+V. RISCO DE CONCENTRAÇÃO – A possibilidade de concentração da carteira em ativos financeiros de um
+mesmo emissor representa risco de liquidez dos referidos ativos financeiros. Alterações da condição financeira
+de um emissor, alterações na expectativa de desempenho/resultados deste e da capacidade competitiva do
+setor investido podem, isolada ou cumulativamente, afetar adversamente o preço e/ou rendimento dos ativos
+financeiros da carteira da CLASSE. Nestes casos, a GESTORA pode ser obrigada a liquidar os ativos financeiros
+da CLASSE a preços depreciados podendo, com isso, influenciar negativamente o valor da cota da CLASSE. A
+carteira da CLASSE poderá estar exposta à concentração em ativos de determinados ou poucos emissores.
+Essa concentração de investimentos nos quais a CLASSE aplica seus recursos poderá aumentar a exposição
+da carteira da CLASSE aos riscos relacionados a tais ativos, ocasionando volatilidade no valor de suas Cotas.
+A CLASSE PODE ESTAR EXPOSTA À SIGNIFICATIVA CONCENTRAÇÃO EM ATIVOS FINANCEIROS DE
+POUCOS EMISSORES COM OS RISCOS DAÍ DECORRENTES.
+Este Regulamento é parte integrante da ata da Assembleia Geral de Cotistas do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, que o alterou e consolidou em 26 de dezembro de
+2023.
+Página 3 de 25
+
+[PAGINA 4]
+REGULAMENTO DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA
+CNPJ: 12.565.143/0001-20
+(“FUNDO”)
+VI. RISCO NORMATIVO - Alterações legislativas, regulatórias ou de interpretação das normas às quais se sujeitam
+o FUNDO, as CLASSES, às SUBCLASSE ou os Cotistas podem acarretar relevantes alterações na carteira da
+CLASSE, inclusive a liquidação de posições mantidas, independentemente das condições de mercado, bem
+como mudança nas regras de ingresso e saída de Cotistas da CLASSE e/ou SUBCLASSE.
+VII. RISCO JURÍDICO - A adoção de interpretações por órgãos administrativos e pelo poder judiciário que
+contrastem com as disposições deste Regulamento, Anexos, Apêndices e Suplementos, se houver, poderão
+afetar negativamente o FUNDO, as CLASSES, as SUBCLASSES e os Cotistas, independentemente das
+proteções e salvaguardas estabelecidas nestes documentos. Este Regulamento, Anexos e Apêndices, quando
+houver, foram elaborados em conformidade com a legislação vigente, especialmente com o Código Civil (Lei nº
+10.406, de 10 de janeiro de 2002, conforme alterada). Contudo, a jurisprudência a respeito das inovações
+trazidas por referida Lei no que tange à indústria de fundos de investimento está em construção e sujeita a
+alterações que podem impactar as disposições dos referidos documentos.
+VIII. SEGREGAÇÃO PATRIMONIAL - Nos termos do Código Civil e conforme regulamentado pela Resolução, cada
+CLASSE constitui um patrimônio segregado para responder por seus próprios direitos e obrigações. Não
+obstante, procedimentos administrativos, judiciais ou extrajudiciais relacionados a obrigações de uma CLASSE
+poderão afetar o patrimônio de outra CLASSE, caso sejam proferidas sentenças ou decisões que não
+reconheçam o regime de segregação e independência patrimonial entre classes de fundos de investimentos.
+IX. CIBERSEGURANÇA - Os Prestadores de Serviços Essenciais desempenham seus serviços empregando
+recursos tecnológicos e de comunicação que devem ser adequados às atividades de cada CLASSE. Tais
+recursos devem estar protegidos por medidas e procedimentos apropriados de cibersegurança. Problemas e
+falhas nestes recursos empregados poderão afetar as atividades dos Prestadores de Serviços Essenciais e,
+consequentemente, a performance de cada CLASSE, podendo inclusive acarretar prejuízos aos Cotistas. Por
+outro lado, problemas e falhas nas medidas e procedimentos de cibersegurança adotados poderão ocasionar a
+perda, danificação, corrupção ou acesso indevido por terceiros de informações dos Cotistas ou de cada
+CLASSE.
+X. SAÚDE PÚBLICA - Em atenção à mitigação da propagação de doenças existentes ou que venham a surgir, os
+Prestadores de Serviços Essenciais poderão adotar restrições operacionais e regimes alternativos de trabalho
+que podem impactar provisoriamente os serviços prestados e consequentemente o bom desempenho da
+CLASSE.
+XI. RISCO SOCIOAMBIENTAL - Eventos negativos de temática ambiental, social e de governança a que der causa
+o emissor de determinados ativos detidos pela CLASSE, incluindo, mas não se limitando, a aplicação de
+sanções administrativas, cíveis e criminais pelo descumprimento de leis e regulamentos, podem afetar
+financeiramente o referido emissor ou ainda a percepção do mercado a seu respeito, o que pode levar à
+depreciação do valor dos ativos e consequentemente acarretar prejuízos à carteira da CLASSE.
+Capítulo VI. Das Despesas
+Artigo 6º. As despesas a seguir descritas constituem encargos comuns passíveis de serem incorridos individualmente
+pelas CLASSES. Ou seja, qualquer CLASSE poderá incorrer em tais despesas, quando aplicável, sendo que estas serão
+debitadas diretamente do patrimônio da CLASSE que nelas incidir. No caso de as despesas serem atribuídas ao
+FUNDO, serão rateadas proporcionalmente entre as CLASSES, na razão de seu patrimônio líquido, e delas debitadas
+diretamente. Em adição às despesas abaixo indicadas, demais despesas que sejam específicas de uma CLASSE ou
+SUBCLASSE poderão ser encontradas em seu respectivo Anexo ou Apêndice:
+Este Regulamento é parte integrante da ata da Assembleia Geral de Cotistas do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, que o alterou e consolidou em 26 de dezembro de
+2023.
+Página 4 de 25
+
+[PAGINA 5]
+REGULAMENTO DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA
+CNPJ: 12.565.143/0001-20
+(“FUNDO”)
+a) Taxas, impostos ou contribuições federais, estaduais, municipais ou autárquicas, que recaiam ou venham a
+recair sobre os bens, direitos e obrigações do FUNDO e/ou da CLASSE.
+b) Despesas com o registro de documentos, impressão, expedição e publicação de relatórios e informações
+periódicas previstas na legislação em vigor.
+c) Despesas com correspondência de interesse do FUNDO e/ou da CLASSE, inclusive comunicações aos Cotistas.
+d) Honorários e despesas do Auditor Independente.
+e) Emolumentos e comissões pagas por operações da carteira de ativos.
+f) Despesas com a manutenção de ativos cuja propriedade decorra de execução de garantia ou de acordo com
+devedor.
+g) Honorários de advogado, custas e despesas processuais correlatas, incorridas em razão de defesa dos
+interesses do FUNDO e/ou da CLASSE, em juízo ou fora dele, inclusive o valor da condenação imputada, se for o caso.
+h) Gastos derivados da celebração de contratos de seguro sobre os ativos da carteira, assim como parcela de
+prejuízos da carteira não coberta por apólices de seguro e não decorrente diretamente de dolo ou má-fé dos prestadores
+dos serviços no exercício de suas respectivas funções.
+i) Despesas relacionadas ao exercício de direito de voto decorrente de ativos da carteira.
+j) Despesas com a realização de Assembleia de Cotistas.
+k) Despesas inerentes à constituição, fusão, incorporação, cisão, transformação ou liquidação do FUNDO e/ou da
+CLASSE.
+l) Despesas com liquidação, registro e custódia de operações com ativos da carteira.
+m) Despesas com fechamento de câmbio, vinculadas às operações da carteira de ativos.
+n) Royalties devidos pelo licenciamento de índices de referência, cobrados de acordo com contrato estabelecido
+entre o ADMINISTRADOR e a instituição que detém os direitos sobre o índice.
+o) Taxa de Administração e de Gestão, incluindo parcelas destinadas ao pagamento de prestadores de serviços
+contratados.
+p) Montantes devidos a classes investidoras na hipótese de acordo de remuneração com base na (e limitados à)
+Taxa de Administração, Taxa de Gestão e/ou Taxa de Performance, observado o disposto na regulamentação vigente.
+q) Taxa Máxima de Distribuição da Classe.
+q) Honorários e despesas relacionados à atividade de formador de mercado.
+r) Taxa de Performance.
+Este Regulamento é parte integrante da ata da Assembleia Geral de Cotistas do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, que o alterou e consolidou em 26 de dezembro de
+2023.
+Página 5 de 25
+
+[PAGINA 6]
+REGULAMENTO DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA
+CNPJ: 12.565.143/0001-20
+(“FUNDO”)
+s) Taxa Máxima de Custódia.
+t) Gastos relativos à convocação, instalação, realização e formalização de reuniões de comitês ou conselhos da
+Classe destinados a fiscalizar ou supervisionar os Prestadores de Serviços Essenciais.
+u) Gastos da distribuição primária e despesas inerentes à admissão das Cotas à negociação em mercado
+organizado.
+v) Despesas decorrentes de empréstimos contraídos em nome da classe de cotas, desde que de acordo com as
+hipóteses previstas na Resolução; e
+x) Contratação da agência de classificação de risco de crédito.
+Parágrafo Único - Quaisquer despesas não previstas como encargos do FUNDO, da CLASSE ou da SUBCLASSE,
+correm por conta do Prestador de Serviço Essencial que as tiver contratado ou conforme acordado entre eles.
+Capítulo VII. Da Assembleia de Cotistas
+Artigo 7º. Compete privativamente à assembleia de cotistas deliberar sobre:
+I – as demonstrações contábeis, nos termos da Resolução;
+II – a substituição de prestador de serviço essencial;
+III – a fusão, a incorporação, a cisão, total ou parcial, a transformação ou a liquidação do FUNDO ou da CLASSE;
+IV – a alteração do regulamento, ressalvadas as exceções permitidas pela Resolução;
+V – o plano de resolução de patrimônio líquido negativo, nos termos da Resolução;
+VI – o pedido de declaração judicial de insolvência da CLASSE.
+Artigo 8º. Compete privativamente à assembleia geral de Cotistas deliberar sobre as matérias previstas na Resolução
+que sejam de interesse de Cotistas de todas as CLASSES e SUBCLASSES, inclusive a alteração da sessão comum do
+Regulamento, para a qual serão convocados todos os Cotistas do FUNDO (“Assembleia Geral”).
+Parágrafo Primeiro - A convocação da Assembleia Geral poderá ser realizada por meio físico e/ou eletrônico e será
+encaminhada a cada Cotista do FUNDO, com no mínimo 10 (dez) dias de antecedência da data de sua realização,
+podendo votar somente os cotistas inscritos no registro de cotistas na data da convocação da assembleia, seus
+representantes legais ou procuradores legalmente constituídos.
+Parágrafo Segundo - A Assembleia Geral será instalada com qualquer número de Cotistas e a participação destes, em
+sua totalidade, supre a falta de convocação.
+Parágrafo Terceiro - A critério exclusivo do ADMINISTRADOR, a Assembleia Geral poderá ser realizada de modo total
+ou parcialmente remoto. Neste sentido, os Cotistas poderão se manifestar de forma presencial e/ou por meio de voto
+escrito e/ou eletrônico, sendo admitidos e-mails oriundos de endereço previamente cadastrados, documentos assinados
+Este Regulamento é parte integrante da ata da Assembleia Geral de Cotistas do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, que o alterou e consolidou em 26 de dezembro de
+2023.
+Página 6 de 25
+
+[PAGINA 7]
+REGULAMENTO DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA
+CNPJ: 12.565.143/0001-20
+(“FUNDO”)
+manual ou eletronicamente, no formato aceito pelo ADMINISTRADOR, ou a utilização de plataformas ou sistemas
+disponibilizados pelo ADMINISTRADOR.
+Parágrafo Quarto – As deliberações da Assembleia Geral serão tomadas por maioria dos votos dos Cotistas
+participantes.
+Artigo 9º. As matérias de interesse exclusivo de uma CLASSE ou SUBCLASSE deverão ser deliberadas em assembleia
+especial de Cotistas da CLASSE ou da SUBCLASSE interessada, para a qual serão convocados somente os Cotistas
+de determinada CLASSE ou SUBCLASSE de cotas (“Assembleia Especial”).
+Parágrafo Único – As disposições específicas da Assembleia Especial da CLASSE ou da SUBCLASSE poderão ser
+encontradas em seu respectivo Anexo ou Apêndice.
+Artigo 10. Todas as referências à “Assembleia de Cotistas” neste Regulamento deverão alcançar, indistintamente, as
+Assembleias Gerais e Assembleias Especiais.
+Capítulo VIII. Do Exercício Social
+Artigo 11. O exercício social do FUNDO tem duração de 01 ano, encerrando-se no último dia útil do mês de dezembro
+de cada ano.
+Capítulo IX. Do Encerramento do FUNDO
+Artigo 12. A liquidação da CLASSE poderá ser dar em razão de (a) resgate total de suas cotas; (b) deliberação dos
+Cotistas por meio de Assembleia Geral; (c) liquidação da(s) CLASSES por meio de Assembleia Especial; (d) renúncia
+dos Prestadores de Serviços Essenciais, desde que não tenha ocorrido a substituição destes, observados os
+procedimentos e prazos dispostos na Resolução, nos termos da regulamentação atualmente vigente; ou caso seja
+deliberado em Assembleia Especial pela transformação do FUNDO em condomínio civil e a implementação das
+condições operacionais aplicáveis.
+Artigo 13. Nas hipóteses de liquidação pelas razões expostas nos itens (a), (b) ou (c) acima, a GESTORA realizará a
+venda dos ativos integrantes da carteira e, após terem sido descontadas as despesas provisionadas e/ou em aberto em
+nome do FUNDO e/ou das CLASSES, o ADMINISTRADOR promoverá a divisão do patrimônio líquido entre os Cotistas,
+na proporção de suas cotas, devendo os respectivos valores serem depositados em conta corrente de titularidade do
+respectivo Cotista.
+Artigo 14. Na hipótese de liquidação do FUNDO por deliberação em Assembleia Geral, a GESTORA deverá apresentar
+um plano de liquidação objetivamente definido e em seguida levado à deliberação dos Cotistas em Assembleia Geral
+convocada para esse fim. O referido plano deverá conter a forma de pagamento dos valores devidos aos Cotistas e, se
+for o caso, cronograma de pagamentos e condições detalhadas para fins de seu devido cumprimento, sendo certo que
+o ADMINISTRADOR deverá suspender novas subscrições de cotas e, nas classes abertas, os pedidos de resgates,
+salvo se deliberado em contrário pela unanimidade dos Cotistas presentes e/ou manifestantes na Assembleia.
+Artigo 15. O ADMINISTRADOR irá praticar todos os atos ou medidas necessárias à efetivação da liquidação do FUNDO,
+especialmente perante a Comissão de Valores Mobiliários, no prazo estipulado pela regulamentação em vigor.
+Este Regulamento é parte integrante da ata da Assembleia Geral de Cotistas do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, que o alterou e consolidou em 26 de dezembro de
+2023.
+Página 7 de 25
+
+[PAGINA 8]
+REGULAMENTO DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS – RESPONSABILIDADE LIMITADA
+CNPJ: 12.565.143/0001-20
+(“FUNDO”)
+Artigo 16. O auditor independente emitirá parecer sobre a demonstração da movimentação do patrimônio líquido,
+compreendendo o período entre a data das últimas demonstrações contábeis auditadas e a data da efetiva liquidação,
+manifestando-se sobre as movimentações ocorridas no período.
+Parágrafo Único. Deverá constar das notas explicativas às demonstrações contábeis, análise quanto a terem os valores
+entregues ou não em condições equitativas e de acordo com a regulamentação pertinente, bem como quanto à
+existência ou não de débitos, créditos, ativos ou passivos não contabilizados.
+Capítulo X. Das Disposições Gerais
+Artigo 17. As informações ou documentos tratados neste Regulamento, Anexo, Apêndice e na Resolução serão
+comunicados, enviados, divulgados ou disponibilizados aos Cotistas por meio de canais eletrônicos ou por
+correspondência eletrônica (e-mail).
+Artigo 18. Cabe única e exclusivamente ao Cotista a responsabilidade por manter seus dados cadastrais sempre
+atualizados, inclusive para fins de cômputo de votos em assembleia. A ausência de dados bancários válidos e/ou
+atualizados pode resultar no atraso ou na impossibilidade de pagamento de resgates e/ou amortizações aos Cotistas,
+permanecendo os recursos à disposição destes até que o respectivo titular entre em contato com o ADMINISTRADOR
+e/ou Distribuidor para fins de regularização dos referidos dados, entretanto, sob tais recursos não haverá qualquer
+remuneração.
+Artigo 19. Todos os contatos e correspondências entre ADMINISTRADOR e Cotista poderão ser gravados e utilizados
+para quaisquer fins de direito, incluindo, mas não se limitando, para defesa em procedimentos administrativos, judiciais
+e arbitrais.
+Capítulo XI. Do Foro
+Artigo 20. Fica eleito o foro da Comarca da Capital do Estado de Rio de Janeiro, com a exclusão de qualquer outro, por
+mais privilegiado que seja, para dirimir quaisquer dúvidas ou controvérsias advindas deste Regulamento, do Anexo ou
+do Apêndice.
+- BNY MELLON SERVIÇOS FINANCEIROS
+DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. –
+Administrador e Gestor em caráter temporário e excepcional do FUNDO
+- Regulamento consolidado por meio de Assembleia Geral de Cotistas –
+Este Regulamento é parte integrante da ata da Assembleia Geral de Cotistas do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, que o alterou e consolidou em 26 de dezembro de
+2023.
+Página 8 de 25
+
+[PAGINA 9]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Capítulo I. Da Interpretação da Estrutura
+Artigo 1º ESTA CLASSE É REGIDA PELA RESOLUÇÃO CVM 175, DE 23 DE DEZEMBRO DE 2022, EM
+CONJUNTO COM O RESPECTIVO ANEXO NORMATIVO II E ALTERAÇÕES POSTERIORES (“Resolução”), SEM
+PREJUÍZO DAS DEMAIS NORMAS E DIRETRIZES REGULATÓRIAS E DA AUTORREGULAÇÃO, CONFORME
+APLICÁVEL. PARA PERMITIR UMA TOTAL COMPREENSÃO DAS CARACTERÍSTICAS, OBJETIVOS E RISCOS
+RELACIONADOS AO INVESTIMENTO, ESTE ANEXO DEVE SER LIDO E INTERPRETADO EM CONJUNTO COM O
+REGULAMENTO, APÊNDICES, SUPLEMENTOS E LÂMINAS DE INFORMAÇÕES BÁSICAS, SE HOUVER,
+disponível em (https://servicosfinanceiros.bnymellon.com/).
+Capítulo II. Da Definição da Estrutura
+Artigo 2º. Este Anexo, que integra o Regulamento, dispõe sobre informações específicas desta CLASSE e comuns às
+suas SUBCLASSES, quando houver.
+Parágrafo Primeiro – O Apêndice que integrar este Anexo irá dispor sobre informações específicas de cada
+SUBCLASSE, quando houver.
+Parágrafo Segundo - Considerando que a CLASSE poderá ter diferentes SUBCLASSES, devem ser observados os
+termos e condições da Resolução, na interpretação deste Anexo.
+Parágrafo Terceiro - O Suplemento que integra o Apêndice dispõe sobre informações específicas de cada SÉRIE das
+SUBCLASSES, quando houver.
+Capítulo III. Da Classe
+Artigo 3º A classe única do FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, constituída sob o regime condominial fechado e com
+prazo determinado de duração de 4 anos, contados a partir de 07 de junho de 2022, contados a partir da primeira
+integralização de cotas na única classe instituída, destinada à aplicação em cotas de FIDC que invistam em direitos
+creditórios, ativos financeiros, bens e direitos, previstos neste Anexo.
+Artigo 4º Devido às circunstâncias da prestação do serviço de administração e gestão em caráter temporário e
+excepcional pelo ADMNISTRADOR e GESTOR, a CLASSE não poderá realizar investimentos, nos termos deste Anexo,
+durante o prazo de duração do FUNDO, limitando-se apenas ao gerenciamento dos ativos já existentes na carteira do
+FUNDO, sem aquisição de novos investimentos e sendo admitida eventual gestão de caixa em ativos financeiros para
+fazer frente a eventuais despesas, de forma a promover as medidas necessárias para a futura liquidação ou transferência
+do FUNDO.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 9 de 25
+
+[PAGINA 10]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Capítulo IV. Do Público-Alvo e Da Responsabilidade dos Cotistas / Púbico Profissional
+Artigo 5º Esta CLASSE é destinada exclusivamente a Investidores Profissionais, que se encontram registrados
+no livro de registro de cotistas em poder do ADMINISTRADOR.
+Artigo 6º A responsabilidade dos cotistas será limitada ao valor de suas Cotas subscritas.
+Capítulo V. Da Política de Investimento
+Artigo 7º A CLASSE possui o compromisso de obter o tratamento fiscal destinado a fundos de Longo Prazo até
+31/12/2023. A partir de 1º de janeiro de 2024 a CLASSE estará sujeita ao tratamento tributário à alíquota de 15%, sem
+incidência periódica de imposto de renda, conforme regulamentação fiscal vigente e do Conselho Monetário Nacional
+(“CMN”).
+Artigo 8º Os ativos financeiros que constituem a CLASSE foram originados na carteira de um fundo de
+investimento em cotas de fundos de investimento multimercado denominado FC2 FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO (“FC2”), o qual, a partir da aprovação
+dos cotistas em Assembleia Geral realizada em 11/12/2023, foi transformado neste FUNDO de natureza de fundo de
+investimento em direitos creditórios, não tendo sido alteradas as características de tais ativos financeiros, a composição
+da carteira e tampouco a política de investimento original do FUNDO.
+Parágrafo Primeiro - A CLASSE do FUNDO é composta preponderantemente por cotas do FM1 FUNDO DE
+INVESTIMENTO EM DIREITOS CREDITÓRIOS – RESPONSABILIDADE LIMITADA / CNPJ nº 11.902.354/0001-48
+(“FM1 FIDC”), o qual, por sua vez, investe em Cédulas de Crédito Imobiliário (“CCIs”) custodiadas na B3 S.A. – Brasil,
+Bolsa, Balcão, as quais têm como lastro direitos creditórios contra o Fundo de Compensação de Variações Salariais
+(“FCVS”) decorrentes de financiamentos imobiliários originados do Banco do Estado do Rio de Janeiro (“BERJ”) (“Ativos
+Alvo”).
+Parágrafo Segundo - Os Ativos Alvo são objeto de ação judicial pelo FUNDO contra a Caixa Econômica Federal (CEF),
+na qualidade de administradora do FCVS, que busca indenização pelos prejuízos correspondentes à desvalorização do
+seu ativo/patrimônio causada por erro em seu sistema interno de registro de dados, que não apontava que os créditos
+adquiridos pelo FUNDO estariam sujeitos a deduções como forma de compensação por antecipações de pagamentos,
+em valor a ser apurado através de perícia econômico-financeira em liquidação.
+Parágrafo Terceiro – Devido às circunstâncias da prestação da atividade de administração e gestão em caráter
+temporário e excepcional pelo ADMNISTRADOR e GESTOR, a gestão do FUNDO e da CLASSE é limitada apenas ao
+gerenciamento dos ativos já existentes na carteira do FUNDO e da CLASSE, sem aquisição de novos investimentos e
+sendo admitida eventual gestão de caixa em ativos financeiros para fazer frente a eventuais despesas, de forma a
+promover as medidas necessárias para a futura liquidação ou transferência do FUNDO e da CLASSE.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 10 de 25
+
+[PAGINA 11]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Artigo 9º A parcela do patrimônio líquido da CLASSE que não seja alocada em Direitos Creditórios será
+necessariamente mantida em moeda corrente nacional e/ou alocada, pela GESTORA, nos Ativos Financeiros de
+Liquidez, em estrita observância aos critérios de seleção, composição e diversificação previstos neste Anexo e na
+Resolução, sendo estes:
+(i) títulos públicos federais;
+(ii) ativos financeiros de renda fixa de emissão ou coobrigação de instituições financeiras;
+(iii) operações compromissadas lastreadas nos títulos públicos federais e ativos financeiros de renda fixa de
+emissão ou coobrigação de instituições financeiras; e
+(iv) cotas de classes que invistam exclusivamente nos ativos referidos nas alíneas (i) e (iii) acima.
+Artigo 10º Os Direitos Creditórios se encontram registrados na B3 S.A. – Brasil, Bolsa, Balcão, nos termos da
+Resolução.
+Artigo 11º Observado o caráter temporário e excepcional das atividades de administração e gestão exercidas pelo
+ADMNISTRADOR e GESTOR e limitando-se apenas ao gerenciamento dos ativos já existentes na carteira do FUNDO
+e da CLASSE, sem aquisição de novos investimentos, serão observados para a CLASSE os requisitos para composição
+e diversificação de sua carteira, conforme descritos no Capítulo específico deste Anexo.
+Artigo 12º Observado o caráter temporário e excepcional das atividades de administração e gestão exercidas pelo
+ADMNISTRADOR e GESTOR e limitando-se apenas ao gerenciamento dos ativos já existentes na carteira do FUNDO
+e da CLASSE, e conforme descrito acima, são objeto de ações judiciais em curso, caberá à GESTORA a
+responsabilidade pela existência, exigibilidade, conteúdo, exatidão, veracidade, legitimidade, validade, valor e correta
+formalização dos Direitos Creditórios adquiridos pela CLASSE, sendo que, quando contratar terceiros para efetuar os
+serviços que lhe incumbem, a si caberá a fiscalização do contratado. Não obstante, não caberá à GESTORA ou a
+qualquer outro prestador de serviços a responsabilidade pela solvência dos Direitos Creditórios.
+Artigo 13º Conforme mencionado acima, os Ativos Alvo foram adquiridos na carteira do FC2 e se encontram
+registrados na B3 S.A. – Brasil, Bolsa, Balcão. Devido às circunstâncias da prestação da atividade de administração e
+gestão em caráter temporário e excepcional pelo ADMNISTRADOR e GESTOR, não poderão compor o patrimônio da
+CLASSE, novos Direitos Creditórios.
+Artigo 14º Entende-se por patrimônio líquido da CLASSE a soma algébrica (i) dos valores correspondentes aos
+Direitos Creditórios e dos Ativos Financeiros de Liquidez disponíveis na Carteira, (ii) com os valores disponíveis em
+moeda corrente nacional, nas contas correntes de titularidade da CLASSE, subtraída das exigibilidades da CLASSE.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 11 de 25
+
+[PAGINA 12]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Parágrafo Único No cálculo do valor da Carteira serão observadas as regras dos Manuais de Precificação do
+ADMINISTRADOR, os quais devem variar segundo o tipo do ativo – se Direitos Creditórios ou se Ativos Financeiros
+de Liquidez, conforme disponíveis em seu website.
+Artigo 15º O ADMINISTRADOR utilizará os recursos disponíveis para o pagamento das obrigações da Classe,
+obrigatoriamente e até a resolução integral destas, estando, ainda, sujeito à ordem de alocação a seguir:
+i) pagamento de encargos da CLASSE, exceto pela remuneração dos Prestadores de Serviços;
+ii) pagamento da remuneração dos Prestadores de Serviços;
+iii) aquisição de Direitos Creditórios, observadas as previsões dispostas no presente Anexo;
+iv) aquisição de Ativos Financeiros de Liquidez, observadas as previsões dispostas no presente Anexo; e
+v) pagamentos de valores relacionados à amortização e/ou resgate das Cotas, de acordo com o estabelecido neste
+Anexo.
+Capítulo VI. Dos Processos de Originação dos Direitos Creditórios e das Políticas de Concessão dos
+Correspondentes Créditos
+Artigo 16º Considerando que os ativos financeiros que constituem a CLASSE foram originados na carteira do FC2,
+os processos de originação dos direitos creditórios e das políticas de concessão dos correspondentes créditos
+atenderam aos requisitos da regulamentação que lhe era aplicável.
+Artigo 17º Observado o caráter temporário e excepcional das atividades de administração e gestão exercidas pelo
+ADMNISTRADOR e GESTOR e limitando-se apenas ao gerenciamento dos ativos já existentes na carteira do FUNDO
+e da CLASSE, sem aquisição de novos investimentos, não serão observados processos de originação dos direitos
+creditórios e das políticas de concessão dos correspondentes créditos para novos ativos.
+Capítulo VII. Da política de cobrança de Direitos Creditórios
+Artigo 18º Conforme mencionado acima, os Direitos Creditórios adquiridos pela CLASSE são objeto de ações
+judiciais e curso contra a Caixa Econômica Federal (CEF), na qualidade de administradora do FCVS, que busca
+indenização pelos prejuízos correspondentes à desvalorização do seu ativo/patrimônio causada por erro em seu sistema
+interno de registro de dados, que não apontava que os créditos adquiridos pelo FUNDO estariam sujeitos a deduções
+como forma de compensação por antecipações de pagamentos, em valor a ser apurado através de perícia econômico-
+financeira em liquidação.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 12 de 25
+
+[PAGINA 13]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Capítulo VIII. Dos Critérios de Elegibilidade e Condições de Cessão
+Artigo 19º Não serão adquiridos novos direitos creditórios pelo FUNDO, limitando-se a gestão do FUNDO e da
+CLASSE apenas ao gerenciamento dos ativos já existentes na carteira do FUNDO e da CLASSE, sem aquisição de
+novos investimentos.
+Parágrafo Primeiro – Exceto nos casos em que houver dispensa por parte da GESTORA, somente poderão ceder
+Direitos Creditórios à CLASSE os Cedentes que tenham celebrado o devido contrato de cessão, termo, ou instrumento
+que formalize a cessão com a CLASSE (“Contrato de Cessão”). Toda e qualquer operação de aquisição de Direitos
+Creditórios pela CLASSE deverá ser realizada em estrita observância ao disposto no mencionado contrato celebrado
+entre o respectivo Cedente e a CLASSE, representada pela GESTORA.
+Parágrafo Segundo – Nas hipóteses em que os Direitos Creditórios forem registrados em sistema de registro e
+liquidação financeira devidamente autorizado, poderão ser aceitos, em substituição ao Contrato de Cessão mencionado
+no Parágrafo acima, outro comprovante qualificado emitido pelo respectivo sistema de registro e liquidação financeira.
+Ainda, deverão ser obtidos os comprovantes e demais documentos exigidos para a transferência do respectivo Direito
+de Crédito, tal como, mas não limitadamente, comprovante de endosso.
+Parágrafo Terceiro – A GESTORA será a instituição responsável por verificar e validar o atendimento dos Direitos
+Creditórios aos Critérios de Elegibilidade no momento da sua aquisição pela CLASSE.
+Capítulo IX. Verificação do Lastro dos Direitos Creditórios
+Artigo 20º A verificação do Lastro dos Direitos Creditórios será realizada pela GESTORA ou por terceiro por ela
+contratado, desde que contratado não seja sua parte relacionada, nos termos da regulamentação aplicável e sob sua
+responsabilidade, devendo-se verificar a existência, a integridade e a titularidade do Lastro dos Direitos Creditórios,
+conforme aplicável, de forma individualizada. A primeira verificação do Lastro dos Direitos Creditórios aqui mencionada
+se dará juntamente com as demais diligências efetuadas para aquisição destes pela Classe.
+Parágrafo Primeiro – Para a verificação de que trata o Artigo acima, são considerados apenas os Direitos Creditórios
+Padronizados que sejam, segundo a Resolução e demais termos legais, direitos e títulos representativos de crédito.
+Parágrafo Segundo – Para os demais Direitos Creditórios que não se enquadrem na classificação disposta no
+Parágrafo acima, ainda deverão ser efetuadas as devidas análises dos Critérios de Elegibilidade.
+Artigo 21º Conforme aplicável segundo o tipo de Direito Creditório e a contratação de serviços efetuada pelo
+Administrador, o Custodiante realizará a guarda da documentação relativa ao Lastro dos Direitos Creditórios.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 13 de 25
+
+[PAGINA 14]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Artigo 22º Após a devida verificação do Lastro dos Direitos Creditórios realizada nos termos dos Artigos acima e
+da consequente aquisição dos Direitos Creditórios, o Custodiante deverá, trimestralmente e nos termos da Resolução,
+verificar a existência, a integridade e a titularidade do Lastro dos Direitos Creditórios, conforme aplicável, que
+ingressaram na carteira da Classe no período a título de substituição, assim como o Lastro dos Direitos Creditórios
+inadimplidos no mesmo período.
+Capítulo X. Da Composição e Diversificação da Carteira da CLASSE
+Artigo 23º Conforme mencionado acima, os investimentos da Classe faziam parte da carteira do FC2, e partir da
+transformação no presente FUNDO, não houve alteração das características dos ativos financeiros, da composição da
+carteira e tampouco a política de investimento do original FUNDO e foram atendidos os requisitos de composição e de
+diversificação estabelecidos neste Capítulo.
+Artigo 24º Em até 180 (cento e oitenta) dias do início de suas atividades, a CLASSE deve possuir parcela superior
+a 67% (sessenta e sete por cento) de seu patrimônio líquido representada por cotas de outros FIDC, conforme
+regulamentação da CVM e do Conselho Monetário Nacional.
+Artigo 25º O Fundo detém 100% de seu patrimônio líquido, alocado em Direitos Creditórios e Ativos Financeiros
+cujo único devedor é o FCVS.
+Parágrafo Único – Observado o caráter temporário e excepcional das atividades de administração e gestão exercidas
+pelo ADMNISTRADOR e GESTOR e limitando-se apenas ao gerenciamento dos ativos já existentes na carteira do
+FUNDO e da CLASSE, sem aquisição de novos investimentos, a GESTORA deve assegurar que, na consolidação das
+aplicações da CLASSE com as das classes investidas, o limite disposto no caput remanesce observado, ficando
+dispensada a consolidação no caso de aplicações em classes geridas por terceiros que não sejam partes relacionadas
+ao gestor da CLASSE.
+Artigo 26º As demonstrações contábeis mencionadas acima serão referentes ao exercício social imediatamente
+anterior à data de aquisição do Direito Creditório e/ou ativo, bem como serão auditadas por auditor independente
+registrado perante a CVM.
+Artigo 27º A CLASSE, respeitado o disposto neste Anexo, poderá aplicar em Ativos Financeiros de Liquidez de
+emissão ou que envolvam retenção de risco por parte do ADMINISTRADOR, GESTORA e suas partes relacionadas.
+Artigo 28º A CLASSE poderá investir em cotas de fundos de investimento que sejam administrados ou geridos
+pelo ADMINISTRADOR e/ou pela GESTORA, e suas respectivas partes relacionadas, desde que com a finalidade
+exclusiva de realizar a gestão de caixa e liquidez da CLASSE.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 14 de 25
+
+[PAGINA 15]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Artigo 29º Considerando que a gestão do FUNDO é limitada apenas ao gerenciamento dos ativos já existentes na
+carteira do Fundo, sem aquisição de novos investimentos e sendo admitida eventual gestão de caixa em ativos
+financeiros para fazer frente a eventuais despesas, de forma a promover as medidas necessárias para a futura liquidação
+ou transferência do FUNDO, não são aplicáveis os demais critérios de composição e diversificação da carteira da
+CLASSE previstos na regulamentação vigente.
+Capítulo XI. Política de Coinvestimento
+Artigo 30º Não Se aplica a política de coinvestimento para os atuais Ativos Alvo do FUNDO.
+Capítulo XII – Comitê de Investimento
+Artigo 31º A CLASSE não possui um Comitê de Investimento.
+Capítulo XIII. Das Cotas
+Artigo 32º As Cotas da CLASSE correspondem a frações ideais de seu patrimônio líquido.
+Artigo 33º As Cotas não serão avaliadas por agência classificadora de risco (de rating) especializada,
+considerando o público-alvo da CLASSE.
+Artigo 34º Todas as Cotas serão escriturais e serão mantidas em conta de depósito em nome dos Cotistas mantida
+pelo ADMINISTRADOR, na qualidade de agente escriturador das Cotas.
+Capítulo XIV. Da Aplicação, Emissão e Resgate de Cotas
+Condições para aplicação
+Artigo 35º Este FUNDO é oriundo do FC2 e as cotas foram integralmente subscritas e integralizadas.
+Artigo 36º Mediante o instrumento particular de compromisso de investimento, o investidor se obriga, sob as penas
+previstas, a integralizar o valor do capital comprometido à medida que o ADMINISTRADOR, conforme orientação da
+GESTORA, realize as chamadas de capital de acordo com os prazos, processos decisórios e demais procedimentos
+estabelecidos no compromisso, observada a previsão de multa e juros legais em caso de atraso na integralização das
+novas Cotas subscritas.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 15 de 25
+
+[PAGINA 16]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Artigo 37º A qualidade de Cotista da CLASSE caracterizar-se-á (i) pela validação do ADMINISTRADOR de toda a
+documentação cadastral do Cotista em conjunto com o termo de adesão, o boletim de subscrição e o compromisso de
+investimentos devidamente assinados e (ii) pela abertura de conta de depósitos em nome do Cotista.
+Artigo 38º O extrato da conta de depósito, emitido pelo escriturador, será o documento hábil para comprovar: (a)
+a obrigação dos Prestadores de Serviços, perante o Cotista, de cumprir as prescrições constantes deste Anexo e das
+demais normas aplicáveis a CLASSE; e (b) a propriedade do número de Cotas pertencentes a cada Cotista.
+Artigo 39º É admitido o investimento feito conjunta e solidariamente por mais de uma pessoa. Neste caso, toda
+aplicação realizada tem caráter solidário, sendo considerada como feita em conjunto por todos os titulares. Para todos
+os efeitos perante o ADMINISTRADOR, cada titular é considerado como se fosse único proprietário das Cotas objeto de
+propriedade conjunta, ficando o ADMINISTRADOR validamente exonerado por qualquer pagamento feito a um,
+isoladamente, ou a todos em conjunto. Cada titular, isoladamente e sem anuência dos demais, pode investir, receber
+amortizações (quando for o caso), parciais ou totais, dar recibos e praticar todo e qualquer ato inerente à propriedade
+de Cotas. Da mesma forma, cada titular, isoladamente e indistintamente, tem o direito de comparecer e participar de
+assembleias e exercer seu voto, sendo considerado para todos os fins de direito um único voto.
+Parágrafo Primeiro – No gozo dos direitos econômicos e/ou políticos relacionados à propriedade das Cotas, o ato de
+um titular aproveita ao cotitular, vinculando-o.
+Parágrafo Segundo – Os titulares estão cientes de que, nas Assembleias de Cotistas em que mais de um titular esteja
+presente e haja divergência de entendimentos entre si, não haverá exercício de voto se não chegarem a um consenso,
+devendo ser registrada abstenção.
+Parágrafo Terceiro – Os Prestadores de Serviços Essenciais poderão, a seu exclusivo critério, recusar o investimento
+de determinados investidores, levando em conta aspectos de prevenção à lavagem de dinheiro, adequação ao perfil do
+investidor e os melhores interesses dos Cotistas, dentre outros.
+Emissão
+Artigo 40º A CLASSE poderá realizar novas emissões de Cotas, desde que devidamente aprovado pela
+Assembleia Especial de Cotistas, a partir da segunda emissão de Cotas.
+Artigo 41º Na emissão de cotas da CLASSE deve ser utilizado o valor definido ou calculado conforme definido na
+Assembleia Especial de Cotistas que deliberou a emissão.
+Artigo 42º O valor da cota é calculado no encerramento do dia, após o fechamento dos mercados em que a
+CLASSE atua (cota de fechamento).
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 16 de 25
+
+[PAGINA 17]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Capítulo XV. Dos Fatores de Risco Específicos da CLASSE
+Artigo 43º Devido às circunstâncias da prestação da atividade de administração e gestão em caráter temporário e
+excepcional pelo ADMNISTRADOR e GESTOR limitando-se apenas ao gerenciamento dos ativos já existentes na
+carteira do FUNDO, sem aquisição de novos investimentos e sendo admitida eventual gestão de caixa em ativos
+financeiros para fazer frente a eventuais despesas, de forma a promover as medidas necessárias para a futura liquidação
+ou transferência do FUNDO, conforme aplicável, Os fatores de risco a seguir descritos são os principais e específicos
+de cada CLASSE:
+I. RISCO DO TRATAMENTO FISCAL - A CLASSE buscará obter o tratamento fiscal previsto para classes de
+investimento de longo prazo até 31/12/2023. A partir de 1º de janeiro de 2024, a CLASSE buscará obter o tratamento
+tributário sujeito à alíquota de 15% sobre os resgates, sem incidência periódica de imposto de renda, de modo que não
+há garantia de que a CLASSE terá o tratamento tributário perseguido. Caso a carteira da CLASSE não cumpra com os
+requisitos para o referido tratamento tributário conforme regulamentação fiscal vigente, passará a ter tratamento
+tributário aplicável às classes de investimento de longo prazo, com incidência periódica de imposto de renda nos meses
+de maio e novembro de cada ano.
+II. RISCO DE PRÉ-PAGAMENTO DOS DIREITOS CREDITÓRIOS A ocorrência de pré-pagamentos em relação a
+um ou mais Direitos Creditórios poderá ocasionar perdas à Classe. Isso porque a ocorrência de pré-pagamentos de
+Direitos Creditórios reduz o horizonte original de rendimentos referentes a tais Direitos Creditórios originalmente
+esperados pela Classe, uma vez que o pré-pagamento de um Direito Creditório é realizado pelo valor inicial do Direito
+Creditório atualizado somente até a data da realização do pré-pagamento pela taxa de juros pactuada entre a Cedente
+e o respectivo Devedor do Direito Creditório, de modo que os juros remuneratórios incidentes desde a data da realização
+do pré-pagamento até a data de vencimento do respectivo Direito Creditório deixam de ser devidos pelo respectivo
+Devedor.
+III. RISCO DECORRENTE DA AUSÊNCIA DE PROCEDIMENTOS TOTALMENTE UNIFORMES DE COBRANÇA
+Serão adotadas as medidas cabíveis com relação à cobrança de determinados Direitos Creditórios. Este Anexo traz
+apenas a descrição dos requisitos mínimos aplicáveis ao processo de cobrança dos Direitos Creditórios, o qual poderá
+ser incrementado em cada caso específico, de acordo com a natureza específica e das condições de pagamento dos
+Direitos Creditórios que serão adquiridos pela Classe. Não é possível assegurar que tais procedimentos de cobrança
+garantirão o recebimento de parte ou da totalidade dos pagamentos referentes aos Direitos Creditórios, inclusive com
+relação aos Direitos Creditórios vencidos e não pagos nas respectivas datas de vencimento.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 17 de 25
+
+[PAGINA 18]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+IV. RISCO DE FALHAS DE PROCEDIMENTOS Falhas nos procedimentos de cadastro, cobrança e fixação da
+política de crédito e controles internos adotados pelos prestadores de serviços da Classe podem afetar negativamente
+a qualidade dos Direitos Creditórios e sua cobrança, em caso de inadimplemento.
+V. RISCO EM RELAÇÃO AOS DOCUMENTOS COMPROBATÓRIOS A carteira da Classe poderá conter Direitos
+Creditórios cujos documentos comprobatórios de sua existência apresentem irregularidades não percebidas quando de
+sua aquisição, o que poderá obstar o pleno exercício, pela Classe, das prerrogativas decorrentes da titularidade dos
+Direitos Creditórios adquiridos.
+VI. RISCO DE QUESTIONAMENTO JUDICIAL Os Direitos Creditórios podem ser questionados judicialmente tanto
+no que se refere: (i) à formalização de seus documentos comprobatórios; (ii) às taxas aplicadas; e (iii) à forma de sua
+cobrança, inclusive em função das disposições estabelecidas no Código de Defesa do Consumidor. Nestes casos, os
+Direitos Creditórios poderão ser modificados ou cancelados em virtude de decisão judicial, o que poderá acarretar perdas
+para a Classe e, consequentemente, poderá afetar negativamente a rentabilidade das Cotas.
+VII. RISCOS OPERACIONAIS E DE SISTEMAS Dada a complexidade operacional própria das classes de
+investimento em Direitos Creditórios, não há garantia de que as trocas de informações entre os sistemas eletrônicos das
+Cedentes, do Custodiante, do Administrador, da GESTORA e da Classe se darão livres de erros. Caso qualquer desses
+riscos venha a se materializar, a aquisição, cobrança ou realização dos Direitos Creditórios poderá ser adversamente
+afetada, prejudicando o desempenho da Classe e gerando prejuízo aos Cotistas.
+VIII. RISCO DE FUNGIBILIDADE E MOVIMENTAÇÃO DOS VALORES RELATIVOS AOS DIREITOS
+CREDITÓRIOS DE TITULARIDADE DA CLASSE Em seu curso normal, os Direitos Creditórios a serem adquiridos pela
+Classe serão cobrados por agente devidamente contratado, devendo os recursos eventualmente recebidos serem
+depositados em conta vinculada aberta especialmente para tal finalidade. Eventualmente se, por um equívoco, os
+valores referentes aos Direitos Creditórios transitarem por contas bancárias diferentes até o seu recebimento pela
+Classe, há o risco de que tais recursos não sejam repassados à Classe.
+IX. RISCO DE DESCONTINUIDADE A Política de Investimentos da Classe prevê que a Classe deve destinar-se,
+primordialmente, à aplicação em Direitos Creditórios. Neste sentido, a continuidade da Classe pode ser comprometida,
+independentemente de qualquer expectativa por parte dos Cotistas, quanto ao tempo de duração de seus investimentos
+na Classe, em função da continuidade das operações regulares das Cedentes e da capacidade destes de originar
+Direitos Creditórios para a Classe conforme os Critérios de Elegibilidade adotados por esta.
+X. RISCOS E CUSTOS DE COBRANÇA Os custos incorridos com os procedimentos judiciais ou extrajudiciais
+necessários à cobrança dos Direitos Creditórios e dos demais ativos integrantes da carteira da Classe e à salvaguarda
+dos direitos, interesses e/ou garantias dos Cotistas são de inteira e exclusiva responsabilidade da Classe, devendo ser
+suportados até o limite total de seu patrimônio líquido, sempre observado o que for deliberado pelos Cotistas em
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 18 de 25
+
+[PAGINA 19]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Assembleia Especial de Cotistas. O Administrador, a GESTORA, as Cedentes e quaisquer de suas respectivas pessoas
+controladoras, as sociedades por estes direta ou indiretamente controladas e coligadas ou outras sociedades sob
+controle comum, não são responsáveis, em conjunto ou isoladamente, pela adoção ou manutenção dos referidos
+procedimentos, caso os titulares das Cotas deixem de aportar os recursos necessários para tanto.
+XI. RISCO DA AUSÊNCIA DE CLASSIFICAÇÃO DE RISCO DAS COTAS As Cotas da Classe não serão objeto
+de classificação de risco por agência classificadora. Desse modo, caberá aos investidores, antes de subscrever e
+integralizar as Cotas, analisar todos os riscos envolvidos na aquisição destas, inclusive, mas não somente, aqueles
+descritos neste Capítulo.
+XII. RISCO DE INVALIDAÇÃO DOS DIREITOS CREDITÓRIOS A Classe poderá incorrer no risco de os Direitos
+Creditórios serem alcançados por obrigações assumidas pela Cedente e/ou em decorrência de sua intervenção ou
+liquidação judicial ou extrajudicial. Os principais eventos que podem afetar a cessão dos Direitos Creditórios consistem:
+(i) na existência de garantias reais sobre os Direitos Creditórios, constituídas antes da sua cessão à Classe, sem
+conhecimento da Classe; (ii) na existência de penhora ou outra forma de constrição judicial sobre os Direitos Creditórios,
+ocorridas antes da sua cessão à Classe e sem o conhecimento da Classe; (iii) na verificação, em processo judicial, de
+fraude contra credores ou fraude à execução praticadas pela sua Cedente; e (iv) na revogação da cessão dos Direitos
+Creditórios à Classe, quando restar comprovado que tal cessão foi praticada com a intenção de prejudicar os credores
+da Cedente. Nestas hipóteses, os Direitos Creditórios cedidos à Classe poderão ser alcançados por obrigações da
+Cedente e o patrimônio da Classe poderá ser afetado negativamente.
+XIII. RISCO DE ALTERAÇÃO POSTERIOR DO VALOR DOS DIREITOS CREDITÓRIOS A Classe poderá adquirir
+Direitos Creditórios cujo valor não fique incontroverso e que possa, por qualquer instrumento de direito, ser alterado por
+decisão judicial ou ainda ter seu pagamento sobrestado por culpa do autor original da ação ou do titular original dos
+Direitos Creditórios. Eventuais alterações no valor dos Direitos Creditórios adquiridos pela Classe poderão alterar o fluxo
+de pagamento esperado e afetar negativamente o desempenho da Classe e a rentabilidade das Cotas.
+XIV. INEFICÁCIA DA CESSÃO DE CRÉDITO EM RAZÃO DE DEMANDAS DE AUTORIDADES FISCAIS Ainda
+que os Direitos Creditórios sejam cedidos à Classe, é possível que devido à irregular situação fiscal da Cedente, a
+cessão dos Direitos Creditórios venha a se tornar ineficaz em razão de demandas de autoridades fiscais, o que pode
+gerar prejuízos à Classe e aos Cotistas.
+XV. RESGATE CONDICIONADO DE COTAS As únicas fontes de recursos da Classe para efetuar o pagamento do
+resgate das Cotas é a liquidação: (i) dos Direitos Creditórios pelos respectivos devedores; e (ii) dos Ativos Financeiros
+de Liquidez pelas respectivas contrapartes. Após o recebimento desses recursos e, se for o caso, depois de esgotados
+todos os meios cabíveis para a cobrança, extrajudicial ou judicial, dos referidos ativos, a Classe não disporá de quaisquer
+outras verbas para efetuar o resgate das Cotas, o que poderá acarretar prejuízo ao Cotista. Ademais, a Classe está
+exposta a determinados riscos inerentes aos Direitos Creditórios e Ativos Financeiros de Liquidez e aos mercados em
+que são negociados, incluindo a eventual impossibilidade de a GESTORA alienar ativos em caso de necessidade,
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 19 de 25
+
+[PAGINA 20]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+especialmente os Direitos Creditórios, devido à inexistência de um mercado secundário ativo e organizado para a
+negociação dessa espécie de ativo. Considerando-se a sujeição do resgate das Cotas à liquidação dos Direitos
+Creditórios e/ou dos Ativos Financeiros de Liquidez, conforme acima, não há como assegurar que os resgates das Cotas
+ocorrerão nas datas originalmente previstas, não sendo devido, nesta hipótese, pela Classe ou qualquer outra pessoa,
+incluindo o Administrador e o Custodiante, qualquer multa ou penalidade, de qualquer natureza. Havendo casos
+excepcionais de iliquidez dos ativos componentes da carteira da Classe, inclusive em decorrência de pedidos de
+resgates incompatíveis com a liquidez existente, poderá ser declarado o fechamento da Classe para a realização de
+resgates, conforme descrito neste Anexo. Neste caso, não serão devidos quaisquer valores a título de multa ou qualquer
+outra penalidade caso a Classe não conte com os recursos suficientes para efetuar o pagamento integral das Cotas cujo
+resgate foi solicitado.
+Capítulo XVI. Da Remuneração dos Prestadores de Serviço da CLASSE
+Artigo 44º A CLASSE está sujeita à taxa de administração de 0,10%% a.a. sobre o valor do patrimônio líquido da
+CLASSE, a qual remunera o ADMINISTRADOR e os demais prestadores de serviços da CLASSE, mas não inclui a
+remuneração dos prestadores de serviços de custódia e auditoria das demonstrações financeiras da CLASSE nem os
+valores correspondentes aos demais encargos da CLASSE, os quais serão debitados desta de acordo com o disposto
+neste Anexo e na Resolução.
+Parágrafo Primeiro – A taxa de administração deve ser provisionada diariamente (em base de 252 dias por ano) sobre
+o valor do patrimônio líquido da CLASSE e paga mensalmente, por períodos vencidos, até o 5º dia útil do mês
+subsequente.
+Parágrafo Segundo – Os pagamentos das remunerações aos prestadores de serviços podem ser efetuados
+diretamente pela CLASSE a cada qual, nas formas e prazos entre eles ajustados, até o limite da taxa de administração.
+Parágrafo Terceiro - A taxa de administração estabelecida acima constitui a taxa de administração mínima da
+SUBCLASSE (“Taxa de Administração Mínima”), ou seja, não compreende as taxas de administração das classes
+investidas pela CLASSE. Além da Taxa de Administração Mínima, a SUBCLASSE estará sujeita, ainda, às taxas de
+administração e taxas de qualquer outra natureza cobradas pelas classes investidas pela CLASSE.
+Artigo 45º A taxa máxima cobrada pelo serviço de custódia da CLASSE será de 0.006%% a.a. sobre o valor do
+patrimônio líquido, sendo garantida uma remuneração mínima mensal de R$260,00, a qual será corrigida anualmente
+de acordo com a variação do IGP-M (Índice Geral de Preços de Mercado) da Fundação Getúlio Vargas.
+Artigo 46º A CLASSE não cobra taxa de performance.
+Artigo 47º Não serão cobradas taxas de ingresso ou de saída.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 20 de 25
+
+[PAGINA 21]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Capítulo XVII. Liquidação
+Artigo 48º Na liquidação total ou parcial dos investimentos realizados pelo FUNDO, o produto oriundo de tal
+liquidação será utilizado para amortização das cotas de emissão do FUNDO, observadas as demais disposições deste
+Regulamento, salvo se a ADMINISTRADORA, de forma justificada, entender necessário reter parte ou a totalidade dos
+recursos obtidos com o desinvestimento para pagamento das despesas do FUNDO.
+Parágrafo Primeiro - Todas as amortizações de cotas realizadas nos termos do caput deste Artigo serão feitas a
+qualquer momento, de acordo com os procedimentos estabelecidos em Assembleia Geral de cotistas a ser realizada
+previamente à realização de tais amortizações.
+Parágrafo Segundo - Para fins de amortização de cotas, será considerada a participação do respectivo cotista no dia
+imediatamente anterior à data da amortização. Os pagamentos realizados pelo FUNDO a título de amortização das cotas
+serão deduzidos de eventuais despesas, tributos e taxas conforme estabelecido neste Regulamento.
+Parágrafo Terceiro - Os pagamentos a serem realizados pelo FUNDO a título de amortização das cotas poderão ser
+efetuados (i) em espécie, através de documento de ordem de pagamento (DOC) ou depósito em conta corrente do
+cotista; ou (ii) em outras formas, que não em espécie, desde que aprovado tal procedimento em Assembleia Geral de
+cotistas.
+Parágrafo Quarto - Todos os recursos recebidos pelo FUNDO não diretamente atribuíveis aos investimentos do FUNDO
+serão distribuídos entre os cotistas na proporção de suas respectivas participações
+Capítulo XVIII. Da Distribuição de Resultados
+Artigo 49º. As quantias que forem atribuídas à CLASSE a título de dividendos e/ou demais resultados oriundos dos
+ativos financeiros integrantes da carteira da CLASSE serão incorporados ao seu patrimônio.
+Capítulo XIX. Das Despesas da Classe
+Artigo 50º As despesas a seguir descritas constituem encargos desta CLASSE, se aplicável:
+i) Despesas com registros dos Direitos Creditórios.
+ii) Honorários e despesas do consultor especializado.
+iii) Honorários e despesas do agente de cobrança.
+Capítulo XX. Da Assembleia Especial de Cotistas
+Artigo 51º As matérias de interesse exclusivo de uma CLASSE ou SUBCLASSE serão deliberadas em Assembleia
+Especial de Cotistas da CLASSE ou da SUBCLASSE interessada, para a qual serão convocados somente os Cotistas
+de determinada CLASSE ou SUBCLASSE de cotas.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 21 de 25
+
+[PAGINA 22]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Parágrafo Primeiro - A convocação da Assembleia Especial poderá ser realizada por meio físico e/ou eletrônico e será
+encaminhada a cada Cotista da CLASSE, com no mínimo 10 dias de antecedência da data de sua realização, podendo
+votar, somente os cotistas inscritos no registro de cotistas na data da convocação da assembleia, seus representantes
+legais ou procuradores legalmente constituídos.
+Parágrafo Segundo - A Assembleia Especial será instalada com qualquer número de Cotistas e a participação destes,
+em sua totalidade, supre a falta de convocação.
+Parágrafo Terceiro - A critério exclusivo do ADMINISTRADOR, a Assembleia Especial poderá ser realizada de modo
+total ou parcialmente remoto. Neste sentido, os Cotistas poderão se manifestar de forma presencial e/ou por meio de
+voto escrito e/ou eletrônico, sendo admitidos e-mails oriundos de endereço previamente cadastrados, documentos
+assinados eletronicamente, ou a utilização de plataformas ou sistemas disponibilizados pelo ADMINISTRADOR.
+Parágrafo Quarto – As deliberações da Assembleia Especial serão tomadas por maioria dos votos dos Cotistas
+participantes, considerando a participação financeira de cada cotista no computo de voto.
+Artigo 52º. As matérias que sejam de interesse comum dos Cotistas de todas as CLASSES e SUBCLASSES, essas
+últimas, se houver, inclusive a alteração do Regulamento, deverão ser deliberadas, privativamente, em Assembleia
+Geral, para a qual serão convocados todos os Cotistas do FUNDO.
+Capítulo XXI. Mecanismos para Gerenciamento de Liquidez
+Artigo 53º Observado o caráter temporário e excepcional das atividades de administração e gestão exercidas pelo
+ADMNISTRADOR e GESTOR e limitando-se apenas ao gerenciamento dos ativos já existentes na carteira do FUNDO,
+sem aquisição de novos investimentos, serão observadas as condições dos Mecanismos para Gerenciamento de
+Liquidez, conforme aplicável.
+Artigo 54º Como forma de evitar ou mitigar as causas e os efeitos do risco de liquidez, a GESTORA poderá aplicar
+mecanismos de gerenciamento de liquidez de forma isolada ou cumulativa, visando o melhor interesse dos Cotistas e
+nos termos e limites definidos na sua política interna, não podendo ser responsabilizada por sua utilização, exceto nos
+casos de dolo ou má-fé.
+Artigo 55º A GESTORA poderá, unilateralmente, fechar a Classe para resgates diante de circunstâncias
+excepcionais de iliquidez ocasionadas inclusive, mas não limitadamente, por resgates incompatíveis com a liquidez
+existente na Classe ou pela deterioração da liquidez dos ativos detidos, circunstância em que as solicitações de resgate
+não convertidas até a data do fechamento serão canceladas.
+Artigo 56º Sem prejuízo do disposto na Política de Investimentos prevista neste Anexo, a Classe deverá manter,
+no mínimo, 1% (um por cento) de seu patrimônio líquido investido em Ativos Financeiros de Liquidez. Adicionalmente, e
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 22 de 25
+
+[PAGINA 23]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+se necessário, a GESTORA poderá estabelecer uma taxa mínima de conversão da carteira em caixa ou um percentual
+de liquidez imediato das transações de crédito, a ser definido nos termos da respectiva política interna de gerenciamento
+de risco de liquidez da GESTORA.
+Capítulo XXII. Da Insolvência da Classe
+Artigo 57º A existência de um passivo exigível superior ao ativo total da CLASSE configura um patrimônio líquido
+negativo. Nestas ocasiões, a liquidação integral do ativo da CLASSE não será suficiente para a satisfação das
+obrigações por ela assumidas.
+Artigo 58º A limitação da responsabilidade dos cotistas ao seu capital subscrito é uma faculdade da CLASSE,
+prevista no artigo 1.368-D, inciso I, do Código Civil. Desta forma, os cotistas não poderão ser demandados a arcar com
+quaisquer obrigações assumidas pela CLASSE em valor superior ao valor por eles subscritos, não havendo qualquer
+forma de solidariedade ou coobrigação dos cotistas.
+Artigo 59º Caso o ADMINISTRADOR verifique que o patrimônio líquido da CLASSE está negativo:
+(i) os Prestadores de Serviços Essenciais deverão observar o processo previsto na Resolução para essas
+situações;
+(ii) em sendo o caso, o ADMINISTRADOR deverá, obrigatoriamente, submeter à deliberação dos cotistas o pedido
+de declaração de insolvência da CLASSE;
+(iii) a deliberação dos Cotistas pela insolvência da classe de investimentos obriga o ADMINISTRADOR a requerer
+judicialmente a decretação de insolvência; e
+(iv) será aplicável o rito previsto nos artigos 955 a 965 do Código Civil, somente em relação à CLASSE, a que se
+atribuem as obrigações e dívidas que deram causa ao requerimento de decretação de insolvência.
+Artigo 60º O ADMINISTRADOR deverá verificar se o patrimônio líquido da Classe está negativo sempre que ocorrer
+qualquer das situações abaixo, sem prejuízo de outras que o ADMINISTRADOR considere como necessárias para fins
+dessa verificação:
+I. caso tome conhecimento de qualquer pedido de declaração judicial de insolvência do patrimônio da CLASSE;
+II. ocorrência de saldo de caixa negativo em qualquer das contas, de qualquer natureza, por meio das quais a
+CLASSE opera com ativos de sua carteira; e
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 23 de 25
+
+[PAGINA 24]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+III. oscilações relevantes nos valores dos ativos nos quais a CLASSE invista e de que tome conhecimento; e
+IV. houver divulgação de fato relevante no que diz respeito aos ativos integrantes da carteira da CLASSE.
+Capítulo XXIII. Do Encerramento da CLASSE
+Artigo 61º A liquidação da CLASSE poderá ser dar em razão de (a) resgate total de suas cotas; (b) deliberação dos
+Cotistas por meio de Assembleia de Cotistas; e (c) renúncia dos Prestadores de Serviços Essenciais, desde que não
+tenha ocorrido a substituição destes, observados os procedimentos e prazos dispostos na Resolução, nos termos da
+regulamentação atualmente vigente.
+Artigo 62º. Em todas as hipóteses expostas acima, a GESTORA realizará a venda dos ativos integrantes da carteira e,
+após terem sido descontadas as despesas provisionadas e/ou em aberto em nome da CLASSE, o ADMINISTRADOR
+promoverá a divisão do patrimônio líquido entre os Cotistas, na proporção de suas cotas, devendo os respectivos valores
+serem depositados em conta corrente de titularidade do respectivo Cotista.
+Artigo 63º. Na hipótese de liquidação da CLASSE por deliberação em Assembleia de Cotistas, a GESTORA deverá
+apresentar um plano de liquidação objetivamente definido e em seguida levado à deliberação dos Cotistas em
+Assembleia de Cotistas convocada para esse fim. O referido plano deverá conter a forma de pagamento dos valores
+devidos aos Cotistas e, se for o caso, cronograma de pagamentos e condições detalhadas para fins de seu devido
+cumprimento, sendo certo que o ADMINISTRADOR deverá suspender novas subscrições de cotas e, nas classes
+abertas, os pedidos de resgates, salvo se deliberado em contrário pelos Cotistas presentes e/ou manifestantes na
+Assembleia.
+Artigo 64º. O ADMINISTRADOR irá praticar todos os atos ou medidas necessárias à efetivação da liquidação da
+CLASSE e/ou do FUNDO, especialmente perante a Comissão de Valores Mobiliários, no prazo estipulado pela
+regulamentação em vigor.
+Artigo 65º. O auditor independente emitirá parecer sobre a demonstração da movimentação do patrimônio líquido,
+compreendendo o período entre a data das últimas demonstrações contábeis auditadas e a data da efetiva liquidação,
+manifestando-se sobre as movimentações ocorridas no período.
+Parágrafo Único. Deverá constar das notas explicativas às demonstrações contábeis, análise quanto aos Cotistas a
+terem os valores entregues ou não em condições equitativas e de acordo com a regulamentação pertinente, bem como
+quanto à existência ou não de débitos, créditos, ativos ou passivos não contabilizados.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 24 de 25
+
+[PAGINA 25]
+ANEXO DA CLASSE ÚNICA DO FC2 FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA
+CNPJ: 11.827.500/0001-18
+(“CLASSE”)
+Capítulo XXIV. Das Disposições Gerais
+Artigo 66º A CLASSE responde por todas as obrigações legais e contratuais por ela assumidas, não respondendo
+os prestadores de serviços por tais obrigações, salvo nas hipóteses de prejuízos causados quando procederem com
+dolo ou má-fé.
+Artigo 67º Em que pese a CLASSE ser parte de um fundo de investimento, a Lei de Liberdade Econômica (Lei n°
+13.874/2019) permite o estabelecimento de patrimônios segregados entre classes, com direitos e obrigações distintos
+entre si, de forma que o patrimônio líquido negativo da CLASSE não implique a transferência das obrigações e direitos
+a outras que integrem o mesmo fundo de investimento. Cada classe de investimentos no âmbito do fundo de
+investimento, inclusive a CLASSE, responde por suas próprias obrigações, em qualquer hipótese, não havendo
+solidariedade ou qualquer forma de coobrigação.
+Artigo 68º As informações cadastrais são de responsabilidade única e exclusiva dos Cotistas, os quais deverão
+manter seus dados cadastrais sempre atualizados.
+Parágrafo Único. A ausência de dados bancários válidos e/ou atualizados pode resultar no atraso ou na impossibilidade
+de pagamento de resgates e/ou amortizações aos cotistas, permanecendo os recursos à disposição destes até que o
+respectivo titular entre em contato com os Prestadores de Serviço Essenciais e/ou Distribuidor para fins de regularização
+dos referidos dados, não sendo tais recursos passíveis de qualquer atualização ou rentabilidade.
+Este Anexo é parte integrante do Regulamento que foi alterado por meio de Assembleia de Cotistas do FC2 FUNDO DE INVESTIMENTO
+EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA, realizada em 11 de
+dezembro de 2023
+Página 25 de 25
+

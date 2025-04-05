@@ -1,0 +1,25 @@
+{
+  "regulamento": {
+    "pagina_inicio": 1,
+    "pagina_fim": 20,
+    "titulo_parte": "REGULAMENTO DO BOTINA CASH FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO RESPONSABILIDADE ILIMITADA CAPÍTULO I. DEFINIÇÕES"
+  },
+  "anexos": [
+    {
+      "pagina_inicio": 21,
+      "pagina_fim": 23,
+      "titulo_parte": "ANEXO DESCRITIVO – CLASSE DE COTAS"
+    },
+    {
+      "pagina_inicio": 24,
+      "pagina_fim": 41,
+      "titulo_parte": "ANEXO NORMATIVO I. PORTANTO, A CLASSE ÚNICA ESTÁ SUJEITA AO RISCO DE PERDA SUBSTANCIAL"
+    },
+    {
+      "pagina_inicio": 42,
+      "pagina_fim": 44,
+      "titulo_parte": "ANEXO I - POLÍTICA DE INVESTIMENTO"
+    }
+  ],
+  "apendices": []
+}

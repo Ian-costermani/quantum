@@ -1,0 +1,1483 @@
+[PAGINA 1]
+REGULAMENTO
+DO
+JUGIS I PRIVATE CLAIMS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-
+PADRONIZADOS
+CNPJ/ME Nº 47.984.230/0001-04
+__________________________
+20 DE JANEIRO DE 2023
+__________________________
+Este fundo pode adquirir direitos creditórios em atraso (vencidos e não pagos), e o seu
+desempenho estará vinculado à capacidade de recuperação desses créditos ao longo do tempo.
+1/45
+
+[PAGINA 2]
+SUMÁRIO
+SUMÁRIO ......................................................................................................................................... 2
+CAPÍTULO DOIS – OBJETIVO E PÚBLICO-ALVO ............................................................................... 3
+CAPÍTULO TRÊS – ADMINISTRAÇÃO E GESTÃO .............................................................................. 4
+CAPÍTULO QUATRO - OUTROS PRESTADORES DE SERVIÇOS .......................................................... 8
+CAPÍTULO SETE - AQUISIÇÃO DE DIREITOS CREDITÓRIOS E CRITÉRIO DE ELEGIBILIDADE ........... 15
+CAPÍTULO OITO- POLÍTICA DE INVESTIMENTO, COMPOSIÇÃO E DIVERSIFICAÇÃO DA CARTEIRA DO
+FUNDO .......................................................................................................................................... 17
+CAPÍTULO NOVE - PATRIMÔNIO LÍQUIDO DO FUNDO E CRITÉRIOS DE AVALIAÇÃO DOS DIREITOS
+CREDITÓRIOS E DOS ATIVOS FINANCEIROS INTEGRANTES DA CARTEIRA DO FUNDO ................. 20
+CAPÍTULO DEZ - PROCEDIMENTOS DE COBRANÇA, PROCESSOS DE ORIGEM E DAS POLÍTICAS DE
+CONCESSÃO DOS DIREITOS CRÉDITÓRIOS .................................................................................... 21
+CAPÍTULO ONZE - CARACTERÍSTICAS, DIREITOS, CONDIÇÕES DE EMISSÃO, SUBSCRIÇÃO E
+INTEGRALIZAÇÃO DAS COTAS ....................................................................................................... 24
+CAPÍTULO DOZE - ASSEMBLEIA GERAL ......................................................................................... 25
+CAPÍTULO TREZE – CHAMADA DE CAPITAL E APORTE ADICIONAL DE RECURSOS NO FUNDO .... 32
+CAPÍTULO CATORZE - DISTRIBUIÇÃO DE RESULTADOS MEDIANTE AMORTIZAÇÃO E/OU RESGATE
+DE COTAS ...................................................................................................................................... 33
+CAPÍTULO QUINZE - ORDEM DE ALOCAÇÃO DOS RECURSOS ...................................................... 34
+CAPÍTULO DEZESSEIS - EVENTOS DE LIQUIDAÇÃO ....................................................................... 34
+CAPÍTULO DEZESSETE - ENCARGOS .............................................................................................. 35
+CAPÍTULO DEZOITO - DEMONSTRAÇÕES FINANCEIRAS ............................................................... 36
+CAPÍTULO DEZENOVE- DIVULGAÇÃO DE INFORMAÇÕES ............................................................. 37
+CAPÍTULO VINTE - FATORES DE RISCO .......................................................................................... 38
+CAPÍTULO VINTE E UM - DISPOSIÇÕES GERAIS ............................................................................. 45
+CAPÍTULO UM - DENOMINAÇÃO, FORMA E PRAZO DE DURAÇÃO
+2/45
+
+[PAGINA 3]
+1.1. O JUGIS I PRIVATE CLAIMS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-
+PADRONIZADOS (“Fundo”), disciplinado pela Resolução do Conselho Monetário Nacional nº
+2.907, de 29 de novembro de 2001, pela Instrução da Comissão de Valores Mobiliários (“CVM”)
+nº 356, de 17 de dezembro de 2001, conforme alterada (“Instrução CVM 356”), e pela Instrução
+da CVM nº 444, de 8 de dezembro de 2006, conforme alterada (“Instrução CVM 444”), e demais
+disposições legais e regulamentares aplicáveis, constituído sob a forma de condomínio fechado,
+é regido pelo presente regulamento (“Regulamento”).
+1.2. O Fundo terá prazo de duração de 7 (sete) anos, contados da primeira integralização das
+cotas do CSHG JUGIS I FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTOS
+EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS, inscrito no CNPJ sob o nº 47.984.230/0001-
+04 (“CSHG JUGIS I FICFIDC”), podendo o Fundo ser prorrogado exclusivamente na hipótese de
+prorrogação do CSHG JUGIS I FICFIDC, mediante respectiva aprovação em assembleia, nos
+termos do Capítulo Doze do presente Regulamento, em especial Mecanismos de Instrução de
+Voto, definido no referido capítulo (“Prazo de Duração”).
+CAPÍTULO DOIS – OBJETIVO E PÚBLICO-ALVO
+2.1. O objetivo do Fundo é proporcionar rendimento de longo prazo pela valorização de suas
+cotas (“Cotas”) aos seus cotistas (“Cotistas”) por meio da aplicação de parcela de seus recursos
+na aquisição dos ativos abaixo, denominados em conjunto os itens (i) e (ii) como “Ativos Objeto”:
+(i) direitos creditórios detidos contra pessoas jurídicas de direito privado oriundos de processos
+ou demandas judiciais ou arbitrais, independentemente de suas respectivas fases processuais
+(i.e. conhecimento, execução e recursal); e/ou
+(ii) honorários contratuais e/ou sucumbenciais relativos, direta ou indiretamente, aos ativos
+tratados no item (i) acima, emergentes de relações já constituídas pelo Fundo; e/ou
+(iii) demais ativos financeiros permitidos pela Instrução CVM 444 e pela Instrução CVM 356 que
+tenham como lastro e/ou garantia referidos Ativos Objeto (em conjunto com os Ativos Objeto,
+denominados “Direito(s) Creditório(s)").
+2.2. Os Ativos Objeto poderão, inclusive:
+i. ser de existência futura e montante desconhecido, desde que emergentes de relações já
+constituídas;
+3/45
+
+[PAGINA 4]
+ii. ser de natureza diversa, contanto que não sejam enquadráveis no disposto no inciso I do
+art. 2º da Instrução CVM 356; ou
+iii. ser adquiridos pelo Fundo juntamente com todos os deveres, direitos, garantias,
+privilégios, preferências e prerrogativas assegurados aos seus titulares, nos termos dos
+respectivos contratos de cessão, a serem celebrados pelo Fundo.
+2.3. O Fundo é destinado exclusivamente a investidor(es) profissional(is), assim definido(s)
+nos termos da regulamentação aplicável da CVM, qual seja o CSHG JUGIS I FUNDO DE
+INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-
+PADRONIZADOS, inscrito no CNPJ sob nº 47.984.217/0001-47 administrado pela Administradora
+e gerido pelo Gestor (“Cotistas”).
+CAPÍTULO TRÊS – ADMINISTRAÇÃO E GESTÃO
+3.1. As atividades de administração serão feitas pela MAF DISTRIBUIDORA DE TÍTULOS E
+VALORES MOBILIÁRIOS S.A., inscrita no CNPJ sob o nº 36.864.992/0001-42, com sede na Praia
+de Botafogo, nº 501, bloco I, 5º andar (parte), Botafogo, Rio de Janeiro/RJ, CEP 22250-040,
+sociedade devidamente autorizada pela CVM a exercer a atividade de administração de carteira
+de títulos e valores mobiliários, conforme Ato Declaratório nº 18.667, de 19 de abril de 2021
+(“Administradora”), que terá poderes para praticar todos os atos necessários à administração do
+Fundo, observadas a regulamentação em vigor e as limitações estabelecidas neste Regulamento.
+3.2. A Administradora tem as seguintes obrigações, sem prejuízo das demais obrigações
+previstas na legislação aplicável, neste Regulamento e nos demais documentos da operação:
+(i) cumprir tempestivamente as obrigações estabelecidas no artigo 34 da Instrução CVM
+356;
+(ii) disponibilizar aos Cotistas, anualmente, por correio eletrônico e no veículo utilizado para
+a divulgação de informações do Fundo (“Periódico”), além de manter disponíveis em sua sede e
+agências e nas instituições que distribuam Cotas, o valor do VPL (conforme definido abaixo) e das
+Cotas, e as rentabilidades acumuladas no mês e no ano civil a que se referirem;
+(iii) colocar à disposição do Cotista em sua sede, e nas instituições que distribuam Cotas, as
+demonstrações financeiras do Fundo, bem como os relatórios preparados pela auditoria
+independente;
+4/45
+
+[PAGINA 5]
+(iv) sem prejuízo de qualquer vedação acordada neste Regulamento e da observância dos
+procedimentos relativos às demonstrações financeiras do Fundo, previstas na regulamentação
+em vigor, manter, separadamente, registros analíticos com informações completas de toda e
+qualquer modalidade de negociação realizada entre a Administradora e o Fundo;
+(v) quando e se exigido pela legislação e regulamentação aplicáveis, providenciar, no mínimo
+trimestralmente, a atualização da classificação de risco das Cotas e dos demais ativos integrantes
+da carteira do Fundo pela agência de classificação de risco que vier a ser contratada para tanto;
+(vi) nos termos deste Regulamento, informar eventual rebaixamento da classificação de risco
+das Cotas imediatamente ao Cotista;
+(vii) assegurar que o responsável pela administração, gestão, supervisão, acompanhamento e
+prestação de informações do Fundo elabore os demonstrativos trimestrais referidos na Cláusula
+3.4 deste Regulamento; e
+(viii) fornecer informações relativas aos Direitos Creditórios adquiridos ao Sistema de
+Informação de Créditos do Banco Central do Brasil (SCR), nos termos da norma específica
+aplicável.
+3.3. É vedado à Administradora, em nome próprio:
+(i) prestar fiança, aval, aceite ou coobrigar-se sob qualquer outra forma nas operações
+realizadas pelo Fundo, inclusive quando se tratar de garantias prestadas às operações realizadas
+em mercados de derivativos;
+(ii) utilizar ativos de sua própria emissão ou coobrigação como garantia das operações
+realizadas pelo Fundo; e
+(iii) efetuar aportes de recursos no Fundo, de forma direta ou indireta, a qualquer título,
+ressalvada a hipótese de aquisição de Cotas.
+3.3.1. As vedações de que tratam as alíneas (i) a (iii) do caput desta Cláusula abrangem os
+recursos próprios das pessoas físicas e das pessoas jurídicas controladoras da Administradora,
+das sociedades por elas direta ou indiretamente controladas e coligadas ou outras sociedades
+sob controle comum, bem como os ativos integrantes das respectivas carteiras e os de sua
+emissão ou coobrigação.
+5/45
+
+[PAGINA 6]
+3.3.2. Excetuam-se do disposto nesta Cláusula, os títulos de emissão do Tesouro Nacional, os
+títulos de emissão do Banco Central do Brasil e os créditos securitizados pelo Tesouro Nacional,
+além dos títulos públicos estaduais.
+3.4. A Administradora deverá, nos termos da legislação e regulamentação aplicáveis, elaborar
+demonstrativo trimestral do Fundo, a ser enviado à CVM e mantido à disposição do Cotista, bem
+como submetido anualmente à auditoria independente, que evidencie que as operações
+realizadas pelo Fundo estão em consonância com sua política de investimento, de composição e
+de diversificação da carteira prevista neste Regulamento e com a regulamentação vigente, e que
+as negociações foram realizadas em condições correntes de mercado.
+3.4.1. Até a entrada em vigor da Resolução CVM nº 175 de 23 de dezembro de 2022 (“Resolução
+CVM 175 ”), caberá à Administradora prestar os serviços de representação legal do Fundo, em
+juízo e fora dele e, em especial, perante à CVM, sem prejuízo dos serviços desempenhados pelo
+Gestor, conforme atribuídos nos termos deste Regulamento e do contrato de gestão (“Contrato
+de Gestão”).
+3.4.1.1. Mediante vigência e atribuições estabelecidas aos prestadores de serviços essenciais de
+fundos de investimento estabelecidas na Resolução CVM 175 , Administradora e Gestor,
+conforme o caso, passarão , desde que não seja exigida a alteração do presente Regulamento
+por meio de assembleia geral de cotistas, a proceder à representação legal do Fundo, em juízo e
+fora dele, nos termos de tal resolução, independentemente do aditivo ao respectivo contrato,
+servindo a presente cláusula como comunicação. Em especial, porém não limitado a, no caso do
+Gestor, a representação legal do Fundo no que se refere à contratação de prestadores de
+serviços, tais como consultor especializado, originador, assessor jurídico e/ou agente de
+cobrança.
+3.5. É vedado ao Fundo receber dinheiro em espécie, seja decorrente de operações com os
+Direitos Creditórios ou dos Cotistas.
+3.6. Os serviços de gestão profissional da carteira do Fundo serão prestados com
+exclusividade pela JUGIS CAPITAL GESTÃO DE RECURSOS LTDA., inscrita no CNPJ sob nº
+46.350.241/0001-61, autorizada pela CVM a exercer a atividade de administração de carteira de
+títulos e valores mobiliários por meio do Ato Declaratório nº 20.222, de 05 de outubro de
+2022(“Gestor”), com sede na rua Jerônimo da Veiga, nº 45, Cj. 71, Itaim Bibi, São Paulo, Estado
+de São Paulo, CEP 04536-000, podendo praticar todos os atos de gestão da carteira do Fundo e
+exercer os direitos inerentes aos Direitos Creditórios e demais Ativos Financeiros dela
+6/45
+
+[PAGINA 7]
+integrantes, observadas a regulamentação em vigor e as limitações estabelecidas neste
+Regulamento e no Contrato de Gestão, com poderes inclusive para, em nome do Fundo:
+(i) contratar e negociar a aquisição, alienação e demais transações da carteira envolvendo:
+(a) os Direitos Creditórios, (b) os Ativos Financeiros; e/ou
+(ii) contratar e utilizar consultores especializados para realizar operações, podendo, ainda,
+firmar, quando necessário, todo e qualquer instrumento público ou particular, ou, ainda,
+documento relativo à negociação e contratação dos Direitos Creditórios e/ou dos Ativos
+Financeiros, incluídos os referidos intermediários, qualquer que seja a sua natureza, com poderes
+para representar o Fundo para todos os fins de direito, desde que para tais finalidades;
+(iii) exercer o direito de voto decorrente dos Direitos Creditórios e Ativos Financeiros detidos
+pelo Fundo, podendo tomar todas e quaisquer medidas que possam se tornar necessárias ao fiel
+cumprimento de seu mandato, e, em qualquer caso, sempre em estrita observância da política
+de exercício de direito de voto do Gestor, disponível no seu website www.jugis.com.br; e
+(iv) manter em seu quadro de executivos, atuando nas atividades diárias do Gestor, pelo
+Prazo do Fundo, o Sr. André Suguita, ressalvadas, em qualquer caso, as hipóteses de destituição
+do Gestor, conforme previstas no regulamento do Fundo e no Contrato de Gestão. (“Key-Man”).
+3.6.1. Não Concorrência do Gestor. Durante o Período de Investimentos dos Fundos Jugis I,
+conforme item 8.5.1. abaixo, sob sua exclusiva responsabilidade, o Gestor se compromete a não
+realizar investimentos que concorram, direta ou indiretamente, com os Fundos Jugis I, em
+especial a não realizar novas aquisições de ativos que atendam aos Critérios de Elegibilidade pelo
+JUGIS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO-PADRONIZADOS, inscrito no
+CNPJ sob o nº 44.395.279/0001-25, não obstante a possibilidade de manutenção dos ativos que
+atenderiam aos referidos critérios que já sejam detidos por tal fundo quando do início do Período
+de Investimentos, sem prejuízo de que possam ser adquirido por tal fundo demais ativos que não
+atendam aos Critérios de Elegibilidade.
+3.7. O Gestor adota política de exercício de voto em assembleias de titulares de ativos da
+carteira nos quais o Fundo tenha investido.
+3.8. A saída do Key Man do quadro de sócios do Gestor configura, nos termos do Contrato de
+Gestão, um evento de substituição do Gestor Com Justa Causa, excetuadas as seguintes
+hipóteses: (i) falecimento do Key Man; ou (ii) mediante comunicação prévia, pelo Gestor, com,
+no mínimo, 3 (três) meses de antecedência à saída do Key Man da atuação junto aos Fundos Jugis
+7/45
+
+[PAGINA 8]
+I e desde que tal situação não implique em descumprimento objetivo da obrigação de Não
+Concorrência do Gestor descrita no Regulamento dos Fundos Jugis I, caso seja aplicável.
+CAPÍTULO QUATRO - OUTROS PRESTADORES DE SERVIÇOS
+4.1. As atividades de custódia qualificada e escrituração de Cotas serão prestadas pela
+Administradora(“Custodiante”), que será responsável pelas seguintes atividades:
+(i) validar no momento da cessão os Direitos Creditórios em relação aos Critérios de
+Elegibilidade, conforme definidos na Cláusula 7.1 deste Regulamento;
+(ii) receber e verificar, no momento ou após a cessão ao Fundo, qualquer documentação que
+evidencie o lastro dos Direitos Creditórios ou relacionado a tal, de modo a confirmar a devida
+validade e existência dos Direitos Creditórios (“Documentos Comprobatórios”);
+(iii) durante o funcionamento do Fundo, em periodicidade trimestral, verificar os
+Documentos Comprobatórios referentes aos Direitos Creditórios;
+(iv) providenciar a liquidação física e financeira dos Direitos Creditórios evidenciados pelos
+respectivos contratos de cessão e Documentos Comprobatórios;
+(v) fazer a custódia e a guarda dos Documentos Comprobatórios e da documentação relativa
+aos Ativos Financeiros integrantes da carteira do Fundo;
+(vi) diligenciar para que sejam mantidos, a suas expensas, por si ou por empresa especializada
+independente, atualizados e em perfeita ordem, os Documentos Comprobatórios, com
+metodologia preestabelecida e de livre acesso para a empresa de auditoria independente e os
+órgãos reguladores; e
+(vii) cobrar e receber, em nome do Fundo, pagamentos, resgate de títulos ou qualquer outra
+renda relativa aos Direitos Creditórios e aos Ativos Financeiros integrantes da carteira do Fundo,
+diretamente em:
+a) conta de arrecadação de titularidade do Fundo; ou
+b) conta escrow instituída pelas partes junto a instituições financeiras, sob contrato,
+destinada a acolher depósitos a serem feitos pelo devedor e ali mantidos em custódia, para
+liberação após o cumprimento de requisitos especificados e verificados pelo Custodiante.
+8/45
+
+[PAGINA 9]
+4.2. Serão considerados Documentos Comprobatórios dos Direitos Creditórios, pelo menos, os
+seguintes, sem prejuízo de demais que a Administradora, Gestor e/ou o Custodiante entenderem
+necessários:
+(i) o parecer legal, a ser emitido e assinado por um assessor jurídico;
+(ii) cópia das principais peças do processo, sentenças e/ou despacho e alvarás, referentes aos
+Direitos Creditórios; e
+(iii) após a aquisição dos Direitos Creditórios pelo Fundo, os relatórios de acompanhamento,
+que serão emitidos e atualizados por um assessor jurídico sempre que solicitado pelo(a) Gestor,
+Administradora e/ou Custodiante, os quais descreverão, pelo menos: (i) as ocorrências havidas
+no andamento das ações judiciais que originaram os Direitos Creditórios, se aplicável; e (ii) o valor
+estimado dos Direitos Creditórios.
+4.2.1. A verificação do lastro dos Direitos Creditórios, referida na Cláusula 4.1, inciso (ii) acima,
+será feita trimestralmente, de forma individualizada e integral, por meio da verificação do
+Relatório Trimestral, observado o Critério de Elegibilidade previsto neste Regulamento.
+4.2.2. Sem prejuízo de sua responsabilidade, o Custodiante poderá contratar, conforme a
+legislação em vigor, terceiro para efetuar a guarda dos Documentos Comprobatórios, nos termos
+da Cláusula 4.1, inciso (v) acima, bem como para realização da auditoria trimestral de lastro
+prevista no parágrafo acima.
+4.2.3. Para a verificação de lastro dos Direitos Creditórios e para a guarda dos Documentos
+Comprobatórios, só poderão ser contratados pelo Custodiante prestadores de serviço que não
+sejam:
+(i) originadores de Direitos Creditórios;
+(ii) o Consultor Especializado;
+(iii) Emissores ou Cedentes; ou
+(iv) o Gestor.
+4.3. O Custodiante será responsável pela custódia, administração, cobrança e/ou guarda dos
+documentos relativos aos Ativos Financeiros e aos Direitos Creditórios integrantes da carteira do
+Fundo, os quais deverão, conforme o caso, ser registrados e/ou mantidos:
+9/45
+
+[PAGINA 10]
+(i) em conta de depósito diretamente em nome do Fundo;
+(ii) em contas específicas abertas no Sistema Especial de Liquidação e de Custódia – Selic;
+(iii) em sistemas de registro e de liquidação financeira de ativos autorizados pelo Banco
+Central do Brasil; ou
+(iv) em outras entidades autorizadas à prestação de serviços de custódia pelo Banco Central
+do Brasil e/ou pela CVM.
+4.4. O Fundo não contará com qualquer garantia da Administradora, do Gestor, do
+Custodiante, do Consultor Especializado, dos Cedentes ou Emissores, conforme o caso, de
+qualquer mecanismo de seguro ou, ainda, do Fundo Garantidor de Créditos – FGC. Além disso,
+os investimentos do Fundo estão sujeitos aos fatores de risco descritos no Capítulo Vinte deste
+Regulamento.
+4.5. Sem prejuízo da sua responsabilidade, nos termos deste Regulamento e da legislação e
+regulamentação vigente, o Fundo contratou, nos termos do respectivo Contrato de Consultoria
+Especializada e deste Regulamento, a REKEEP TECNOLOGIA LTDA., pessoa jurídica de direito
+privado, inscrita no CNPJ/MF sob o n° 47.753.560/0001-80, com sede na Avenida Nossa Senhora
+da Luz, nº 160, Ap. 01, Bairro Bacacheri, na Cidade de Curitiba, Estado do Paraná, CEP 82.510-
+020, como Consultor Especializado para prestar serviços de consultoria especializada e
+processamento dos Direitos Creditórios a serem adquiridos pelo Fundo (“Consultor
+Especializado”).
+4.5.1. A cobrança dos Direitos de Crédito inadimplidos será realizada de acordo com o Capítulo
+Dez a este Regulamento, o qual contém a descrição detalhada da atual Política de Cobrança
+adotada pelo Fundo.
+4.5.2. O Consultor Especializado poderá ser destituído de suas funções no Fundo, de acordo
+com o respectivo contrato de prestação de serviços e observado o Capítulo Dez deste
+Regulamento e/ou conforme disposições constantes nos Compromissos de Investimentos.
+4.5.3. Caso o Consultor Especializado, por qualquer dos motivos abaixo, venha a deixar,
+voluntária ou involuntariamente, a prestação de serviços aos Fundos Jugis I, conforme o caso,
+independentemente de prazos de notificação, e mediante aprovação em assembleia geral de
+cotistas do CSHG JUGIS I FICFIDC com instrução de voto ao Gestor para aprovação em assembleia
+de cotistas do Fundo, a serem convocadas nos termos da regulamentação em vigor e
+10/45
+
+[PAGINA 11]
+regulamentos , tal prestador de serviços ficará sujeito às penalidades de indenização e multa,
+previstas nos respectivos contratos de prestação de serviços e/ou nos Compromissos de
+Investimentos.
+CAPÍTULO CINCO – SUBSTITUIÇÃO E RENÚNCIA DOS PRESTADORES DE SERVIÇO
+5.1. Substituição da Administradora e/ou Gestor. A Administradora deverá convocar
+assembleia geral de cotista do CSHG JUGIS I FICFIDC para deliberar sobre a substituição da
+Administradora e/ou do Gestor do Fundo (no caso do Gestor com Justa Causa), que será aplicável
+a todos Fundos Jugis I, conforme definição abaixo, mediante comprovação de ocorrência de
+qualquer das hipóteses de Justa Causa, nos termos do Contrato de Gestão e/ou nos
+Compromissos de Investimento, e desde que observados os critérios do Capítulo Doze do
+presente Regulamento.
+5.2. Substituição do Gestor sem Justa Causa Observado o disposto no Capítulo Doze abaixo,
+a substituição do Gestor nos Fundos Jugis I que seja decorrente de qualquer outra hipótese que
+não estejam diretamente relacionada à saída por Justa Causa, configurará, mediante aprovação
+em assembleia geral de cotistas dos Fundos Jugis I, em sua destituição sem Justa Causa (“Saída
+sem Justa Causa do Gestor”), de modo que o Gestor, mediante ocorrência, continuará a perfazer
+jus a remuneração prevista no Contrato de Gestão e nos Compromissos de Investimentos.
+5.3. Renúncia dos Prestadores de Serviços do Fundo. A Administradora, Custodiante,
+Consultor Especializado, Assessor(es) Jurídico(s) e/ou o Gestor, conforme o caso, por meio de
+carta com aviso de recebimento endereçado ao Cotista, sempre com aviso prévio conforme
+definido no respectivo contrato de prestação de serviço (“Prazo de Renúncia”), pode(m)
+renunciar seus cargos, nos termos dos respectivos contratos de prestação de serviços.
+5.3.1. Na hipótese de Renúncia da Administradora ou do Gestor e nomeação de nova instituição
+para prestação do respectivo serviço, conforme instrução de voto e deliberação em assembleia
+geral dos Fundos Jugis I, a Administradora e/ou o Gestor, conforme o caso, continuará(ão)
+obrigada(s) a prestar o(s) respectivo(s) serviço(s) de administração e/ou de gestão da carteira do
+Fundo até o fim do Prazo de Renúncia, podendo tal prazo ser antecipado no caso de haver
+prestador de serviços devidamente constituído e eleito para tanto.
+5.4. Substituição dos Prestadores de Serviço Essenciais. No caso dos prestadores de serviços
+essenciais do Fundo, isto é, aqueles que sejam a Administradora, o Gestor e/ou Custodiante
+(“Prestadores de Serviço Essenciais”), deverá a Administradora imediatamente convocar
+assembleia geral dos Fundos Jugis I, conforme aplicável, para decidir sobre a sua substituição ou,
+11/45
+
+[PAGINA 12]
+ainda, sobre a liquidação antecipada do Fundo, mediante observância do Mecanismo de
+Instrução de Voto;
+5.5. A Administradora contratará, preferencialmente, a Ernst & Young e/ou a KPMG Auditores
+Independentes, para a realização da auditoria dos Fundos Jugis I, não obstante a possibilidade de
+que a Administradora venha a contratar outros prestadores de serviços desta natureza para os
+Fundos Jugis I, em qualquer caso, a seu exclusivo critério, sem a necessidade de aprovação dos
+cotistas, conforme estabelecido pela CVM, e desde que seja uma empresa reconhecida de
+primeira linha (“Big Four”).
+5.6. Fundos Jugis I. Mediante o recebimento, pela Administradora, de comunicação de
+Renúncia do Gestor em quaisquer dos Fundos Jugis I (abaixo definido), bem como mediante
+deliberação nas respectivas assembleias gerais e observância do Mecanismo de Instrução de
+Voto e independentemente da modalidade de saída do Gestor (ou seja, Saída Com Justa causa
+ou Saída Sem Justa Causa), a Administradora deverá diligenciar para realizar as Assembleias
+Gerais dos Fundos Jugis I, conforme aplicável, cuja a ordem do dia deverá ser a substituição do
+Prestador de Serviço Essencial o qual renunciou. Para tanto, a Administradora deverá receber do
+Gestor Instrução de Voto para se manifestar nas assembleias dos Fundos Jugis I, exceto se
+aprovado em contrário de forma específica e expressa nas respectivas assembleias dos Fundos
+Jugis I, sendo estes considerados os seguintes fundos:
+(i) CSHG JUGIS I FICFIDC, inscrito no CNPJ sob o nº 47.984.217/0001-47;
+(ii) JUGIS I PRECATÓRIOS FIDC NP, inscrito no CNPJ sob o nº 47.984.241/0001-86;
+(iii) O Fundo; e
+(iv) JUGIS I FUNDO DE INVESTIMENTO MULTIMERCADO – CRÉDITO PRIVADO (“JUGIS I FIM
+CP”).
+5.7. Sem prejuízo do disposto acima, o Consultor Especializado poderá ser destituído de suas
+funções, mediante aprovação em Assembleia Geral, nos termos acima, e desde que observado o
+disposto nos respectivos regulamentos dos Fundos Jugis I, sem prejuízo do disposto nos
+respectivos contratos de prestação de serviços do Consultor Especializado.
+CAPÍTULO SEIS – DAS TAXAS DE ADMINISTRAÇÃO, PERFORMANCE, CUSTÓDIA, ENTRADA
+E/OU SAÍDA DO FUNDO, E DEMAIS TAXAS DO FUNDO
+6.1. Pelos serviços de administração, gestão, custódia, controladoria e escrituração do Fundo,
+não serão cobradas taxas de administração, entrada e/ou saída do Fundo, não obstante as
+remunerações devidas no âmbito do CSHG JUGIS I FICFIDC.
+12/45
+
+[PAGINA 13]
+6.2. Não obstante, poderá haver cobrança de Taxa Comercial e Taxa Comercial Adicional
+(abaixo definidos) para remuneração do Consultor Especializado, conforme abaixo.
+6.3. O Fundo pagará ao Consultor Especializado remuneração variável (“Taxa Comercial”)
+pelos serviços comercial e de processamento dos Direitos Creditórios adquiridos, apurada
+conforme abaixo, a ser paga pelo Fundo até o 5º (quinto) Dia Útil do mês subsequente ao mês
+da respectiva Data de Aquisição e Pagamento do respectivo Direito Creditório.
+Taxa Comercial = (Percentual Máximo x Valor Líquido) – Preço de Aquisição
+Onde:
+“Percentual Máximo” percentual, especificado em tabela de preços enviada
+pelo Gestor à Administradora, multiplicado pelo Valor Líquido na data da
+respectiva cessão de cada Direito Creditório;
+“Valor Líquido”: valor atualizado dos Direitos Creditórios efetivamente cedidos
+ao Fundo;
+“Preço de Aquisição”: valor pago ao Cedente pelo Fundo para aquisição dos
+Direitos Creditórios.
+6.3.1. Serão deduzidas da Taxa Comercial eventuais despesas incorridas junto a eventuais
+intermediários para a aquisição dos Direitos Creditórios que tenham sido pagas diretamente pelo
+Fundo a tais intermediários.
+6.4. Ademais, o Consultor Especializado poderá fazer jus a uma remuneração variável, a título
+de taxa de performance, nos termos abaixo (“Taxa Comercial Adicional”).
+6.4.1. A Taxa Comercial Adicional, se e quando devida, será paga diretamente ao Consultor
+Especializado, conforme abaixo:
+a) Uma vez que o Cotista do Fundo receber retorno a título de amortização de cotas equivalente
+ao capital integralizado acrescido de 2,75% (dois inteiros e setenta e cinco décimos por cento) ao
+mês (“Hurdle I”), será devida, ao consultor especializado, Taxa Comercial Adicional em montante
+correspondente a 20% (vinte por cento) do que exceder o Hurdle I até o Hurdle II, definido abaixo.
+13/45
+
+[PAGINA 14]
+b) Uma vez que o Cotista do Fundo receber retorno a título de amortização de cotas
+equivalente ao capital integralizado acrescido de 3,25% (três inteiros e vinte e cinco décimos por
+cento) ao mês (“Hurdle II’ e, em conjunto com Hurdle I “Hurdles”), líquido dos pagamentos do
+Hurdle I, será devida Taxa Comercial Adicional ao consultor especializado em montante
+correspondente a 50% (cinquenta por cento) do que exceder o Hurdle II.
+6.4.2. Os valores devidos como Taxa Comercial Adicional serão provisionados diariamente pelo
+Fundo, apurados em cada amortização das Cotas ou no resgate das Cotas e pago em até 5 (cinco)
+dias úteis após a data a que se refere.
+6.4.3. A Taxa Comercial Adicional será calculada individualmente em relação a cada cotista do
+Fundo e separadamente por aquisição das cotas (método do passivo).
+6.4.4. Na apuração da Taxa Comercial Adicional os valores serão apropriados diariamente no
+patrimônio líquido do Fundo, utilizando dos Hurdles pro rata temporis.
+6.4.5. Para efeito de cálculo da Taxa Comercial Adicional, será considerado como início do
+período de apuração a data-base utilizada para apuração da última cobrança efetuada (“Data-
+Base”). Para as cotas subscritas ou adquiridas após a Data-Base, será utilizada como Data-Base a
+data de subscrição ou aquisição das respectivas cotas pelo cotista do Fundo.
+6.4.6. É vedada a cobrança de Taxa Comercial Adicional quando o valor da cota do Fundo for
+inferior ao valor da cota na Data-Base (“Cota-Base”). Fica estabelecido que montantes
+distribuídos aos cotistas a título de amortização ou repasse de dividendos após a última cobrança
+da taxa de performance serão descontados do valor da Cota-Base.
+6.4.7. Nos termos da regulamentação em vigor, a Administradora, mediante solicitação do
+Gestor, poderá prorrogar a cobrança da Taxa Comercial Adicional por um ou mais períodos de
+apuração, mediante o envio de comunicação pela Administradora aos cotistas do Fundo a cada
+período prorrogado.
+6.4.8. Sem prejuízo do disposto acima, os fundos nos quais o Fundo investe seus recursos
+podem vir a cobrar as taxas referidas acima.
+6.5. O Consultor Especializado será o único responsável por todas e quaisquer despesas que
+tiver ou vier a incorrer, necessárias à prestação dos serviços, incluindo, sem limitação, a
+contratação e o treinamento de pessoal, a contratação de serviços de terceiros, o
+14/45
+
+[PAGINA 15]
+desenvolvimento de rotinas, sistemas ou programas de computação, a aquisição de máquinas e
+equipamentos.
+6.5.1. Qualquer despesa incorrida pelo Consultor Especializado que seja, em tese, de
+responsabilidade do Fundo, somente será reembolsada se tiver sido prévia e expressamente
+autorizada, por escrito, pela Administradora, sendo necessária, ainda, a apresentação da
+respectiva nota fiscal e eventuais documentos comprovatórios considerados necessários pela
+Administradora.
+6.6. Será devida à Administradora uma remuneração de R$ 1.000,00 (mil reais) por
+Assembleia Geral dos Fundos Jugis I, pela elaboração dos documentos necessários para sua
+realização, e paga pelo CSHG Jugis I FICFIDC como encargo.
+CAPÍTULO SETE - AQUISIÇÃO DE DIREITOS CREDITÓRIOS E CRITÉRIO DE ELEGIBILIDADE
+7.1. O Fundo somente poderá adquirir Direitos Creditórios que se enquadrem nas condições
+abaixo (“Critério de Elegibilidade”):
+a) Os Direitos Creditórios deverão estar livres e desembaraçados de quaisquer ônus ou
+gravames, bem como não poderão ter sido objeto de cessão nem promessa de cessão a terceiros,
+na parcela que será objeto de cessão para o Fundo;
+b) A aquisição dos Direitos Creditórios pelo Fundo ocorrerá de maneira irrevogável e
+irretratável, com a transferência, para o Fundo, em caráter definitivo com ou sem direito de
+regresso contra o Cedente ou o Emissor, conforme o caso, da plena titularidade dos Direitos
+Creditórios, compreendendo todos os direitos, principais e acessórios, incluindo multas, juros de
+mora, atualização monetária e demais ações, privilégios e garantias atribuídas originalmente ao
+Cedente ou Emissor; e
+c) A transferência dos Direitos Creditórios ao Fundo será realizada, conforme o caso, de
+acordo com o disposto no respectivo contrato de cessão e/ou outro documento aplicável, nos
+termos ali previstos. A obrigatoriedade de registro em cartório do referido contrato de cessão
+e/ou outro documento aplicável constará do respectivo documento.
+d) Tenham sido objeto de prévia análise, enviada por e-mail ao Custodiante pelo Consultor
+Especializado, validado pelo Gestor e Consultor Especializado conjuntamente, nos termos
+Cláusula 7.2. abaixo, com definição do Preço de Aquisição e aprovação pela Gestora, nos termos
+previstos neste Regulamento e/ou nos respectivos contratos de prestação de serviços firmados
+15/45
+
+[PAGINA 16]
+com (i) a Gestora; e/ou (ii) o Consultor Especializado e/ou assessor jurídico contratados pelo
+Fundo (aqueles relacionados no subitem (ii) designados conjuntamente como “Prestadores de
+Serviços Não Essenciais”), conforme o caso.
+7.2. Condições de Cessão. A formalização da cessão dos Direitos Creditórios ao Fundo deverá
+observar os procedimentos abaixo descritos, conforme as datas especificadas, sem prejuízo de
+outras disposições previstas no respectivo contrato de consultoria especializada e contrato de
+cessão, conforme o caso:
+a) O Consultor Especializado identificará as condições de cessão dos Direitos Creditórios que
+atendam aos Critérios de Elegibilidade, cujos Cedentes estejam interessados em cedê-los ao
+Fundo e encaminhará, conforme o caso, oferta do Cedente diretamente ao Gestor para aquisição
+de referidos Direitos Creditórios pelo Fundo. Após referida identificação, o Consultor
+Especializado deverá: (i) verificar a legitimidade do Cedente para realizar a cessão; (ii) verificar,
+se for o caso, a existência de honorários devidos aos patronos das ações que originaram os
+Direitos Creditórios, a existência de débitos do Cedente perante o devedor do respectivo Direito
+Creditório e tributos incidentes sobre os mesmos; e (iii) calcular o valor atualizado dos Direitos
+Creditórios a serem adquiridos pelo Fundo e o valor líquido disponível para aquisição.
+(i) Direito de Preferência: sem prejuízo do disposto acima, nos termos do contrato de prestação
+de serviços, o Consultor Especializado deverá respeitar e apresentar ao Fundo os Direitos
+Creditórios sujeitos ao Direito de Preferência.
+(ii) Independentemente de aprovação em assembleia geral de cotistas em quaisquer dos
+Fundos Jugis I e/ou dos Mecanismos de Instrução de Voto, mediante avaliação e verificação
+pelo Gestor, caso o Consultor Especializado incorra em descumprimento da obrigação tratada
+no item acima, tal descumprimento lhe implicará em obrigação de indenizar o Fundo em
+montante equivalente ao valor da cessão de tal Direito Creditório, devendo ser paga no prazo
+de 3 (três) Dias Úteis, contados de notificação formal, a ser previamente enviada pelo Gestor
+ao Consultor Especializado, em qualquer caso, mantendo a Administradora em cópia.
+b) A análise jurídica e emissão de parecer técnico/legal sobre os Direitos Creditórios a serem
+adquiridos ficará a cargo do assessor jurídico especializado a ser contratado pelo Fundo.
+c) O Gestor será responsável pelo cálculo do Preço de Aquisição, nos termos do item 3.6
+acima. O Gestor deverá avaliar e aprovar toda e qualquer aquisição, observando o cumprimento
+dos Critérios de Elegibilidade, independentemente de preço do Direito Creditório e/ou do
+Desembolso Máximo.
+16/45
+
+[PAGINA 17]
+d) Aprovado o Preço de Aquisição, emitido parecer jurídico e minuta da documentação
+necessária para formalização da cessão, cada Consultor Especializado, conforme o caso, enviará
+ao Custodiante, com cópia à Administradora e ao Gestor, arquivo eletrônico contendo os
+documentos supracitados. Após o recebimento deste arquivo eletrônico, o Custodiante deverá
+verificar o enquadramento dos Direitos Creditórios aos Critérios de Elegibilidade descritos neste
+Regulamento.
+e) Após a confirmação da observância dos Direitos Creditórios aos itens acima, a
+Administradora aprovará ou não a aquisição de referidos Direitos Creditórios em um prazo de
+até 5 (cinco) dias úteis.
+f) Superadas todas as condições acima, na data de aquisição, o Fundo, representado pelo
+Gestor, deverá formalizar o contrato de cessão junto ao Cedente, para aquisição dos Direitos
+Creditórios, bem como determinar ao Custodiante a realização do pagamento do Preço de
+Aquisição, por meio de transferência bancária, dentro do prazo máximo estabelecido em data
+prevista no respectivo contrato de cessão.
+g) Contrato de cessão e/ou outro documento aplicável necessário para a formalização da
+referida aquisição do Direito Creditório deverá constar os Critérios de Elegibilidade.
+7.3. O Gestor poderá autorizar a alienação ou permuta onerosa dos Direitos Creditórios
+integrantes da carteira do Fundo a terceiros ou aos Devedores por meio de acordos com deságio.
+7.4. O Custodiante será responsável por verificar e validar o atendimento do Critério de
+Elegibilidade a cada aquisição de Direitos Creditórios pelo Fundo.
+7.5. O Custodiante somente realizará a liquidação financeira da aquisição dos Direitos
+Creditórios após o recebimento dos documentos listados nos termos deste Capítulo Sete.
+CAPÍTULO OITO- POLÍTICA DE INVESTIMENTO, COMPOSIÇÃO E DIVERSIFICAÇÃO DA CARTEIRA
+DO FUNDO
+8.1. Em até 90 (noventa) dias corridos contados da data de integralização da Emissão Inicial
+(conforme abaixo definida), no mínimo 50% (cinquenta por cento) do VPL será representado por
+Direitos Creditórios (“Alocação Mínima em Direitos Creditórios”). O Fundo poderá alocar até
+100% (cem por cento) de seus recursos em Direitos Creditórios.
+17/45
+
+[PAGINA 18]
+8.2. O Fundo poderá alocar até 100% (cem por cento) de seu Patrimônio Líquido em um único
+Direito Creditório ou em diversos Direitos Creditórios de um mesmo devedor, em observância ao
+disposto no Artigo 8º da Instrução CVM 444 e no Artigo 40-A da Instrução CVM 356.
+8.2.1. Não obstante o disposto acima, o Fundo não poderá adquirir um único Direito Creditório
+integral ou parcialmente, por desembolso financeiro máximo que supere R$ 12.000.000,00 (doze
+milhões de reais) (“Desembolso Máximo”).
+8.3. Observados os limites impostos pela legislação em vigor e no presente Regulamento, o
+Fundo poderá manter a totalidade dos recursos não alocados em Direitos Creditórios nos ativos
+financeiros a seguir descritos (“Ativos Financeiros”):
+(i) moeda corrente nacional;
+(ii) títulos de emissão do Tesouro Nacional;
+(iii) títulos de emissão do Banco Central do Brasil ou de instituição financeira considerada por
+agência classificadora de risco em funcionamento no país como de baixo risco de crédito, tais
+como certificados de depósitos bancários;
+(iv) cotas de emissão de fundos de investimento classe renda fixa ou referenciado DI; e
+(v) operações compromissadas lastreadas nos ativos previstos no inciso (ii) acima.
+8.4. Observado o disposto na Cláusula 8.2. acima, até 100% (cem por cento) dos Ativos
+Financeiros poderá ser de emissão e/ou coobrigação de uma mesma instituição, desde que
+respeitado o previsto no artigo 40-A da Instrução CVM 356.
+8.5. Não obstante o disposto no item 8.1 acima, pelo período de até 4 (quatro) anos, contados
+da data da primeira integralização de cotas do CSHG JUGIS I FICFIDC, o Gestor poderá realizar
+investimentos nos Fundos Jugis I até o limite do Capital Comprometido pelos Cotistas do CSHG
+JUGIS I FICFIDC nos termos dos respectivos compromissos de investimentos (“Capital
+Comprometido”, “Período de Investimentos” e “Compromissos de Investimento”,
+respectivamente) e, portanto, realizar Chamadas de Capital até o limite do Capital
+Comprometido.
+8.5.1. Os rendimentos decorrentes da variação positiva do capital efetivamente integralizado
+pelos cotistas neste Fundo, somente poderão ser reinvestidos no Fundo após os cotistas terem
+recebido 100% do capital investido neste Fundo.
+8.5.2. Ressalvado o disposto acima, o Gestor não poderá realizar novas Chamadas de Capital
+após o término do Período de Investimentos para novos investimentos pelo Fundo.
+18/45
+
+[PAGINA 19]
+8.5.3. Uma vez encerrado o Período de Investimentos, o Gestor somente poderá realizar novas
+Chamadas de Capital até o limite do Capital Comprometido para pagamento de taxas de despesas
+dos Fundos Jugis I, podendo, se necessário, convocar Assembleia Geral de acordo com os
+respectivos regulamentos dos Fundos Jugis I para o devido cumprimento de toda e qualquer
+obrigação financeira pertinente aos Fundos Jugis I, no caso de terem sido realizadas Chamadas
+de Capital correspondentes a 100% (cem por cento) do Capital Comprometido pelos cotistas dos
+Fundos Jugis I, nos termos da regulamentação em vigor.
+8.5.4. Não obstante o disposto acima, uma vez encerrado o Período de Investimentos, o Gestor
+deverá realizar desinvestimentos nas carteiras dos Fundos Jugis I visando a amortização e resgate
+das cotas dos Fundos Jugis I, objetivando, em qualquer caso, à liquidação integral dos Fundos
+Jugis I no Prazo de Duração, exceto se expressamente aprovado em contrário em Assembleia
+Geral do CSHG JUGIS I FICFIDC, com respectiva instrução de voto ao Gestor para eventual
+prorrogação ou antecipação de tais períodos no Fundo e/ou em quaisquer dos Fundos Jugis I.
+8.6. É vedado à Administradora, ao Gestor, Consultor Especializado e/ou ao Custodiante ou
+partes a eles relacionadas, tal como definidas pelas regras contábeis que tratam desse assunto,
+ceder ou originar, direta ou indiretamente, Direitos Creditórios ao Fundo, sendo que o Fundo
+poderá vender ou comprar Direitos Creditórios de ou para fundos administrados e/ou geridos
+pela Administradora, pelo Gestor e/ou pelo Custodiante, conforme aplicável.
+8.6.1. A Administradora e o Gestor mantêm mecanismos e sistemas de segregação das suas
+atividades, nos termos da regulamentação em vigor. Em virtude da referida segregação de
+atividades, não há possibilidade de serem configurados eventuais conflitos de interesses entre
+os referidos prestadores de serviços.
+8.7. O Fundo não realizará operações de day trade, assim consideradas aquelas iniciadas e
+encerradas no mesmo dia, independentemente do Fundo possuir estoque ou posição anterior
+do mesmo Ativo Financeiro.
+8.8. Os percentuais de composição, concentração e diversificação da carteira do Fundo
+referido neste Capítulo serão cumpridos diariamente, com base no VPL do Dia Útil
+imediatamente anterior de cada cálculo dos percentuais de composição, concentração e
+diversificação da carteira.
+8.9. Na hipótese de desenquadramento do Fundo com relação à Alocação Mínima em Direitos
+Creditórios por período superior a 90 (noventa) dias consecutivos contados a partir da data da
+19/45
+
+[PAGINA 20]
+primeira integralização da Emissão Inicial (“Prazo para Reenquadramento”), a Administradora
+deverá convocar, no 1º (primeiro) Dia Útil após o encerramento do Prazo para
+Reenquadramento, Assembleia Geral para deliberar sobre:
+(i) aquisição de Direitos Creditórios para fins de reenquadramento da carteira;
+(ii) realização de Amortização Extraordinária (conforme definido nos termos da Cláusula 12.1
+(xiii);
+(iii) liquidação antecipada do Fundo, mediante resgate das Cotas.
+8.9.1. Caso os cotistas reunidos na Assembleia Geral prevista no item (iii) acima decidam pela
+não liquidação do Fundo ("Cotistas Dissidentes”) (continuidade do Fundo), os Cotistas
+Dissidentes terão o direito de solicitar o resgate de suas Cotas. Nesse caso, o valor e demais
+condições e prazos para pagamento de tais Cotas serão deliberados na respectiva Assembleia
+Geral, observado o Mecanismo de Instrução de Voto.
+8.10. Será permitida a realização de operações nas quais a Administradora atue na condição de
+contraparte do Fundo, desde que com a finalidade exclusiva de realizar a gestão de caixa e
+liquidez do Fundo.
+CAPÍTULO NOVE - PATRIMÔNIO LÍQUIDO DO FUNDO E CRITÉRIOS DE AVALIAÇÃO DOS
+DIREITOS CREDITÓRIOS E DOS ATIVOS FINANCEIROS INTEGRANTES DA CARTEIRA DO FUNDO
+9.1. Entende-se por patrimônio líquido do Fundo ("VPL" ou “Patrimônio Líquido”) a soma
+algébrica dos valores correspondentes aos Direitos Creditórios, valores a receber e aos Ativos
+Financeiros, subtraídas as exigibilidades referentes aos encargos e despesas do Fundo.
+9.2. Os Direitos Creditórios e os Ativos Financeiros adquiridos serão registrados e depois
+valorizados conforme metodologia prevista no Manual de Marcação a Mercado da
+Administradora, observadas ainda as normas regulamentares e melhores práticas de mercado
+aplicáveis.
+9.3. A Administradora poderá realizar reavaliações dos ativos da carteira do Fundo quando (i)
+verificada a ocorrência de fato relevante relativo ao andamento dos Direitos Creditórios; e/ou (ii)
+houver qualquer tentativa de bloqueio ou de constituição de qualquer ônus ou gravame por
+terceiros em relação aos Direitos Creditórios.
+20/45
+
+[PAGINA 21]
+9.4. Em adição às informações usualmente prestadas ou requeridas em decorrência de
+legislação aplicável ao Fundo, as demonstrações financeiras anuais do Fundo deverão trazer nas
+notas explicativas informações sobre as principais características dos Direitos Creditórios e dos
+Ativos Financeiros integrantes da carteira do Fundo, bem como os parâmetros utilizados na
+determinação dos valores.
+CAPÍTULO DEZ - PROCEDIMENTOS DE COBRANÇA, PROCESSOS DE ORIGEM E DAS POLÍTICAS
+DE CONCESSÃO DOS DIREITOS CRÉDITÓRIOS
+10.1. Política de Concessão de Crédito. Tendo em vista a natureza dos Direitos Creditórios
+passíveis de aquisição pelo Fundo, não é possível prever e, portanto, podem não estar contidas
+de forma exaustiva no presente Regulamento a descrição detalhada do processo de originação
+ou da política de concessão de crédito adotada pelo Gestor quando da seleção dos Direitos
+Creditórios de forma integral, tampouco podem não estar contidos todos os fatores de risco
+específicos associados a tal processo ou política. Dessa forma, os Direitos Creditórios integrantes
+da Carteira poderão ser originados ou cedidos com base em processos que não assegurem a
+ausência de eventuais vícios, o que pode dificultar ou, até mesmo, inviabilizar a cobrança de parte
+ou da totalidade dos pagamentos referentes aos referidos Direitos Creditórios.
+10.2. Procedimento de Cobrança. A cobrança dos Direitos Creditórios será conduzida e
+acompanhada por assessores jurídicos especializados (“Prestadores de Serviços Jurídicos”), que
+darão início ao processo de cobrança dos Direitos Creditórios, em benefício do Fundo.
+10.2.1. Os Prestadores de Serviços Jurídicos conduzirão os processos judiciais e administrativos
+relacionados ao recebimento dos Direitos Creditórios e avaliarão as medidas que poderão ser
+adotadas a fim de preservar os interesses do Fundo e assegurar ao Fundo o levantamento integral
+dos Direitos Creditórios pagos pelos Devedores, inclusive, pleiteando a substituição da Cedente
+pelo Fundo no polo ativo das ações judiciais ou a assistência litisconsorcial do Fundo nas ações
+judiciais, sempre que possível, requerendo ao respectivo Tribunal a substituição da Cedente pelo
+Fundo na qualidade de titular dos Ativos Objeto, de modo a legitimar o Fundo a levantar os
+valores devidos em virtude dos Ativos Objeto cedidos.
+10.2.2. Nos termos do respectivo contrato de prestação de serviços, os Prestadores de Serviços
+Jurídicos responsáveis pela cobrança dos Direitos Creditórios deverão fornecer ao Fundo
+relatórios de acompanhamento. O Fundo poderá, ainda, a qualquer tempo solicitar informações
+sobre as ações e processos relacionados aos Direitos Creditórios aos escritórios de advocacia por
+eles responsáveis.
+21/45
+
+[PAGINA 22]
+10.2.3. Os procedimentos de cobrança obedecerão às regras previstas no Código de Processo
+Civil e nas regulamentações editadas pelo Conselho Nacional de Justiça – CNJ, e resultarão no
+pagamento diretamente nas contas do Fundo dos valores dos Direitos Creditórios. Nos casos em
+que, por qualquer motivo, os valores decorrentes do pagamento dos Direitos Creditórios sejam
+pagos ou depositados em favor dos Prestadores de Serviços Jurídicos ou de qualquer terceiro, o
+respectivo Prestador de Serviços Jurídicos ou tal terceiro deverá(ão) providenciar a transferência
+de tais valores imediatamente ao Fundo, e o Gestor deverá adotar as providências necessárias
+para tanto, quando o caso a imediata transferência de tais valores para a conta do Fundo.
+10.2.4. Caso o Tribunal em que a ação judicial tramita não aceite a substituição processual do
+polo ativo do cedente pelo Fundo, tal impossibilidade: (i) não implicará no desenquadramento
+do Fundo, uma vez que nos termos dos contratos de cessão, o titular é o Fundo; (ii) não implica
+em descumprimento do dever de agir do(s) assessor(es) jurídico(s)
+10.2.4.1. Na impossibilidade da substituição processual, o(s) assessor(es) jurídico(s) deverão
+pleitá-la novamente, quando oportuno.
+10.2.4.2. Na hipótese de indeferimento pelo juiz da substituição processual, o(s) assessor(es)
+jurídico(s) deverão acompanhar diretamente nos autos todas as movimentações, principais de
+levantamento de valores, para assegurar que o Fundo receba tais valores. Para isso, a cedente
+do respectivo direito creditório deverá outorgar procuração com poderes específicos para esse
+fim no contrato de cessão e/ou escritura pública de cessão, contendo previsão de que tal
+procuração é outorgada pelo cedente de forma irrevogável e irretratável, vinculando a si e/ou
+seus respectivos sucessores.
+10.2.4.3. Por fim, caso não ocorra a substituição processual, o cedente do Direito Creditório não
+será obrigado a interagir com o consultor especializado e/ou com o Gestor do Fundo, para
+condução do processo. Contudo, caso os valores decorrentes do pagamento dos Direitos
+Creditórios sejam pagos a ele, este deve imediatamente realizar a transferência do referido valor
+ao Fundo, sendo que o Gestor deverá adotar as providências necessárias para tanto, quando
+necessário.
+10.3. Custos de Cobrança. Todos os custos e despesas que venham a ser devidos para
+salvaguarda dos direitos e prerrogativas do Fundo em relação aos Direitos Creditórios, com a
+cobrança judicial e/ou extrajudicial de Direitos Creditórios, incluindo honorários dos Prestadores
+de Serviços Jurídicos, periciais, taxas, custas e emolumentos, serão de inteira responsabilidade
+do Fundo ou dos Cotistas, não estando a Administradora, o Gestor, o Custodiante ou o Consultor
+Especializado, de qualquer forma, obrigados pelo adiantamento ou pagamento ao Fundo ou a
+22/45
+
+[PAGINA 23]
+terceiros dos valores necessários à cobrança dos Direitos Creditórios. A Administradora, o Gestor,
+o Custodiante e o Consultor Especializado não serão responsáveis por quaisquer custos, taxas,
+despesas, emolumentos, honorários advocatícios e periciais ou quaisquer outros encargos
+relacionados aos procedimentos de cobrança dos Direitos Creditórios.
+10.3.1. As despesas relacionadas com as medidas judiciais e/ou extrajudiciais necessárias à
+preservação dos direitos e prerrogativas do Fundo e/ou a cobrança judicial ou extrajudicial dos
+Direitos Creditórios e dos Ativos Financeiros serão suportadas diretamente pelo Fundo.
+10.3.2. Caso o Fundo não tenha recursos disponíveis para iniciar ou manter os procedimentos de
+cobrança judiciais e/ou extrajudiciais referentes aos Direitos Creditórios, a Administradora e/ou
+o Gestor deverá(ão) convocar Assembleia Geral para deliberar sobre a necessidade de aportes
+adicionais de recursos no Fundo pelos Cotistas.
+10.3.3. Fica desde já estabelecido que, observada a manutenção do regular funcionamento do
+Fundo, nenhuma medida judicial ou extrajudicial será iniciada ou mantida, conforme o caso, pelo
+Fundo antes (i) do recebimento integral pelo Fundo do adiantamento dos valores a que se refere
+a Cláusula 10.3; e (ii) da assunção, pelos Cotistas, do compromisso de prover os recursos
+necessários ao pagamento de eventual verba de sucumbência a que o Fundo venha a ser
+condenado. A Administradora, o Gestor, o Custodiante e o Consultor Especializado não serão
+responsáveis por qualquer dano ou prejuízo sofrido pelo Fundo e/ou por qualquer dos Cotistas
+em decorrência da não propositura (ou prosseguimento), pelo Fundo, de medidas judiciais ou
+extrajudiciais necessárias à salvaguarda de seus direitos e prerrogativas, inclusive caso o Fundo
+não tenha recursos disponíveis ou os Cotistas não aportarem os recursos suficientes para tanto
+na forma deste Capítulo.
+10.3.4. Todos os valores aportados pelos Cotistas no Fundo nos termos da Cláusula 10.3 acima
+deverão ser feitos em moeda corrente nacional, livres e desembaraçados de quaisquer taxas,
+impostos, contribuições e/ou encargos, presentes ou futuros, que incidam ou venham a incidir
+sobre tais valores, incluindo as despesas decorrentes de tributos ou contribuições (inclusive
+sobre movimentações financeiras) incidentes sobre os pagamentos intermediários,
+independentemente de quem seja o contribuinte e da forma que o Fundo receba as referidas
+verbas pelos seus valores integrais e originais, acrescidos dos valores necessários para que o
+Fundo possa honrar integralmente suas obrigações nas respectivas datas de pagamento, sem
+qualquer desconto ou dedução, sendo expressamente vedada qualquer forma de compensação,
+bem como decorrentes da não recuperação dos créditos referidos.
+23/45
+
+[PAGINA 24]
+CAPÍTULO ONZE - CARACTERÍSTICAS, DIREITOS, CONDIÇÕES DE EMISSÃO, SUBSCRIÇÃO E
+INTEGRALIZAÇÃO DAS COTAS
+11.1. As Cotas correspondem a frações ideais do patrimônio líquido do Fundo e são de uma
+única classe. O valor da cota do dia é resultante da divisão do valor do Patrimônio Líquido pelo
+número de Cotas do Fundo, apurados, ambos, no encerramento do dia, assim entendido, como
+o horário de fechamento dos mercados em que o Fundo atue.
+11.2. As Cotas terão forma escritural e serão mantidas em conta de depósito em nome dos
+Cotistas mantida pelo Custodiante, admitindo-se a existência de fracionário de Cotas.
+11.3. Não haverá qualquer tipo de preferência, prioridade ou subordinação entre as Cotas da
+mesma classe.
+11.4. O preço de emissão de cada Cota objeto da primeira emissão pelo Fundo será de R$
+100,00 (cem reais) (“Preço de Emissão”), sendo que o Fundo emitirá até 20.000.000 (vinte
+milhões) de Cotas em sua primeira emissão, totalizado um montante de até R$ 200.000.000,00
+(duzentos milhões de reais) (“Emissão Inicial”).
+11.4.1. As Cotas serão emitidas, subscritas, integralizadas, amortizadas e resgatadas de acordo
+com o disposto neste Regulamento, nos Compromissos de Investimento dos Fundos Jugis I e no
+instrumento que aprovar a Emissão Inicial.
+11.5. Novas emissões de Cotas somente deverão ser realizadas com a aprovação de Assembleia
+Geral e o valor da emissão de cada Cota deverá corresponder ao valor da Cota calculada de
+acordo com os termos aqui estabelecidos e em Assembleia Geral.
+11.6. No ato de subscrição de cotas, os investidores dos Fundos Jugis I, conforme o caso:
+(i) assinarão o boletim individual de subscrição, respectivos Compromissos de Investimentos
+e demais documentos que porventura que lhe sejam aplicáveis para respectivas subscrições nos
+respectivos Fundos Jugis I, contendo, no mínimo, seu nome e qualificação, o número de cotas
+subscritas e o preço de emissão, bem como o seu compromisso de integralizar as cotas então
+subscritas de acordo com os procedimentos de Chamadas de Capital, bem como da observância
+dos Mecanismos de Instrução de Voto, sendo uma via autenticada pelos Prestadores de Serviços
+Essenciais, exceto o Custodiante, e entregue ao investidor no mesmo ato, valendo como
+comprovante da subscrição (“Kit de Subscrição”);
+24/45
+
+[PAGINA 25]
+(ii) declarará, por meio de termo de adesão ao Regulamento, (a) ter recebido cópia do
+Regulamento e do Kit de Subscrição entendido o inteiro teor, especialmente os dispositivos
+referentes à política de investimento do Fundo; e (b) estar ciente dos riscos envolvidos no
+investimento realizado, inclusive da possibilidade de perda total de seu capital investido no
+Fundo, tendo em vista as características dos Direitos Creditórios.
+11.7. As Cotas serão sempre integralizadas nos termos do respectivo regulamento do Fundo e
+do Kit de Subscrição, respeitado os procedimentos neles estabelecidos, em especial para fins de
+cumprimento de Chamadas de Capital, a ser enviada aos cotistas dos Fundos Jugis I, previstos no
+Capítulo Treze abaixo.
+11.7.1. A integralização de cotas do Fundo será efetuada em moeda corrente nacional, assim que
+estiver imediatamente disponível na conta corrente do Fundo indicada pela Administradora.
+11.7.2. As Cotas não serão negociadas em mercado secundário.
+11.7.3. Na hipótese de modificação deste Regulamento, mediante deliberação em Assembleia
+Geral, visando permitir a negociação das Cotas em mercado secundário, será necessário ao
+Fundo contratar agência de classificação de risco de suas Cotas.
+11.7.4. Sem prejuízo do disposto acima, o Fundo poderá ser depositado para custódia eletrônica
+através do SF - Módulo de Fundos, administrado e operacionalizado pela B3 “Segmento CETIP
+UTVM” (B3 S.A. – Brasil, Bolsa, Balcão - Segmento CETIP UTVM) e para integralização primária no
+MDA – Módulo de Distribuição de Ativos, ambos administrados e operacionalizados pela B3 S.A.
+– Brasil, Bolsa, Balcão.
+11.8. As Cotas do Fundo serão objeto de distribuição por meio de oferta pública com rito de
+registro automático de distribuição, nos termos da Resolução da CVM nº 160, de 13 de julho de
+2022, conforme alterada, a ser realizada pela Administradora (“Distribuidor Líder”).
+11.9. Não será permitida a criação ou constituição de qualquer ônus ou gravame sobre as
+Cotas.
+CAPÍTULO DOZE - ASSEMBLEIA GERAL
+12.1. As condições para aprovações de deliberações em assembleia geral de cotistas do Fundo
+(“Assembleia Geral”) dependerão da observância prévia acerca dos mecanismos de Instrução de
+Voto nos demais Fundos Jugis I, que deverão ser convocadas de modo concatenado e cronológico
+com finalidade de que estejam respeitados os Procedimento de Instrumento de Voto, conforme
+25/45
+
+[PAGINA 26]
+definidos abaixo, e, portanto, cumprindo-se com a devida orientação e manifestação de voto dos
+respectivos cotistas nas assembleias dos Fundos Jugis I, nos casos em que o Gestor esteja
+figurando na qualidade de representante dos cotistas que sejam os Fundos Jugis I (“Mecanismos
+de Instrução Voto dos Fundos Jugis I”), de modo que todas deliberações nas Assembleias Gerais
+do Fundo sejam tomadas mediante quórum de aprovação de 100% (cem por cento) dos Cotistas
+do Fundo.
+12.1. Observados o disposto acima, a Assembleia Geral possui competência para:
+QUÓRUM DE
+DELIBERAÇÕES
+DELIBERAÇÃO
+(i) examinar, anualmente, as contas relativas ao Fundo e
+deliberar sobre as demonstrações financeiras apresentadas pela Totalidade das Cotas
+Administradora, em até 4 (quatro) meses contados do subscritas pelo Cotista
+encerramento do exercício social do Fundo;
+Totalidade das Cotas
+(ii) deliberar sobre a alteração do Prazo de Duração do Fundo;
+Subscritas pelo Cotista
+(iii) deliberar sobre a substituição ou destituição dos Prestadores Totalidade das Cotas
+de Serviços Essenciais do Fundo; Subscritas pelo Cotista
+Totalidade das Cotas
+(iv) aprovar o aporte adicional de recursos no Fundo;
+Subscritas pelo Cotista
+1ª Convocação: 100% das
+(v) deliberar sobre alteração das Taxas de Administração, Cotas Subscritas;
+Performance, Taxa Comercial, Entrada e/ou Saída do Fundo; 2ª Convocação: 100% das
+Cotas presentes
+1ª Convocação: 100% das
+(vi) deliberar sobre a incorporação de outro fundo de
+Cotas Subscritas;
+investimento ou de parcela cindida de seu patrimônio pelo
+2ª Convocação: 100% das
+Fundo;
+Cotas presentes
+1ª Convocação: 100% das
+(vii) deliberar sobre a incorporação, fusão, liquidação ou cisão Cotas Subscritas;
+do Fundo; 2ª Convocação: 100% das
+Cotas presentes
+(viii) aprovar os procedimentos a serem adotados no resgate
+e/ou amortização das Cotas do Fundo, bem como, conforme
+Totalidade das Cotas
+determinado pelo respectivo procedimento, no caso dos
+Subscritas pelo Cotista
+respectivos pagamentos mediante dação em pagamento de
+Direitos Creditórios, valores a receber e/ou Ativos Financeiros
+26/45
+
+[PAGINA 27]
+do Fundo, sem prejuízo do disposto no item 14.7 abaixo, na
+hipótese de liquidação do Fundo;
+Totalidade das Cotas
+(ix) alterar o regulamento do Fundo;
+Subscritas pelo Cotista
+1ª Convocação: 100% das
+(x) alterar quóruns de deliberação da Assembleia Geral previstos Cotas Subscritas;
+neste Capítulo; 2ª Convocação: 100% das
+Cotas presentes
+(xi) deliberar sobre qualquer (a) mudança no exercício fiscal ou
+status fiscal do Fundo; ou (b) adoção ou modificação material de Totalidade das Cotas
+qualquer política fiscal ou contábil relevante do Fundo, exceto Subscritas pelo Cotista
+caso exigido pela regulação e legislação aplicáveis
+(xii) eleger e destituir o(s) representante(s) do Cotista, caso Totalidade das Cotas
+aplicável, do Fundo; Subscritas pelo Cotista
+(xiii) deliberar sobre a realização de Amortização Extraordinária
+para fins de reenquadramento da Alocação Mínima em Direitos Totalidade das Cotas
+Creditórios, ressalvado o disposto no Capítulo de Amortização de Subscritas pelo Cotista
+Cotas do Regulamento do Fundo;
+1ª Convocação: 100% das
+(xiv) deliberar sobre matérias que envolvam conflito de Cotas Subscritas;
+interesses do Fundo; 2ª Convocação: 100% das
+Cotas presentes
+1ª Convocação: 100% das
+(xv) deliberar sobre a contratação de Prestadores de Serviços Cotas Subscritas;
+Não Essenciais de qualquer dos Fundos Jugis I; 2ª Convocação: 100% das
+Cotas presentes
+(xvi) deliberar sobre destituição de qualquer dos Prestadores de
+Serviços Não Essenciais dos Fundos Jugis I, cujos respectivos Totalidade das Cotas
+contratos de prestação de serviços possuam quóruns e critérios Subscritas pelo Cotista
+de governança específicos para sua(s) destituição(ões).
+1ª Convocação: 100% das
+Cotas Subscritas;
+(xvii) deliberar pela liquidação antecipada do Fundo;
+2ª Convocação: 100% das
+Cotas presentes
+12.2. Para fins de observância aos Mecanismos de Instrução de Voto dos Fundos Jugis I, os
+procedimentos de convocação de assembleia relativos à Instrução de Voto nas respectivas
+27/45
+
+[PAGINA 28]
+assembleias de cotistas dos Fundos Jugis I serão indispensáveis para os casos em que o Gestor
+estiver representando os cotistas do CSHG JUGIS I FICFIDC e/ou do JUGIS I FIM CP, direta ou
+indiretamente, delibere nas Assembleias Gerais do respectivo fundo sempre mediante aprovação
+de quórum de 100% (cem por cento) dos Cotistas. No caso de não instalação da respectiva
+assembleia de qualquer dos Fundos Jugis I, observados os critérios de convocação em primeira e
+segunda convocações neste Capítulo Doze, far-se-á necessária nova convocação para
+observância do Mecanismo de Instrução de Voto, valendo as demais instruções de votos já
+deliberadas nas demais assembleias dos Fundos Jugis I como instrução de voto válida ao Gestor
+para os fins previstos no presente Regulamento, ressalvado o disposto abaixo.
+12.2.1. Para fins do cômputo e observância aos Mecanismos de Instrução de Voto para
+deliberação em Assembleia Geral, as deliberações aprovadas nas respectivas assembleias de
+cotistas dos demais Fundos Jugis I configurarão como voto por unanimidade de cada um destes
+veículos para os fins da Assembleia Geral do Fundo, que tenha o CSHG JUGIS I FICFIDC como
+cotista.
+12.2.2. Independentemente dos Mecanismos de Instrução de Voto dos Fundos Jugis I e
+deliberação nas Assembleias Gerais, conforme aplicável, em relação à destituição do Consultor
+Especializado e/ou do respectivo assessor jurídico de sua(s) atividade(s) observarão o disposto
+nos respectivos contratos de prestação de serviços firmados com os respectivos Fundos Jugis I.
+12.3. As deliberações da Assembleia Geral dependerão da estrita observância aos Mecanismos
+de Instrução de Voto para aprovação pelos Cotistas, sendo necessária a aprovação individual em
+cada assembleia geral dos Fundos Jugis I, conforme aplicável, respeitando-se os quóruns de
+deliberação abaixo para equivalência e validade na Assembleia Geral para as deliberações que
+dependam de Instrução de Voto ao Gestor nos demais Fundos Jugis I.
+12.3.1. Relativamente às matérias elencadas no inciso (iii) da Cláusula 12.1. acima, ou seja, as
+deliberações para destituição e/ou substituição do Gestor nos Fundos Jugis I, conforme aplicável,
+observar-se-á o quanto segue nas Assembleias Gerais do CSHG JUGIS I FICFIDC e/ou do JUGIS I
+FIM CP para fins do Mecanismo de Instrução de Voto a ser observado pelo Gestor nas
+Assembleias Gerais dos fundos em que esteja exercendo a instrução de voto dos respectivos
+cotistas do CSHG JUGIS I FICFIDC e/ou do JUGIS I FIM CP, observado o disposto na Cláusula 12.2.
+acima, nos termos do respectivo contrato de prestação de serviços celebrado com o Fundo:
+a) Hipóteses de Saída Sem Justa Causa: dependerá de aprovação em assembleia geral do
+CSHG JUGIS I FICFIDC e/ou do JUGIS I FIM CP, conforme o caso, de, no mínimo, 80% (oitenta
+por cento) das cotas subscritas individualmente pelos respectivos cotistas, no em primeiras
+28/45
+
+[PAGINA 29]
+convocações, e de, no mínimo, 80% (oitenta por cento) das cotas subscritas individualmente
+nos referidos fundos, em segundas convocações. As referidas deliberações a serem tomadas
+na Assembleia Geral do Fundo serão feitas em observância ao Mecanismo de Instrução de
+Voto e, portanto, considerando que o Gestor irá votar de acordo com a instrução de voto
+recebida, as respectivas decisões a serem por ele deliberadas no Fundo, seja para aprovar ou
+reprovar, serão consideradas como deliberações tomadas por 100% dos Cotistas do Fundo;
+b) Para as hipóteses de Saída Com Justa Causa: dependerá de aprovação de, no mínimo,
+50% (cinquenta por cento) das cotas subscritas individualmente, conforme o caso, nas
+respectivas assembleias gerais de cotistas do CSHG JUGIS I FICFIDC e/ou do JUGIS I FIM CP,
+em primeiras convocações, e da maioria dos cotistas presentes em assembleias gerais de
+cotistas, individuais por fundo, em segundas convocações, conforme o caso. As referidas
+deliberações a serem tomadas na Assembleia Geral do Fundo serão feitas em observância ao
+Mecanismo de Instrução de Voto e, portanto, considerando que o Gestor irá votar de acordo
+com a instrução de voto recebida, as respectivas decisões a serem por ele deliberadas no
+Fundo, seja para aprovar ou reprovar, serão consideradas como deliberações tomadas por
+100% dos Cotistas do Fundo;
+c) Para as hipóteses de Saída Com e Sem Justa Causa dos Prestadores de Serviços Não
+Essenciais: dependerá de aprovação de, no mínimo, 50% (cinquenta por cento) das cotas
+subscritas individualmente, conforme o caso, no CSHG JUGIS I FICFIDC NP e no JUGIS I FIM CP,
+em primeira convocação, e da maioria dos cotistas presentes em assembleias dos referidos
+fundos, em segunda convocação. As referidas deliberações a serem tomadas na Assembleia
+Geral do Fundo serão feitas em observância ao Mecanismo de Instrução de Voto e, portanto,
+considerando que o Gestor irá votar de acordo com a instrução de voto recebida, as
+respectivas decisões a serem por ele deliberadas no Fundo, seja para aprovar ou reprovar,
+serão consideradas como deliberações tomadas por 100% dos Cotistas do Fundo.
+12.4. As convocações das respectivas assembleias gerais de cotistas dos Fundos Jugis I
+observarão, cumulativamente, o disposto na regulamentação da CVM bem como neste
+Regulamento, que poderá ser (i) de forma independente à realização de assembleia geral dos
+Fundos Jugis I em determinados casos estabelecidos pela regulamentação CVM, com
+consequente comunicação aos cotistas no prazo de até 30 (trinta) dias corridos, contados do
+respectivo protocolo de registro na CVM pela Administradora nas hipóteses previstas na
+regulamentação em vigor permitidas por meio de ato unilateral da Administradora; ou (ii)
+mediante integral observância da regulamentação em vigor e dos Mecanismos de Instrução de
+Voto previamente obtidos à ocorrência da respectiva Assembleia Geral.
+29/45
+
+[PAGINA 30]
+12.5. A convocação de Assembleia Geral será enviada pela Administradora, por meio de correio
+eletrônico, carta com aviso de recebimento endereçada aos Cotistas ou por meio de publicação
+no Periódico do Fundo, com 10 (dez) dias corridos de antecedência, no mínimo, observados os
+Mecanismos de Instrução de Voto estabelecidos no presente Regulamento. Para isso, a
+Administradora deverá considerar a data de realização das Assembleias Gerais do CSHG JUGIS I
+FICFIDC e/ou do JUGIS I FIM CP, considerando que para a Gestora deverá estar em posse da
+orientação de voto de tais fundos, para conseguir votar na Assembleia Geral deste Fundo. A
+convocação indicará dia, hora e local em que será realizada a Assembleia Geral e os assuntos a
+serem tratados, inclusive acerca de tais informações que sejam relacionadas ao Mecanismo de
+Instrução de Voto, conforme estabelecidos nos regulamentos dos demais Fundos Jugis I.
+12.5.1. A Assembleia Geral poderá ser realizada de modo virtual e além das informações
+indicadas na Cláusula 12.5 acima, a convocação deverá incluir as regras e procedimentos
+aplicáveis à realização da Assembleia Geral virtual, incluindo informações necessárias e
+suficientes para acesso e utilização do sistema eletrônico pelos Cotistas, observados os termos e
+condições da regulamentação aplicável.
+12.5.2. Não se realizando a Assembleia Geral na data estipulada na convocação acima referida,
+será novamente providenciada convocação para a Assembleia Geral, com antecedência de 5
+(cinco) dias corridos, mediante a expedição aos Cotistas de correio eletrônico, carta com aviso
+de recebimento ou publicação no Periódico do Fundo. Para efeito do disposto nesta Cláusula, a
+segunda convocação da Assembleia Geral poderá ser providenciada com a primeira convocação.
+12.5.3. Independentemente das formalidades previstas neste Regulamento, será considerada
+formalmente regular a Assembleia Geral a que comparecerem todos os Cotistas, mediante
+observância do Mecanismo de Instrução de Voto pelos demais Fundos Jugis I.
+12.5.4. Os Cotistas poderão votar na Assembleia Geral por meio de comunicação escrita ou
+eletrônica enviada à Administradora, desde que sejam cumpridas as demais formalidades
+adotadas para tal manifestação de voto e que o Cotista envie ser voto à Administradora antes do
+horário de início da respectiva Assembleia Geral, respeitado, em qualquer caso, o disposto no
+item 12.7 abaixo.
+12.5.5. Caso a Assembleia Geral seja realizada de forma virtual, a Administradora deverá garantir
+que o sistema eletrônico utilizado para tanto assegure:
+(i) o registro de presença dos Cotistas e dos respectivos votos;
+30/45
+
+[PAGINA 31]
+(ii) a possibilidade de manifestação e de acesso simultâneo a documentos apresentados
+durante a Assembleia Geral que não tenham sido disponibilizados anteriormente; e
+(iii) a possibilidade de comunicação entre os Cotistas.
+12.6. Além da reunião anual de prestação de contas, a Assembleia Geral poderá reunir-se por
+convocação da Administradora, a seu exclusivo critério, ou mediante solicitação à
+Administradora, do único Cotista, sendo que, na última hipótese, a Administradora será
+responsável por convocar a Assembleia Geral solicitada pelo(s) Cotista(s).
+12.7. As Assembleias Gerais serão instaladas com a presença de seu Cotista, desde que, para
+fins dos Mecanismos de Instrução de Voto, cada classe e/ou série de Cotas do CSHG JUGIS I
+FICFIDC e/ou do JUGIS I FIM CP, conforme aplicável conte(m), para tanto, com a presença de pelo
+menos um cotista de cada classe e/ou série nas respectivas assembleias.
+12.8. A Assembleia Geral pode, a qualquer momento, nomear um ou mais representantes para
+exercerem as funções de fiscalização e de controle gerencial das aplicações do Fundo, em defesa
+dos direitos e dos interesses do Cotista.
+12.8.1. Somente pode exercer as funções de representante do Cotista, pessoa física ou jurídica
+que atenda aos seguintes requisitos:
+(i) profissional especialmente contratado para zelar pelo interesse do Cotista;
+(ii) não exercer cargo ou função na Administradora, em seu controlador, em sociedades por
+ele direta ou indiretamente controladas e em coligadas ou outras sociedades sob controle
+comum; e
+(iii) não exercer cargo na Cedente.
+12.9. Poderão votar nas Assembleias Gerais os procuradores do Cotista legalmente constituídos
+há menos de 1 (um) ano, sendo que o instrumento de mandato deverá ser depositado na sede
+da Administradora no prazo de 2 (dois) Dias Úteis antes da data de realização da Assembleia
+Geral.
+12.10. O registro em ata dos Cotistas que participarem da Assembleia Geral será realizado pelo
+secretário, cujas assinaturas poderão ser feitas por meio de certificação digital ou reconhecidas
+por outro meio que garanta sua autoria e integridade em formato compatível com o adotado
+para a realização da Assembleia Geral, conforme legislação aplicável.
+31/45
+
+[PAGINA 32]
+CAPÍTULO TREZE – CHAMADA DE CAPITAL E APORTE ADICIONAL DE RECURSOS NO FUNDO
+13.1. Nos termos do item 11.7 acima, e até o limite do Capital Comprometido pelos respectivos
+cotistas dos Fundos Jugis I, na medida em que o Gestor identifique necessidade de aportes
+adicionais de recursos pelo Cotista, para realizar aquisição de Direitos Creditórios e/ou para o
+pagamento de despesas e Encargos do Fundo, a Administradora, conforme orientação do Gestor,
+nos termos do item 13.2.2 abaixo, enviará chamada de capital ao Cotista (“Chamada de Capital”),
+nos termos dos Compromissos de Investimentos do Fundo, mediante a integralização das Cotas
+já subscritas, conforme procedimentos descritos a seguir.
+13.2. Preço de Integralização. As Cotas serão integralizadas das seguintes formas,
+alternativamente: (1) exclusivamente no que tange à primeira Chamada de Capital (abaixo
+definido) do Fundo, a ser realizada pela Administradora, conforme orientação do Gestor, as Cotas
+serão integralizadas pelo Preço de Emissão, nos termos da Cláusula 11.4 acima; e (2) Para as
+demais chamadas de Capital, as Cotas somente serão integralizadas pelo último valor da Cota
+disponível no Dia Útil imediatamente anterior à data do envio da Chamada de Capital aos Cotistas
+(“Preço de Integralização”).
+13.2.1. O Gestor poderá, a seu exclusivo critério, enviar à Administradora solicitação de envio de
+Chamada de Capital ao(s) Cotista(s) com, no mínimo, 2 (dois) Dias Úteis de antecedência para
+publicação ao(s) Cotista(s), para integralização das Cotas ainda exclusivamente subscritas e, caso
+aplicável, das Cotas subscritas e não integralizadas que foram objeto de Chamada de Capital
+anterior, devendo referida solicitação indicar o(s) valor(es) de cada Chamada de Capital com a
+sua finalidade.
+13.2.2. Nas hipóteses acima, após o recebimento da solicitação de envio da Chamada de Capital
+no prazo acima, a Administradora deverá proceder ao envio da Chamada de Capital aos Cotistas
+cujo prazo para integralização das Cotas, não poderá ser inferior a 2 (dois) Dias Úteis, contado do
+envio da comunicação pela Administradora ao(s) Cotista(s) (“Comunicado de Chamada de
+Capital”).
+13.2.3. A Administradora poderá enviar Chamadas de Capital sem a solicitação prévia do Gestor
+caso for identificada necessidade premente de pagamento de encargos e/ou despesas do Fundo.
+13.3. O procedimento disposto na Cláusula acima será repetido até o limite do Capital
+Comprometido pelo Cotista no Fundo.
+32/45
+
+[PAGINA 33]
+13.4. Havendo necessidade, a Administradora convocará Assembleia Geral para deliberar
+acerca da emissão de novas Cotas, em especial, caso verificada a hipótese prevista na Cláusula
+acima e, portanto, quando a totalidade do Capital Comprometido já tiver sido integralizado pelo
+Cotista.
+CAPÍTULO CATORZE - DISTRIBUIÇÃO DE RESULTADOS MEDIANTE AMORTIZAÇÃO E/OU
+RESGATE DE COTAS
+14.1. A distribuição de ganhos e rendimentos do Fundo aos Cotistas será feita exclusivamente
+mediante a amortização parcial e/ou total das Cotas, observado o disposto neste Regulamento,
+ressalvadas as possibilidades de reinvestimento dos rendimentos, nos termos do presente
+Regulamento.
+14.2. Não haverá resgate de Cotas, a não ser pela liquidação do Fundo, não se confundindo os
+eventos de resgate com as amortizações previstas a seguir. Na liquidação, total ou parcial, dos
+Direitos de Crédito e/ou dos Ativos Financeiros integrantes da carteira do Fundo, seja por venda
+a terceiro ou pagamento de principal e/ou remuneração, o produto oriundo de tal liquidação
+será reinvestido pelo Fundo em outros Direitos de Crédito e/ou dos Ativos Financeiros,
+ressalvado o disposto na regulamentação em vigor e, cumulativamente, a ocorrência do Período
+de Reinvestimentos, conforme tratado na Política de Investimentos, acima.
+14.3. As amortizações parciais e/ou total tão somente serão realizadas pelo Gestor, e
+viabilizadas pela Administradora, caso o valor de recursos em moeda corrente nacional
+disponível ao Fundo seja excedente às necessidades de pagamento do valor total de
+exigibilidades e provisões de responsabilidade do Fundo a serem incorridos durante os 6 (seis)
+meses subsequentes ao início das atividades do Fundo ou, conforme o caso, das respectivas
+amortizações das Cotas (“Reserva de Despesa”).
+14.4. Quaisquer distribuições a título de amortização deverão abranger todas as Cotas.
+14.5. O pagamento de amortizações e/ou resgate das Cotas será efetuado por meio de depósito
+em conta corrente de titularidade do Cotista, mediante qualquer mecanismo de transferência de
+recursos autorizado pelo Banco Central do Brasil, pelo valor da Cota no dia anterior do respectivo
+pagamento. Quando do resgate total das Cotas será utilizado o valor da Cota do dia do respectivo
+resgate.
+14.6. Quando a data estipulada para pagamento de amortização ou resgate de Cotas cair em
+dia que seja feriado na sede da Administradora e/ou na sede da instituição financeira em que for
+33/45
+
+[PAGINA 34]
+mantida, pelos Cotistas, conta corrente na qual serão depositados os pagamentos referentes à
+amortização e/ou ao resgate das Cotas, tal pagamento será efetuado no primeiro Dia Útil
+seguinte, pelo último valor da Cota disponível, conforme previsto no item 14.5 acima.
+14.7. Observado o disposto neste Regulamento, caso no último Dia Útil anterior à data de
+resgate de Cotas o Fundo não detenha recursos em moeda corrente nacional para efetuar o
+pagamento do resgate da totalidade das Cotas, as Cotas em circulação poderão ser resgatadas
+mediante a dação em pagamento da totalidade dos Direitos Creditórios e dos Ativos Financeiros
+integrantes da carteira do Fundo, a exclusivo critério do Gestor.
+14.7.1. Qualquer entrega de Direitos Creditórios e Ativos Financeiros para fins de pagamento de
+resgate aos titulares de Cotas será realizada mediante a utilização de procedimento de rateio,
+considerando o número de Cotas detido por cada Cotista na ocasião, por meio de instrumento
+próprio, mediante aprovação em assembleia geral de cotistas dos Fundos Jugis I.
+CAPÍTULO QUINZE - ORDEM DE ALOCAÇÃO DOS RECURSOS
+15.1. Todos os dias, até a resolução integral das obrigações do Fundo, a Administradora utilizará
+os recursos disponíveis para o pagamento das obrigações do Fundo, obrigatoriamente, na
+seguinte ordem:
+a) pagamento de despesas e encargos do Fundo, de acordo com o Capítulo Dezesseis do
+Regulamento;
+b) observância da recomposição da Reserva de Despesa;
+c) aquisição dos Direitos Creditórios, observado as provisões estabelecidas neste
+Regulamento; e
+d) pagamento de valores relacionados à amortização e/ou resgate das Cotas quando devidas
+de acordo com Regulamento.
+CAPÍTULO DEZESSEIS - EVENTOS DE LIQUIDAÇÃO
+16.1. São considerados eventos de liquidação do Fundo (“Eventos de Liquidação”) quaisquer
+das seguintes ocorrências:
+34/45
+
+[PAGINA 35]
+(i) não observância pela Administradora dos deveres e das obrigações previstos neste
+Regulamento, conforme o caso, desde que, notificada para sanar ou justificar o descumprimento,
+não o faça no prazo de 5 (cinco) dias úteis contados do recebimento da referida notificação;
+(ii) na hipótese de a Administradora renunciar as suas funções e a Assembleia Geral não
+nomear instituição habilitada para substituir a Administradora, conforme o caso, nos termos
+estabelecidos neste Regulamento;
+(iii) na hipótese do Fundo manter o VPL médio inferior a R$ 500.000,00 (quinhentos mil reais)
+pelo período de 3 (três) meses consecutivos; e
+(iv) deliberação da Assembleia Geral nesse sentido, mesmo sem qualquer justificativa ou
+razão.
+16.2. Na hipótese de ocorrência de qualquer Evento de Liquidação, a Administradora convocará
+Assembleia Geral imediatamente para deliberar sobre a eventual liquidação antecipada do
+Fundo.
+16.3. Na Assembleia Geral mencionada acima, o Cotista poderá optar por não liquidar
+antecipadamente o Fundo, desde que observado o Mecanismo de Instrução de Voto nos demais
+Fundos Jugis I, conforme aplicável.
+CAPÍTULO DEZESSETE - ENCARGOS
+17.1. Constituem encargos do Fundo, as seguintes despesas (“Encargos do Fundo”):
+(i) taxas, impostos ou contribuições federais, estaduais, municipais, ou autárquicas, que
+recaiam ou venham a recair sobre os bens, direitos ou obrigações do Fundo;
+(ii) despesas com impressão, expedição e publicação de relatórios, formulários e
+informações periódicas, previstas neste Regulamento ou na regulamentação pertinente;
+(iii) despesas com correspondências de interesse do Fundo, inclusive comunicações ao
+Cotista;
+(iv) honorários e despesas com auditores encarregados do exame das demonstrações
+financeiras e contas do Fundo e da análise de sua situação e da atuação da Administradora;
+35/45
+
+[PAGINA 36]
+(v) emolumentos e comissões pagas sobre as operações do Fundo;
+(vi) honorários de advogados, custas e despesas correlatas realizadas em defesa dos
+interesses do Fundo, em juízo ou fora dele, inclusive o valor da condenação, caso o Fundo venha
+a ser vencido;
+(vii) quaisquer despesas inerentes à constituição ou liquidação do Fundo ou à realização de
+Assembleia Geral;
+(viii) taxas de custódia de ativos integrantes da carteira do Fundo;
+(ix) contribuição anual devida às centrais depositárias ou à entidade do mercado de balcão
+organizado em que o Fundo tenha suas Cotas registradas para custódia eletrônica, se for o caso;
+(x) despesas com relação à contratação de agências de classificação de risco;
+(xi) despesas com o profissional especialmente contratado para zelar pelos interesses do
+Cotista, quando aplicável; e
+(xii) honorários e despesas com relação à contratação de agente de cobrança, nos termos do
+art. 39, inciso IV da Instrução CVM 356, caso houver.
+17.2. Qualquer despesa não listada na Cláusula acima como encargos e despesas deverá ser
+paga pela Administradora.
+17.3. O Fundo não cobrará taxa de ingresso ou taxa de saída do Cotista.
+CAPÍTULO DEZOITO - DEMONSTRAÇÕES FINANCEIRAS
+18.1. O Fundo terá escrituração contábil própria, destacada da relativa à Administradora.
+18.2. O exercício social do Fundo tem duração de 01 (um) ano, com início em 1º de novembro
+de cada ano, ressalvado que no primeiro exercício iniciar-se-á na data de início das suas
+atividades e terminará em 31 de outubro do mesmo ano.
+18.3. O Fundo estará sujeito às normas de escrituração, elaboração, remessa e publicidade de
+demonstrações financeiras determinadas pela CVM.
+36/45
+
+[PAGINA 37]
+18.4. As demonstrações financeiras anuais do Fundo serão auditadas por auditor independente
+registrado na CVM.
+CAPÍTULO DEZENOVE- DIVULGAÇÃO DE INFORMAÇÕES
+19.1. A Administradora divulgará, ampla e imediatamente, qualquer ato ou fato relevante
+relativo ao Fundo, de modo a garantir ao Cotista o acesso às informações que poderiam, direta
+ou indiretamente, influenciar as decisões de investimento do Cotista.
+19.2. A divulgação de informações de que trata a Cláusula acima será feita através de e-mail e
+de publicação no Periódico do Fundo, devendo todos os documentos e informações
+correspondentes ser remetidos à CVM na mesma data de sua divulgação. Tal divulgação será
+feita sempre no mesmo periódico e qualquer alteração deverá ser precedida de aviso ao Cotista,
+salvo se o periódico deixar de circular.
+19.3. A Administradora colocará à disposição dos Cotistas, em sua sede, no prazo máximo de
+10 (dez) dias corridos após o encerramento de cada mês, as seguintes informações, além de
+outras exigidas nos termos deste Regulamento e da regulamentação aplicável: (i) o número de
+Cotas de propriedade do Cotista e o respectivo valor; (ii) a rentabilidade do Fundo, com base nos
+dados relativos ao último dia do mês a que se referirem; e (iii) o comportamento da carteira de
+direitos creditórios e demais ativos do fundo, abrangendo, inclusive, dados sobre o seu
+desempenho.
+19.4. A Administradora, Gestor, Custodiantes e demais prestadores de serviços dos Fundos
+Jugis I colocarão à disposição dos cotistas os contratos de prestação de serviços que o Fundo
+firmou, relativo a prestação de serviços para os Fundos Jugis I.
+19.5. A Administradora deverá colocar as demonstrações financeiras do Fundo à disposição de
+quaisquer interessados que as solicitarem em sua sede social, observados os seguintes prazos
+máximos:
+(i) 20 (vinte) dias corridos após o encerramento do período a que se referirem, em se
+tratando de demonstrações financeiras mensais; e
+(ii) 90 (noventa) dias corridos após o encerramento do exercício social, em se tratando de
+demonstrações financeiras anuais.
+19.6. A Administradora deverá enviar à CVM:
+37/45
+
+[PAGINA 38]
+(i) em até 15 (quinze) dias corridos após o encerramento de cada mês do calendário civil,
+informe mensal conforme a Instrução CVM 356; e
+(ii) em até 90 (noventa) dias corridos após o encerramento do exercício social, as
+demonstrações financeiras anuais do Fundo.
+CAPÍTULO VINTE - FATORES DE RISCO
+20.1. O investimento em Cotas está sujeito aos seguintes fatores de risco:
+(i) Risco de Reconhecimento do Direito e/ou de sua Pretensão
+Em função das estratégias de investimento do Fundo, há a possibilidade de compra de Direitos
+Creditórios cuja constituição ou validade jurídica da cessão para o Fundo seja considerada um
+fator preponderante de risco, resultantes de ações judiciais e/ou com cujo objeto de litígio
+configure materialidade para pretensão de ajuizamento de ações judiciais. Ante o exposto, os
+Direitos Creditórios a serem adquiridos pelo Fundo poderão ser objeto de cessão previamente
+ao ajuizamento da ação judicial que reconheça a materialidade do objeto sob litígio e/ou ações
+judiciais pendentes de decisão em qualquer instância judicial. Assim, o Fundo e,
+consequentemente seus Cotistas, estarão sujeitos ao risco de que referidas pretensões e/ou
+ações judiciais possam impactar negativamente o patrimônio líquido do Fundo, não havendo
+qualquer garantia pelo Devedor, pelo Fundo e/ou quaisquer outras partes, direta ou
+indiretamente, relacionadas aos Direitos Creditórios acerca do reconhecimento da materialidade
+e exigibilidade dos créditos que dariam lastro aos Direitos Creditórios a serem adquiridos pelo
+Fundo.
+(ii) Risco de Cálculo e Precificação dos Direitos Creditórios
+Ainda que reconhecida a existência e exigibilidade de créditos decorrentes da do objeto de litígio
+discutido em juízo (e, portanto, reconhecida a materialidade dos Direitos Creditórios), as cessões
+de Direitos Creditórios que estejam em fases processuais anteriores à fase de execução (isto é, a
+aquisição destes pelo Fundo antes de determinação para liquidação de sentença transitada em
+julgado, pode representar ao Fundo e, consequentemente seus Cotistas, ao risco de que os
+valores dos Direitos Creditórios arguidos em juízo possam não ser integralmente reconhecidos e,
+portanto, poderão ser inferires àqueles inicialmente calculados e precificados pelo Fundo,
+podendo impactar negativamente a carteira do Fundo caso haja decisão judicial transitada em
+38/45
+
+[PAGINA 39]
+julgada que não reconheça integralmente como devidos os valores apontados como base de
+cálculo do Direito Creditório para execução de sentença.
+(iii) Riscos relacionados ao Devedor dos Direitos Creditórios:
+A realização dos Direitos Creditórios depende (i) de decisão judicial (ou acordo) que reconheça
+a existência do débito; e (ii) da capacidade de solvência do Devedor para efetivo adimplemento
+e pagamento dos valores devidos, reajustados e com a aplicação dos juros previstos, inexistindo
+qualquer garantia ou certeza de que será caracterizado o direito pleiteado no âmbito da ação ou
+procedimento relacionado ao Direito Creditório, ou tampouco de que o pagamento será
+efetuado ou, caso o seja9-, de que será realizado nas condições avençadas no âmbito dos
+respectivos contratos de cessão. Dessa forma, em qualquer das hipóteses supracitadas, o Fundo
+e, portanto, seus cotistas, estará(ão) sujeito(s) aos riscos inerentes ao objetivo e estratégias do
+Fundo em Direitos Creditórios, podendo afetar negativamente o desempenho da carteira e,
+portanto, a rentabilidade das Cotas;
+(iv) Riscos de Medidas Legislativas e/ou Judiciais relacionadas aos Direitos Creditórios:
+Há risco de superveniência de medidas legislativas que alterem os requisitos e/ou as condições
+de pagamento dos Direitos Creditórios e, assim, afetem, negativamente, o desempenho do
+Fundo e o investimento realizado pelo Cotista. Ainda, é possível que medidas judiciais pendentes,
+ajuizadas pelos devedores ou terceiros (e.g. Ministério Público), atrasem o pagamento ou afetem
+a validade, existência ou montante dos Direitos Creditórios. Dentre tais medidas pode citar-se,
+por exemplo, ação rescisória (e.g. fundada em violação literal a disposições legais ou existência
+de erro material), ação civil pública (e.g. contestando laudos periciais, etc.), medida cautelar ou
+agravo de instrumento (e.g. requerendo suspensão da expedição de alvará de levantamentos de
+parcelas), dentre outras. Caso a decisão que deu origem ao Direito Creditório seja revertida em
+decorrência do provimento de uma dessas medidas, as quantias devidas relativas aos Direitos
+Creditórios poderão (x) ter que ser restituídas, caso já tenham sido levantadas ou (y) ter o seu
+levantamento suspenso temporariamente. Na primeira hipótese, a Administradora, por conta e
+ordem do Fundo, irá utilizar os recursos do Fundo para efetuar tal pagamento. Se, por qualquer
+motivo, o VPL for inferior ao montante a ser restituído ao respectivo devedor, os Cotistas
+poderão ser solicitados a contribuir com aporte de recursos ao Fundo a fim de quitar tais valores.
+(v) Riscos relacionados à atualização dos valores dos Direitos Creditórios:
+Os valores destinados aos pagamentos serão depositados em instituições bancárias oficiais
+determinadas pelos Tribunais de Justiça, abrindo-se conta remunerada e individualizada para
+39/45
+
+[PAGINA 40]
+cada beneficiário. Nos casos em que os Direitos Creditórios sejam objeto de decisão judicial
+transitada em julgado desfavoravelmente ao(s) Devedor(es), lhe(s) será determinado a realização
+dos depósitos relativos aos valores devidos em conta judicial para que os autorizados em juízo
+efetuem o levantamento das quantias depositadas pelo Devedor. A Administradora, o Gestor, o
+Custodiante e o Cedente ou Emissor e/ou qualquer de suas respectivas Afiliadas não poderão,
+em hipótese alguma, ser responsabilizados caso venham a ser modificados os critérios de
+remuneração das contas individualizadas abertas em instituições bancárias oficiais para depósito
+dos valores pelos devedores, atualmente atualizados pelos mesmos critérios da poupança, que
+venham a alterar às condições de pagamento dos Direitos Creditórios e, assim, afetar,
+negativamente, o desempenho do Fundo e o investimento realizado pelo Cotista.
+(vi) Riscos Fiscais relativos à aquisição de Direitos Creditórios:
+Em algumas situações, a depender do Direito Creditório adquirido pelo Fundo, poderá ser
+determinado o pagamento do referido Direito Creditório somente após o recolhimento de
+tributos que, nos termos da legislação vigente, não devam incidir sobre pessoas isentas e/ou
+sobre entidades não personificadas (i.e., instituições financeiras e/ou fundos de investimento,
+respectivamente). Tal fato poderá decorrer, muitas vezes, caso o respectivo juízo competente
+não venha a reconhecer previamente à fase de execução e liquidação dos Direitos Creditórios a
+substituição do credor e, portanto, do Fundo no polo ativo do referido litígio exclusivamente em
+decorrência da cessão do Direito Creditório. Nestas hipóteses, não há certezas de que os
+cessionários de Direitos Creditórios possam enfrentar (ou não) problemas decorrentes, direta ou
+indiretamente, de incidência de tributos, taxas e/ou impostos de quaisquer naturezas que não
+seriam aplicáveis ao Fundo (caso figurasse como Credor) no momento da execução e liquidação
+dos recursos sob júdice. Desta forma, há o risco de que o Fundo possa sofrer prejuízos em sua
+carteira, e, portanto, o VPL do Fundo poderá sofrer impactos negativos em função do risco de
+redução do valor pretendido aos Direitos Creditórios em função das referidas hipóteses que não
+lhe seriam aplicáveis no curso esperado dos processos quando dos recebimentos de tais valores
+pelo Fundo, e, consequentemente, poderá implicar perdas ao Fundo e seus Cotistas caso
+verificadas quaisquer das hipóteses acima.
+(vii) Riscos relacionados ao recebimento de valores:
+Os depósitos relativos aos Direitos Creditórios serão liberados mediante alvará judicial ou meio
+equivalente, depois de ouvido o Devedor, sendo que o Fundo poderá sofrer dificuldades e/ou
+atrasos na liberação dos depósitos em razão da própria morosidade da justiça brasileira e/ou em
+razão da própria capacidade de adimplemento da parte Devedora. A cessão dos Direitos
+Creditórios ao Fundo será informada ao juízo da causa para que, no momento em que for feito o
+40/45
+
+[PAGINA 41]
+levantamento, o Fundo tenha direito ao recebimento da quantia a que fizer jus, acrescida da
+correção monetária e dos juros incidentes sobre os Direitos Creditórios, conforme o caso. O
+Gestor e/ou a Administradora podem demorar a conseguir realizar a substituição processual do
+polo ativo na ação judicial e/ou procedimento aplicável (na qualidade de Credor/polo ativo) em
+que sejam discutidos os Direitos Creditórios adquiridos, podendo, em determinadas
+circunstancias, acarretar em perdas para o Fundo e, portanto, seus Cotistas.
+(viii) Riscos relacionados à cobrança dos Direitos Creditórios:
+Os custos incorridos com os procedimentos judiciais ou extrajudiciais necessários à cobrança dos
+Direitos Creditórios de titularidade do Fundo e à salvaguarda dos direitos, das garantias e das
+prerrogativas dos Cotistas são de inteira e exclusiva responsabilidade do Fundo, devendo ser
+suportados até o limite do valor total das Cotas, sempre observado o que for deliberado pelos
+titulares das Cotas reunidos em Assembleia Geral. A Administradora, o Custodiante, o Gestor e o
+Consultor Especializado não são responsáveis, em conjunto ou isoladamente, pela adoção ou
+manutenção dos referidos procedimentos, caso os titulares das Cotas deixem de aportar os
+recursos necessários para tanto.
+(ix) Risco relacionado à substituição do Cedente:
+Existe o risco de o juiz não aceitar a inclusão do Fundo no polo ativo da ação e/ou como
+beneficiário do Direito de Crédito adquirido pelo Fundo, o que poderá ensejar em morosidade
+para que haja a devida substituição processual do Cedente pelo Fundo, ou, ainda, na necessidade
+de interposição de recursos e em eventual demora maior para efetuar os levantamentos dos
+valores pagos, o que poderá acarretar em maiores custos ao Fundo e, portanto, aos seus cotistas.
+(x) Risco de Concentração:
+O Fundo poderá alocar até 100% (cem por cento) de seus recursos em Direitos Creditórios
+oriundos de uma única ação judicial, de um único Cedente, Emissor e/ou de um único devedor,
+o que pode afetar negativamente o Fundo e a rentabilidade do Cotista.
+(xi) Riscos de Liquidez:
+a) fundos de investimento em direitos creditórios não-padronizados, tal como o Fundo,
+enfrentam baixa liquidez no mercado secundário brasileiro. Por conta dessa característica e do
+fato do Fundo ter sido constituído na forma de condomínio fechado, ou seja, sem admitir a
+possibilidade de resgate de suas Cotas a qualquer momento, a única forma que o Cotista tem
+41/45
+
+[PAGINA 42]
+para se retirar antecipadamente do Fundo é por meio da deliberação de liquidação antecipada
+do Fundo pela Assembleia Geral, observados os Mecanismos de Instrução de Voto previstos no
+Presente Regulamento. Nesse caso, poderá não haver recursos disponíveis em moeda corrente
+nacional para realizar o pagamento ao Cotista, que poderão ser pagos com os Direitos Creditórios
+e Ativos Financeiros detidos em carteira, conforme procedimentos descritos neste Regulamento;
+e
+b) o investimento do Fundo em Direitos Creditórios apresenta peculiaridades em relação às
+aplicações usuais da maioria dos fundos de investimento brasileiros, haja vista que não existe, no
+Brasil, mercado secundário com liquidez para tais Direitos Creditórios. Caso o Fundo precise
+vender os Direitos Creditórios, poderá não haver mercado comprador ou o preço de alienação
+de tais Direitos Creditórios poderá refletir essa falta de liquidez, causando perda de patrimônio
+do Fundo.
+(xii) Riscos de Descontinuidade:
+O Regulamento estabelece algumas hipóteses em que a Assembleia Geral poderá optar pela
+liquidação antecipada do Fundo, situações nas quais o resgate das Cotas poderá ser realizado
+mediante a entrega de Direitos Creditórios, valores a receber e/ou Ativos Financeiros. Nesses
+casos, os Cotistas poderão encontrar dificuldades (a) para vender os Direitos Creditórios, os
+valores a receber e/ou Ativos Financeiros recebidos quando do vencimento antecipado do Fundo
+ou (b) cobrar os valores devidos pelos Devedores dos Direitos Creditórios e dos valores a receber.
+Dependendo do Ativo Financeiro que o Fundo adquirir, os Cotistas poderão ter suas perspectivas
+originais de investimento reduzidas e, assim não conseguir reinvestir os recursos recebidos com
+a mesma remuneração proporcionada até então, pelo Fundo.
+(xiii) Risco relativo ao Pagamento de comissões e emolumentos pelo Fundo:
+O Fundo poderá estar sujeito ao pagamento aos Consultores Especializados de Comissões e
+emolumentos, nos termos do inciso (v) da Cláusula 17.1 acima, em cada operação que os Fundo
+realizar. Nesse sentido, o pagamento de tais encargos pode reduzir o resultado do Fundos em
+cada transação.
+(xiv) Outros Riscos:
+a) a propriedade das Cotas não confere aos Cotistas a propriedade direta sobre os Direitos
+Creditórios. Os direitos do Cotista são exercidos sobre todos os ativos da carteira de modo não
+individualizado;
+42/45
+
+[PAGINA 43]
+b) o Fundo poderá sofrer perdas em razão da aplicação de seus recursos em Direitos
+Creditórios e/ou Ativos Financeiros, havendo a possibilidade de perda total do capital investido
+pelos Cotistas e ocorrência de patrimônio negativo do Fundo, hipótese em que os Cotistas serão
+convocados pela Administradora para realizar aportes adicionais de recursos no Fundo;
+c) A Administradora e o Gestor mantêm mecanismos e sistemas de segregação das suas
+atividades relacionadas, nos termos da regulamentação em vigor. Caso existam falhas no
+controle e monitoramento da segregação de suas atividades com a Administradora e o Gestor,
+existe o risco do Fundo realizar operações que sejam objeto de conflito de interesses entre a
+Administradora, o Gestor, o Consultor Especializado e/ou terceiros e o Fundo, as quais podem
+inclusive acarretar perdas para o Fundo e para o Cotista; e
+d) as aplicações realizadas no Fundo não contam com garantia dos Cedentes ou Emissores,
+conforme o caso, da Administradora, do Gestor, do Custodiante, do Consultor Especializado ou
+do Fundo.
+(xv) Riscos de Mercado dos Ativos Financeiros:
+a) os Ativos Financeiros estão sujeitos a oscilações nos seus preços em função da reação dos
+mercados frente a notícias econômicas e políticas, tanto no Brasil como no exterior, podendo
+ainda responder a notícias específicas a respeito dos respectivos emissores. As variações de
+preços dos Ativos Financeiros poderão ocorrer também em função de alterações nas
+expectativas dos participantes do mercado, podendo inclusive ocorrer mudanças nos padrões de
+comportamento de preços dos Ativos Financeiros sem que haja mudanças significativas no
+contexto econômico e/ou político nacional e internacional; e
+b) a avaliação dos Ativos Financeiros integrantes da carteira do Fundo deverá ser realizada
+de acordo com os critérios e procedimentos para registro e avaliação de títulos, valores
+mobiliários, instrumentos derivativos e demais operações estabelecidas na regulamentação em
+vigor. Os referidos critérios de avaliação de ativos, tal como o de marcação a mercado, poderão
+ocasionar variações nos valores dos Ativos Financeiros integrantes da carteira do Fundo,
+resultando em aumento ou redução no valor de suas Cotas.
+(xvi) Riscos de crédito dos Ativos Financeiros:
+a) os Ativos Financeiros estão sujeitos à capacidade dos seus emissores em honrar os
+compromissos de pagamento de juros e principal referentes a tais Ativos Financeiros. Alterações
+43/45
+
+[PAGINA 44]
+nas condições financeiras dos emissores dos Ativos Financeiros e/ou na percepção que os
+investidores têm sobre tais condições, bem como alterações nas condições econômicas e
+políticas que possam comprometer a sua capacidade de pagamento, podem trazer impactos
+significativos nos preços e na liquidez dos Ativos Financeiros. Mudanças na percepção da
+qualidade dos créditos dos emissores, mesmo que não fundamentadas, poderão também trazer
+impactos nos preços e na liquidez dos Ativos Financeiros; e
+b) o Fundo poderá incorrer em risco de crédito dos emissores dos Ativos Financeiros e
+quando da liquidação das operações realizadas por meio de corretoras e distribuidoras de valores
+mobiliários que venham a intermediar as operações de compra e venda de Ativos Financeiros em
+nome do Fundo. Na hipótese de falta de capacidade e/ou falta de disposição de pagamento de
+qualquer dos emissores de Ativos Financeiros ou das contrapartes nas operações integrantes da
+carteira do Fundo, o Fundo poderá sofrer perdas, podendo inclusive incorrer em custos para
+conseguir recuperar os seus créditos.
+(xvii) Riscos relacionados aos Cedentes ou Emissores de Direitos Creditórios:
+a) o mercado para negociação dos Direitos Creditórios é de natureza informal e, desse
+modo, poderá não ser evidenciado caso os Direitos Creditórios tenham sido cedidos para diversas
+pessoas, ou caso outras fraudes tenham sido cometidas, tais como fraude à dívida ativa, fraude
+à execução, fraude contra credores, ou quaisquer outras fraudes, de qualquer natureza. Também
+poderá não ser evidenciado caso os Direitos Creditórios tenham sido objeto de quaisquer
+garantias, ônus, penhor, opção, direito de preferência ou qualquer outra obrigação legal,
+contratual, pessoal, real, judicial ou extrajudicial, bem como quaisquer reclamações de qualquer
+natureza, que tenham os mesmos efeitos materiais que os descritos acima. Desse modo, a
+titularidade do Fundo quanto aos Direitos Creditórios poderá não ser reconhecida ou não ser
+válida, e, consequentemente, o recebimento dos pagamentos dos Direitos Creditórios poderá
+não ser possível. Caso um terceiro também alegue ser o legítimo titular dos Direitos Creditórios,
+deverá ocorrer uma disputa judicial para resolver o litígio. Adicionalmente, não é possível
+assegurar que nenhum terceiro irá contestar a cessão dos Direitos Creditórios ao Fundo, baseado
+na invalidade ou fraude na cadeia da cessão decorrente de ações ou omissões do Cedente,
+Emissor ou do reclamante, como cessionário anterior, ou devido à existência de qualquer dos
+ônus acima mencionados, decorrente de ações ou omissões do Cedente, Emissor ou do
+reclamante; e
+b) as cessões ao Fundo de Direitos Creditórios serão realizadas, via de regra, sem direito de
+regresso ou coobrigação do Cedente, Emissor, fundo de investimento, ou de qualquer outra
+pessoa, de forma que o Cedente ou Emissor, conforme o caso não assumirá quaisquer
+44/45
+
+[PAGINA 45]
+responsabilidades pelo pagamento dos Direitos Creditórios cedidos ou pela solvência do
+respectivo devedor, excetuadas as hipóteses expressamente previstas nos respectivos contratos
+de cessão dos Direitos Creditórios. Em nenhuma hipótese, a Administradora, o Gestor, o
+Custodiante ou qualquer outro prestador de serviço para o Fundo, incluindo quaisquer Afiliadas
+destas entidades, se responsabilizam pelo pagamento dos Direitos Creditórios ou pela solvência
+dos seus respectivos devedores.
+CAPÍTULO VINTE E UM - DISPOSIÇÕES GERAIS
+21.1. Para fins do disposto neste Regulamento, considera-se o correio eletrônico como uma
+forma de correspondência válida nas comunicações entre a Administradora, o Gestor, o
+Custodiante, o Consultor Especializado, os Cedentes ou Emissores, conforme o caso, e o Cotista.
+21.2. Para efeitos do disposto neste Regulamento, entende-se por “Dia Útil” qualquer dia que
+não seja sábado, domingo ou dias declarado como feriados na sede da Administradora e do
+Gestor, de acordo com os dias úteis do município do Rio de Janeiro e/ou São Paulo, Brasil. Caso
+as datas em que venham a ocorrer eventos nos termos deste Regulamento não sejam dias úteis,
+conforme definição desta Cláusula, considerar-se-á como a data do referido evento o Dia Útil
+imediatamente seguinte.
+21.2. Com exceção das situações em que haja inadimplemento de obrigações de quantias
+líquidas e certas que comportem processo de execução judicial, qualquer desacordo, disputa,
+dúvida ou reclamação originária deste Regulamento ou da interpretação de seus termos e
+condições, relativas ao Cotista, ao Gestor, deverá ser resolvida, de forma definitiva no foro da
+Comarca de Rio de Janeiro, estado de Rio de Janeiro.
+21.3. Todos os termos e expressões iniciados em letra maiúscula, no singular ou plural,
+utilizados neste Regulamento e nele não definidos terão o mesmo significado que lhes é atribuído
+nos Kits de Subscrição, nos contratos de prestação de serviços e/ou regulamentos dos Fundos
+Jugis I. Eventuais termos e expressões em contrário deverão prevalecer os termos do presente
+Regulamento.
+MAF DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.
+* * *
+45/45
+

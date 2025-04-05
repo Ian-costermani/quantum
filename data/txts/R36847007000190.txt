@@ -1,0 +1,1462 @@
+[PAGINA 1]
+REGULAMENTO DO
+REN30 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS DE RESPONSABILIDADE LIMITADA
+O REN30 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS-RESPONSABILIDADE LIMITADA, constituído sob a forma de condomínio de
+natureza especial, nos termos da Resolução CMN nº 2.907, de 29 de novembro de 2001, da
+Resolução CVM nº 175, de 23 de dezembro de 2022, e das demais disposições legais e
+regulamentares aplicáveis, será regido pelo Regulamento.
+1. GLOSSÁRIO
+1.1 Os termos e expressões utilizados no Regulamento, quando iniciados com letra
+maiúscula, terão os significados a eles atribuídos nesta cláusula 1, aplicáveis tanto no singular
+quanto no plural:
+“Acordo Operacional” “Acordo Operacional para Fundos de Investimento em
+Direitos Creditórios” celebrado entre os Prestadores de
+Serviços Essenciais.
+“Administradora” BANCO DAYCOVAL S.A., instituição financeira devidamente
+autorizada pela CVM para o exercício profissional de
+administração de carteiras de valores mobiliários, na
+categoria de administrador fiduciário, nos termos do Ato
+Declaratório CVM nº 17.552, de 5 de dezembro de 2019, com
+sede na cidade de São Paulo, Estado de São Paulo, na Avenida
+Paulista, nº 1.793, Bela Vista, CEP 01311-200, inscrita no CNPJ
+sob o nº 62.232.889/0001-90, ou a sua sucessora a qualquer
+título.
+“Agência Classificadora de Agência classificadora de risco registrada na CVM contratada
+Risco” pela Gestora, em nome do Fundo, para prestar os serviços de
+classificação de risco das Cotas.
+“Agente de Cobrança” Empresa de cobrança a ser contratada pela Gestora.
+“Alocação Mínima” Percentual mínimo de 67% (sessenta e sete por cento) do
+Patrimônio Líquido a ser mantido em Direitos Creditórios
+cedidos e/ou Cotas Investidas de Fundos em Direitos
+Creditórios, conforme definido pelo Conselho Monetário
+Nacional e Comissão de Valores Mobiliários.
+
+[PAGINA 2]
+“ANBIMA” Associação Brasileira das Entidades dos Mercados Financeiro
+e de Capitais.
+“Anexo” Anexo descritivo da Classe, o qual será parte integrante do
+Regulamento.
+“Apêndice” Apêndice descritivo de cada subclasse ou série de Cotas,
+elaborado conforme um dos modelos constantes nos
+Suplementos E a G do Anexo.
+“Assembleia” Assembleia geral ou especial de Cotistas, ordinária ou
+extraordinária.
+“Ativos Financeiros de Ativos financeiros que poderão integrar a carteira da Classe,
+Liquidez” conforme definidos no item 6.3 do Anexo.
+“Auditor Independente” Empresa de auditoria independente registrada na CVM
+contratada pela Administradora, em nome do Fundo, para
+prestar os serviços de auditoria das demonstrações contábeis
+do Fundo.
+“B3” B3 S.A. – Brasil, Bolsa, Balcão.
+“BACEN” Banco Central do Brasil.
+“Cedente” Pessoa física ou jurídica que cede os Direitos Creditórios ao
+Fundo, nos termos do respectivo Contrato de Cessão.
+“Classe” Classe única de Cotas. Uma vez que o Fundo é constituído
+com classe única de Cotas, todas as referências à Classe no
+Regulamento serão entendidas como referências ao Fundo e
+vice-versa.
+“Condições de Cessão” Condições de cessão dos Direitos Creditórios, definidas no
+Anexo.
+“Conta Vinculada” Conta especial de titularidade de cada Cedente,
+movimentada pelo Custodiante, na qual serão recebidos os
+recursos decorrentes do pagamento dos Direitos Creditórios
+Cedidos.
+2
+
+[PAGINA 3]
+“Contrato de Cessão” Contrato celebrado entre o Fundo e cada Cedente, no qual
+serão estabelecidos os termos e condições para a cessão dos
+Direitos Creditórios, incluindo a eventual Coobrigação.
+“Coobrigação” (e termos Obrigação contratual ou qualquer outro mecanismo por meio
+correlatos, tais como do qual um Cedente ou terceiro retenha, total ou
+“Coobrigado”)
+parcialmente, o risco de crédito decorrente da exposição à
+variação do fluxo de caixa dos Direitos Creditórios Cedidos ou
+dos Ativos Financeiros de Liquidez integrantes da carteira da
+Classe.
+“Cotas” As Cotas emitidas pelo Fundo.
+“Cotas Investidas” Cotas de outros fundos de investimento em direitos
+creditórios que poderão integrar a carteira da Classe,
+conforme definidas no item 7.1 do Anexo.
+“Cotista” Titular das Cotas devidamente inscrito no registro de cotistas
+do Fundo e que farão jus ao recebimento de qualquer valor
+devido nos termos desse Regulamento, que seja(m)
+Cotista(s) ao final do dia útil imediatamente anterior à
+respectiva data do pagamento.
+“Critérios de Elegibilidade” Critérios de elegibilidade dos Direitos Creditórios e das Cotas
+Investidas, definidos no item 8.1 do Anexo.
+“Custodiante” BANCO DAYCOVAL S.A., instituição financeira devidamente
+autorizada pela CVM para a prestação de serviços de custódia
+de valores mobiliários, nos termos do Ato Declaratório CVM
+nº 1.085, de 30 de agosto de 1989, com sede na cidade de São
+Paulo, Estado de São Paulo, na Avenida Paulista, nº 1.793,
+Bela Vista, CEP 01311-200, inscrita no CNPJ sob o
+nº 62.232.889/0001-90, ou o seu sucessor a qualquer título.
+“CVM” Comissão de Valores Mobiliários.
+“Data da 1ª Integralização” Data da 1ª (primeira) integralização de Cotas de uma
+determinada subclasse ou série.
+3
+
+[PAGINA 4]
+“Data de Conversão” Data de apuração do valor das Cotas para fins do seu resgate,
+correspondente ao 29º (D+29) dias corridos após a solicitação
+do resgate, tendo seu pagamento realizado no primeiro dia
+útil (D+1) após a data de conversão.
+“Data de Início do Fundo” Data da 1ª (primeira) integralização de Cotas,
+independentemente da subclasse ou série.
+“Data de Resgate” Data de pagamento do resgate das Cotas,
+independentemente da subclasse ou série.
+“Demais Prestadores de Prestadores de serviços contratados pela Administradora ou
+Serviços” pela Gestora, em nome do Fundo, nos termos da cláusula 4
+do Anexo.
+“Devedor” Pessoa física ou jurídica que é devedora dos Direitos
+Creditórios.
+“Dia Útil” Cada dia útil, para fins de operações praticadas no mercado
+financeiro, conforme especificado na Resolução CMN
+nº 4.880, de 23 de dezembro de 2020.
+“Disponibilidades” Recursos em caixa ou Ativos Financeiros de Liquidez.
+“Entidade de Investimento” O Fundo e/ou Classe conforme declarado pela Gestora na
+estruturação, tendo em vista a discricionariedade da Gestora
+para tomar as decisões relacionadas à composição da carteira
+do Fundo e/ou Classe, na forma do disposto na Resolução
+CMN nº 5.111, de 21 de dezembro de 2023.
+“Eventos de Avaliação” Eventos definidos no item 17.2 do Anexo cuja ocorrência
+enseja a imediata convocação da Assembleia para deliberar
+se tais eventos constituem Eventos de Liquidação.
+“Eventos de Liquidação” Eventos definidos no item 17.3 do Anexo cuja ocorrência
+enseja a imediata convocação da Assembleia para deliberar
+sobre a interrupção dos procedimentos de liquidação da
+Classe ou o plano de liquidação elaborado pelos Prestadores
+de Serviços Essenciais.
+4
+
+[PAGINA 5]
+“Eventos de Verificação do Eventos definidos no item 0 do Anexo cuja ocorrência enseja
+Patrimônio Líquido” a imediata verificação, pela Administradora, de se o
+Patrimônio Líquido está negativo.
+“Fundo” REN30 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO EM DIREITOS CREDITÓRIOS DE
+RESPONSABILIDADE LIMITADA.
+“Gestora” RENOVA GESTORA DE RECURSOS LTDA, sociedade
+devidamente autorizada pela CVM para o exercício
+profissional de administração de carteiras de valores
+mobiliários, na categoria de gestor de recursos, nos termos
+do Ato Declaratório CVM nº 11.998, de 1º/11/2011, com sede
+na cidade de São José, Estado de Santa Catarina, na Rua
+Koesa, nº 218, Salas 306/307, Kobrasol, CEP 88102-310,
+inscrita no CNPJ sob o nº 13.971.519/0001-69, ou a sua
+sucessora a qualquer título.
+“Investidores Autorizados” Investidores qualificados, conforme definidos no artigo 12 da
+Resolução CVM nº 30, de 11 de maio de 2021.
+“Patrimônio Líquido” Patrimônio líquido da Classe.
+“Prestadores de Serviços A Administradora e a Gestora, quando referidas em conjunto
+Essenciais” e indistintamente.
+“Regulamento” O regulamento do Fundo. Todas as referências ao
+Regulamento incluirão o Anexo, os seus suplementos e os
+Apêndices.
+“Reserva de Encargos” Reserva para pagamento dos encargos do Fundo e da Classe,
+nos termos do item 14.1 do Anexo.
+“Taxa de Administração” Remuneração devida nos termos do item 5.1 do Anexo.
+“Taxa de Gestão” Remuneração devida nos termos do item 5.3 do Anexo.
+“Taxa Máxima de Remuneração devida nos termos do Anexo.
+Distribuição”
+5
+
+[PAGINA 6]
+“Taxa de Performance” Remuneração devida nos termos do item 5.9 do Anexo.
+2. CARACTERÍSTICAS DO FUNDO
+2.1 O Fundo se enquadra na categoria de fundo de investimento em direitos
+creditórios, conforme o Anexo Normativo II à Resolução CVM nº 175/22.
+2.2 O Fundo é constituído com classe única de Cotas, sendo vedada a afetação ou a
+vinculação, a qualquer título, de parcela do patrimônio do Fundo a qualquer subclasse de Cotas.
+2.2.1 As disposições relativas à Classe encontram-se no Anexo.
+3. PRAZO DE DURAÇÃO DO FUNDO
+3.1 O funcionamento do Fundo terá início na Data de Início do Fundo. O Fundo terá
+prazo de duração indeterminado.
+4. PRESTADORES DE SERVIÇOS ESSENCIAIS
+4.1 A administração fiduciária do Fundo será realizada pelo BANCO DAYCOVAL S.A.,
+instituição financeira devidamente autorizada pela CVM para o exercício profissional de
+administração de carteiras de valores mobiliários, na categoria de administrador fiduciário, nos
+termos do Ato Declaratório CVM nº 17.552, de 5 de dezembro de 2019, com sede na cidade de
+São Paulo, Estado de São Paulo, na Avenida Paulista, nº 1.793, Bela Vista, CEP 01311-200,
+inscrita no CNPJ sob o nº 62.232.889/0001-90.
+4.2 A gestão do Fundo será realizada pela RENOVA GESTORA DE RECURSOS LTDA,
+sociedade devidamente autorizada pela CVM para o exercício profissional de administração de
+carteiras de valores mobiliários, na categoria de gestor de recursos, nos termos do Ato
+Declaratório CVM nº 11.998, de 1º de novembro de 2011, com sede na cidade de São José,
+Estado de Santa Catarina, na Rua Koesa, , nº 218, salas 306/307, Kobrasol, CEP 88102-310,
+inscrita no CNPJ sob o nº 13.971519/0001-69
+5. OBRIGAÇÕES, VEDAÇÕES E RESPONSABILIDADES DOS PRESTADORES DE
+SERVIÇOS ESSENCIAIS
+Obrigações da Administradora
+5.1 A Administradora, observadas as limitações estabelecidas no Regulamento e na
+legislação e na regulamentação aplicáveis, tem poderes para praticar os atos necessários à
+administração do Fundo, na sua respectiva esfera de atuação.
+6
+
+[PAGINA 7]
+5.2 Sem prejuízo de outras obrigações legais e regulamentares a que esteja sujeita,
+a Administradora obriga-se a:
+(a) cumprir as obrigações estabelecidas na regulamentação em vigor, em especial, nos
+artigos 104 e 106 da parte geral da Resolução CVM nº 175/22 e no artigo 31 do Anexo
+Normativo II à Resolução CVM nº 175/22;
+(b) observar as vedações estabelecidas na regulamentação em vigor, em especial, nos
+artigos 45, 101 e 103 da parte geral da Resolução CVM nº 175/22;
+(c) diligenciar para que sejam mantidos, às suas expensas, atualizados e em perfeita ordem:
+(1) o registro de Cotistas;
+(2) o livro de atas de Assembleias;
+(3) o livro ou a lista de presença de Cotistas;
+(4) os pareceres do Auditor Independente; e
+(5) os registros contábeis referentes às operações e ao patrimônio da Classe;
+(d) solicitar a admissão das Cotas à negociação em mercado organizado;
+(e) pagar, às suas expensas, a multa cominatória por cada dia de atraso no cumprimento
+dos prazos previstos na regulamentação aplicável;
+(f) elaborar e divulgar as informações periódicas e eventuais do Fundo exigidas pelo
+Regulamento e pela regulamentação em vigor, notadamente pelo artigo 27 do Anexo
+Normativo II à Resolução CVM nº 175/22;
+(g) manter atualizada, junto à CVM, a lista de todos os prestadores de serviços contratados
+em nome do Fundo, incluindo os Prestadores de Serviços Essenciais, bem como as
+demais informações cadastrais do Fundo e da Classe;
+(h) manter o serviço de atendimento aos Cotistas, nos termos do item 12.4 abaixo;
+(i) observar as disposições do Regulamento;
+(j) cumprir as deliberações da Assembleia;
+(k) adotar as normas de conduta previstas no artigo 106 da parte geral da Resolução CVM
+nº 175/22;
+(l) manter, separadamente, registros com informações completas sobre toda e qualquer
+modalidade de negociação realizada entre (1) de um lado, qualquer dos Prestadores de
+7
+
+[PAGINA 8]
+Serviços Essenciais, o Custodiante, a Entidade Registradora, a Consultoria Especializada
+e/ou as suas respectivas partes relacionadas, tais como definidas pelas regras contábeis
+que tratam desse assunto; e (2) de outro, a Classe;
+(m) encaminhar, ao Sistema de Informações de Créditos (SCR) do BACEN, documento
+composto pelos dados individualizados de risco de crédito relativos a cada operação de
+crédito, conforme modelos disponíveis na página do BACEN na rede mundial de
+computadores;
+(n) obter autorização específica de cada Devedor, passível de comprovação, para fins de
+consulta às informações no Sistema de Informações de Créditos (SCR) do BACEN;
+(o) monitorar, nos termos previstos no Anexo:
+(1) a composição da Reserva de Encargos e da Reserva de Amortização; e
+(2) a ocorrência de qualquer dos Eventos de Avaliação, dos Eventos de Liquidação
+e dos Eventos de Verificação do Patrimônio Líquido;
+Obrigações da Gestora
+5.3 A Gestora, observadas as limitações estabelecidas no Regulamento e na
+legislação e na regulamentação aplicáveis, tem poderes para praticar os atos necessários à
+gestão do Fundo, na sua respectiva esfera de atuação.
+5.4 Sem prejuízo de outras obrigações legais e regulamentares a que esteja sujeita,
+a Gestora obriga-se a:
+(a) cumprir as obrigações estabelecidas na regulamentação em vigor, em especial, nos
+artigos 105 e 106 da parte geral da Resolução CVM nº 175/22 e no artigo 33 do Anexo
+Normativo II à Resolução CVM nº 175/22;
+(b) observar as vedações estabelecidas na regulamentação em vigor, em especial, nos
+artigos 45 e 101 a 103 da parte geral da Resolução CVM nº 175/22;
+(c) informar a Administradora, imediatamente, caso ocorra a alteração de qualquer dos
+Demais Prestadores de Serviços contratados pela Gestora, em nome do Fundo;
+(d) providenciar, às suas expensas, a elaboração do material de divulgação da Classe;
+(e) diligenciar para que seja mantida, às suas expensas, atualizada e em perfeita ordem a
+documentação relativa às operações da Classe;
+(f) observar as disposições do Regulamento;
+8
+
+[PAGINA 9]
+(g) cumprir as deliberações da Assembleia;
+(h) adotar as normas de conduta previstas no artigo 106 da parte geral da Resolução CVM
+nº 175/22;
+(i) estruturar o Fundo, nos termos do artigo 33, §1º, do Anexo Normativo II à Resolução
+CVM nº 175/22;
+(j) executar a política de investimento da Classe, devendo analisar e selecionar as Cotas
+Investidas e os Ativos Financeiros de Liquidez para a carteira da Classe, o que inclui, no
+mínimo, (1) a verificação do das Cotas Investidas à política de investimento
+estabelecida no Anexo, compreendendo a validação das Cotas Investidas em relação
+aos Critérios de Elegibilidade e a observância aos requisitos de composição e
+diversificação da carteira da Classe;
+(k) celebrar, em nome do Fundo, todos os documentos relativos à negociação das Cotas
+Investidas e dos Ativos Financeiros de Liquidez, incluindo, sem limitação, os Contratos
+de Cessão, devendo encaminhar à Administradora a cópia de cada documento
+celebrado em até 5 (cinco) Dias Úteis a contar da sua celebração;
+(l) monitorar, diariamente, nos termos do Anexo:
+(1) o enquadramento da Alocação Mínima;
+5.5 A Gestora será responsável por verificar o cumprimento das obrigações referentes à
+verificação do lastro pelos prestadores de serviço dos fundos titulares das Cotas Investidas,
+nos termos da Resolução CVM nº175/22.
+Vedações
+5.5 É vedado aos Prestadores de Serviços Essenciais, nas suas respectivas esferas de
+atuação, em nome do Fundo:
+(a) receber depósito em conta corrente;
+(b) contrair ou efetuar empréstimos, salvo nas hipóteses autorizadas pela Resolução CVM
+nº 175/22 e pelo Regulamento;
+(c) prestar fiança, aval, aceite ou qualquer outra forma de retenção de risco, com exceção
+da hipótese prevista no Anexo;
+(d) vender Cotas à prestação, sem prejuízo da possibilidade de integralização das Cotas
+subscritas a prazo;
+9
+
+[PAGINA 10]
+(e) garantir rendimento predeterminado aos Cotistas;
+(f) utilizar os recursos da Classe para o pagamento de seguro contra perdas financeiras dos
+Cotistas; e
+(g) praticar qualquer ato de liberalidade.
+5.5.1
+5.6 É vedado à Gestora e à Consultoria Especializada receber qualquer
+remuneração, benefício ou vantagem, direta ou indiretamente, que potencialmente prejudique
+a sua independência na tomada de decisão ou, no caso da Consultoria Especializada, na sugestão
+de investimento.
+Responsabilidades
+5.7 A Administradora, a Gestora e os Demais Prestadores de Serviços responderão
+perante a CVM, os Cotistas e quaisquer terceiros, nas suas respectivas esferas de atuação, sem
+solidariedade entre si ou com o Fundo, por seus próprios atos e omissões contrários ao
+Regulamento e às disposições legais e regulamentares aplicáveis, sem prejuízo do dever dos
+Prestadores de Serviços Essenciais de fiscalizar os Demais Prestadores de Serviços, nos termos
+da Resolução CVM nº 175/22 e da cláusula 4 do Anexo.
+5.7.1 Para fins do item 5.7 acima, a aferição da responsabilidade da
+Administradora, da Gestora e dos Demais Prestadores de Serviços terá como
+parâmetros as obrigações previstas (a) na Resolução CVM nº 175/22 e nas demais
+disposições legais e regulamentares aplicáveis; (b) no Regulamento, incluindo o Anexo,
+os seus suplementos e os Apêndices, e no Acordo Operacional; e (c) nos respectivos
+contratos de prestação de serviços, se houver.
+6. SUBSTITUIÇÃO DOS PRESTADORES DE SERVIÇOS ESSENCIAIS
+6.1 A Administradora e a Gestora deverão ser substituídas nas hipóteses de
+(a) descredenciamento, por decisão da CVM, para o exercício profissional de administração de
+carteira de valores mobiliários, nas categorias de administrador fiduciário e gestor de recursos,
+respectivamente; (b) renúncia; ou (c) destituição, por deliberação da Assembleia.
+6.1.1 Havendo pedido de declaração judicial de insolvência da Classe, fica
+vedado à Administradora renunciar à administração fiduciária do Fundo, observado o
+disposto no item 9.3.1 abaixo, sendo permitida, contudo, a sua destituição por
+deliberação da Assembleia.
+6.2 Na hipótese de descredenciamento ou renúncia de qualquer dos Prestadores de
+Serviços Essenciais, a Administradora deverá convocar imediatamente a Assembleia, a ser
+10
+
+[PAGINA 11]
+realizada em até 15 (quinze) dias, para deliberar sobre a substituição do Prestador de Serviço
+Essencial.
+6.3 No caso de descredenciamento do Prestador de Serviço Essencial, a CVM poderá
+nomear um administrador ou gestor temporário, conforme o caso, inclusive para viabilizar a
+convocação da Assembleia de que trata o item 6.2 acima.
+6.3.1 Caso o Prestador de Serviço Essencial descredenciado não seja
+substituído pela Assembleia prevista no item 6.2 acima, a Classe deverá ser liquidada,
+devendo a Gestora permanecer no exercício de suas funções até que a liquidação seja
+concluída e a Administradora, até o cancelamento do registro de funcionamento do
+Fundo na CVM.
+6.4 No caso de renúncia do Prestador de Serviço Essencial, este deverá permanecer
+no exercício de suas funções até que seja efetivamente substituído, o que deverá ocorrer em,
+no máximo, 180 (cento e oitenta) dias contados da data de renúncia.
+6.4.1 Caso a Assembleia referida no item 6.2 acima aprove a substituição do
+Prestador de Serviço Essencial, mas não nomeie um prestador de serviço habilitado para
+substituí-lo, a Administradora deverá convocar uma nova Assembleia para nomear o
+substituto do Prestador de Serviço Essencial.
+6.4.2 Se (a) a Assembleia prevista no item 6.2 acima não aprovar a
+substituição do Prestador de Serviço Essencial, inclusive por falta de quórum,
+considerando-se as 2 (duas) convocações; ou (b) tiver decorrido o prazo estabelecido no
+item 6.4 acima sem que o prestador de serviço substituto tenha efetivamente assumido
+as funções do Prestador de Serviço Essencial substituído, a Classe deverá ser liquidada,
+devendo a Gestora permanecer no exercício de suas funções até que a liquidação seja
+concluída e a Administradora, até o cancelamento do registro de funcionamento do
+Fundo na CVM.
+6.5 O Prestador de Serviço Essencial substituído deverá, sem qualquer custo
+adicional para a Classe, (a) colocar à disposição do seu substituto, em até 15 (quinze) dias a
+contar da data da efetiva substituição, todos os registros, relatórios, extratos, bancos de dados
+e demais informações sobre o Fundo e a Classe, incluindo aqueles previstos no artigo 130 da
+parte geral da Resolução CVM nº 175/22, de forma que o prestador de serviço substituto possa
+cumprir os deveres e obrigações do Prestador de Serviço Essencial sem solução de continuidade;
+e (b) prestar qualquer esclarecimento sobre a administração fiduciária ou a gestão do Fundo,
+conforme o caso, que razoavelmente lhe venha a ser solicitado pelo prestador de serviço que
+vier a substituí-lo.
+6.6 No caso de decretação de regime de administração especial temporária (RAET),
+intervenção, liquidação extrajudicial, insolvência ou falência do Prestador de Serviço Essencial,
+o administrador temporário, o interventor ou o liquidante, conforme o caso, assumirá as suas
+11
+
+[PAGINA 12]
+funções, podendo convocar a Assembleia para deliberar sobre (a) a substituição do Prestador
+de Serviço Essencial; ou (b) a liquidação da Classe. A partir de pedido fundamentado do
+administrador temporário, do interventor ou do liquidante, conforme o caso, a CVM poderá
+nomear um administrador ou gestor temporário, conforme o caso.
+6.7 As disposições relativas à substituição dos Prestadores de Serviços Essenciais
+aplicam-se, no que couberem, à substituição dos Demais Prestadores de Serviços.
+7. ENCARGOS
+7.1 Nos termos do artigo 117 da parte geral da Resolução CVM nº 175/22 e do
+artigo 53 do Anexo Normativo II à Resolução CVM nº 175/22, constituem encargos do Fundo e
+da Classe:
+(a) taxas, impostos ou contribuições federais, estaduais, municipais ou autárquicas, que
+recaiam ou venham a recair sobre os bens, direitos e obrigações do Fundo ou da Classe;
+(b) despesas com o registro de documentos, impressão, expedição e publicação de
+relatórios e informações periódicas previstas na Resolução CVM nº 175/22;
+(c) remuneração devida aos prestadores de serviços contratados pela Gestora e
+subcontratados pelo Custodiante para, respectivamente, a verificação e a guarda dos
+Documentos Comprobatórios, nos termos do presente Regulamento, se for o caso;
+(d) honorários e despesas de advogados contratados para a elaboração ou a revisão de
+documentos relativos ao Fundo ou à distribuição pública das Cotas de qualquer
+subclasse ou série, incluindo, sem limitação, os custos incorridos para a adaptação do
+Fundo às disposições da Resolução CVM nº 175/22;
+(e) despesas com correspondências de interesse do Fundo e da Classe, inclusive
+comunicações aos Cotistas;
+(f) honorários e despesas do Auditor Independente;
+(g) emolumentos e comissões pagas por operações da carteira da Classe;
+(h) despesas com a manutenção de ativos cuja propriedade decorra da execução de
+garantia ou de acordo com um Devedor;
+(i) honorários de advogados, custas e despesas processuais correlatas incorridos em defesa
+dos interesses do Fundo e da Classe, em juízo ou fora dele, inclusive o valor da
+condenação imputada, se for o caso;
+(j) gastos derivados da celebração de contratos de seguro sobre os ativos integrantes da
+carteira da Classe, assim como a parcela de prejuízos da carteira não coberta por
+12
+
+[PAGINA 13]
+apólices de seguro, salvo se decorrente diretamente de culpa ou dolo dos prestadores
+de serviços do Fundo ou da Classe no exercício de suas respectivas funções;
+(k) despesas relacionadas ao exercício do direito de voto decorrente dos ativos integrantes
+da carteira da Classe;
+(l) despesas com a realização da Assembleia;
+(m) despesas inerentes à constituição, à fusão, à incorporação, à cisão, à transformação ou
+à liquidação da Classe;
+(n) despesas com a liquidação, o registro e a custódia de operações com os ativos
+integrantes da carteira da Classe;
+(o) despesas com o fechamento de câmbio, vinculadas às operações da carteira da Classe;
+(p) despesas inerentes à distribuição primária das Cotas e à admissão das Cotas à
+negociação em mercado organizado;
+(q) Taxa de Administração e Taxa de Gestão;
+(r) Taxa de Performance;
+(s) a partir de 1º de abril de 2024 (inclusive), na hipótese de acordo de remuneração com
+base na Taxa de Administração, na Taxa de Gestão ou na Taxa de Performance, nos
+termos do artigo 99 da parte geral da Resolução CVM nº 175/22, montantes devidos aos
+fundos investidores;
+(t) a partir de 1º de abril de 2024 (inclusive), Taxa Máxima de Distribuição;
+(u) despesas relacionadas ao serviço de formação de mercado para as Cotas;
+(v) despesas decorrentes de empréstimos contraídos em nome da Classe, nos termos da
+Resolução CVM nº 175/22 e do Regulamento;
+(w) despesas com a contratação da Agência Classificadora de Risco;
+(x) remuneração dos membros do comitê de investimento da Classe, observado o disposto
+no Anexo;
+(y) remuneração devida ao Custodiante;
+(z) remuneração devida aos prestadores de serviços contratados pela Gestora e
+subcontratados pelo Custodiante para, respectivamente, a verificação e a guarda dos
+Documentos Comprobatórios, nos termos do presente Regulamento, se for o caso; e
+13
+
+[PAGINA 14]
+(aa) despesas com a Consultoria Especializada e o Agente de Cobrança.
+7.1.1 Qualquer despesa não prevista no item 7.1 acima como um encargo do
+Fundo ou da Classe deverá correr por conta do Prestador de Serviço Essencial que a tiver
+contratado.
+7.2 Uma vez que o Fundo é constituído com classe única de Cotas, todos os encargos
+e contingências do Fundo serão debitados do patrimônio da Classe, respeitada a ordem de
+alocação de recursos na cláusula 15 do Anexo.
+8. METODOLOGIA DE AVALIAÇÃO DOS ATIVOS DA CLASSE, DO PATRIMÔNIO
+LÍQUIDO E DAS COTAS
+8.1 As Cotas Investidas e os Ativos Financeiros de Liquidez integrantes da carteira
+da Classe terão o seu valor de mercado apurado, todo Dia Útil, conforme a metodologia descrita
+no manual de precificação de ativos da Administradora, disponível na sua página na rede
+mundial de computadores.
+8.2 As provisões e as perdas relativas, às Cotas Investidas e aos Ativos Financeiros
+de Liquidez integrantes da carteira da Classe serão calculadas pela Administradora, de acordo
+com a regulamentação vigente e a metodologia descrita no manual de provisão para perdas da
+Administradora, também disponível na sua página na rede mundial de computadores.
+8.3 O Patrimônio Líquido será equivalente ao valor das Disponibilidades, acrescido
+do valor das Cotas Investidas, deduzidas as exigibilidades e as provisões do Fundo.
+8.4 As Cotas terão o seu valor calculado, todo Dia Útil, nos termos da cláusula 11 do
+Anexo.
+9. PATRIMÔNIO LÍQUIDO NEGATIVO
+9.1 Caso verifique, a qualquer tempo, que o Patrimônio Líquido está negativo, a
+Administradora imediatamente (a) suspenderá a subscrição de novas Cotas e o pagamento do
+resgate das Cotas; (b) comunicará a verificação do Patrimônio Líquido negativo à Gestora, que
+deverá interromper a aquisição de novas Cotas Investidas; e (c) divulgará fato relevante, nos
+termos do item 11.2 abaixo.
+9.1.1 Em até 20 (vinte) dias a contar da verificação do Patrimônio Líquido
+negativo, a Administradora deverá (a) elaborar, em conjunto com a Gestora, um plano
+de resolução do Patrimônio Líquido negativo, que contemple, no mínimo, os requisitos
+previstos no artigo 122, caput, II, “a”, da parte geral da Resolução CVM nº 175/22; e
+(b) convocar a Assembleia, em até 2 (dois) Dias Úteis contados da conclusão da sua
+elaboração, para deliberar sobre o plano de resolução do Patrimônio Líquido negativo.
+14
+
+[PAGINA 15]
+9.1.2 Se, após a adoção das medidas previstas no item 9.1 acima pela
+Administradora, os Prestadores de Serviços Essenciais, em conjunto, avaliarem, de
+modo fundamentado, que o Patrimônio Líquido negativo não representa risco à
+solvência da Classe, a adoção das medidas previstas no item 9.1.1 acima será facultativa.
+9.1.3 Na hipótese de, previamente à convocação da Assembleia de que trata
+o item 9.1.1(b) acima, a Administradora verificar que o Patrimônio Líquido voltou a ser
+positivo, os Prestadores de Serviços Essenciais serão dispensados de prosseguir com os
+procedimentos previstos nesta cláusula 9, devendo a Administradora divulgar novo fato
+relevante, nos termos do item 11.2 abaixo, no qual constem o valor atualizado do
+Patrimônio Líquido e, resumidamente, as causas e as circunstâncias que resultaram no
+Patrimônio Líquido negativo.
+9.1.4 Na hipótese de, posteriormente à convocação da Assembleia de que
+trata o item 9.1.1(b) acima e anteriormente à sua realização, a Administradora verificar
+que o Patrimônio Líquido voltou a ser positivo, a Assembleia deverá ser realizada para
+que a Gestora apresente aos Cotistas o valor atualizado do Patrimônio Líquido e as
+causas e as circunstâncias que resultaram no Patrimônio Líquido negativo, não se
+aplicando o disposto no item 9.1.5 abaixo.
+9.1.5 Na Assembleia prevista no item 9.1.1(b) acima, caso o plano de
+resolução do Patrimônio Líquido negativo não seja aprovado, os Cotistas deverão
+deliberar sobre as seguintes alternativas, nos termos do artigo 122, §4º, da parte geral
+da Resolução CVM nº 175/22: (a) o aporte de recursos, próprios ou de terceiros, para
+cobrir o Patrimônio Líquido negativo; (b) a cisão, a fusão ou a incorporação da Classe
+por outro fundo de investimento; (c) a liquidação da Classe, desde que não haja
+obrigações remanescentes a serem honradas pela Classe; e (d) o pedido de declaração
+judicial de insolvência da Classe.
+9.1.6 A Gestora será obrigada a comparecer à Assembleia mencionada no
+item 9.1.1(b) acima, na qualidade de responsável pela gestão da carteira da Classe,
+sendo certo que a ausência da Gestora não impedirá a realização da Assembleia pela
+Administradora. Será permitida a manifestação dos credores da Classe na referida
+Assembleia, desde que prevista na convocação da Assembleia ou autorizada pela mesa
+ou pelos Cotistas presentes.
+9.1.7 Se a Assembleia de que trata o item 9.1.1(b) acima não se instalar por
+falta de quórum ou os Cotistas não aprovarem qualquer das alternativas referidas no
+item 9.1.5 acima, a Administradora deverá ingressar com o pedido de declaração judicial
+de insolvência da Classe.
+15
+
+[PAGINA 16]
+9.2 A CVM poderá pedir a declaração judicial de insolvência da Classe, sempre que
+identificar situação em que o Patrimônio Líquido negativo represente risco para o
+funcionamento eficiente do mercado de capitais ou a integridade do sistema financeiro.
+9.3 Tão logo tenha ciência de qualquer pedido de declaração judicial de insolvência
+da Classe, a Administradora deverá divulgar fato relevante, nos termos do item 11.2 abaixo.
+9.3.1 Respeitado o que dispuser a decisão no processo de declaração judicial
+de insolvência da Classe, diante da vedação de renúncia da Administradora conforme o
+item 6.1.1 acima, fica estabelecido que, a partir do pedido de declaração judicial de
+insolvência da Classe, o pagamento do valor mensal mínimo da Taxa de Administração
+terá prioridade em relação aos demais encargos do Fundo e da Classe, preservando-se,
+no restante, a ordem de alocação de recursos prevista na cláusula 15 do Anexo.
+9.4 Tão logo tenha ciência da declaração judicial de insolvência da Classe, a
+Administradora deverá (a) divulgar fato relevante, nos termos do item 11.2 abaixo; e (b) efetuar
+o cancelamento do registro de funcionamento do Fundo na CVM, nos termos do artigo 125 da
+parte geral da Resolução CVM nº 175/22.
+10. ASSEMBLEIA
+10.1 É de competência privativa da Assembleia geral de Cotistas de todas as
+subclasses em circulação:
+(a) deliberar anualmente sobre as demonstrações contábeis do Fundo;
+(b) deliberar sobre a substituição da Administradora ou da Gestora;
+(c) deliberar sobre a substituição do Custodiante e demais prestadores de serviços.
+(d) deliberar sobre a elevação da Taxa de Administração e da Taxa de Gestão.
+(e) alterar o Regulamento, exceto nas demais hipóteses previstas neste item 10.1;
+(f) deliberar sobre a fusão, a incorporação, a cisão, total ou parcial, a transformação ou a
+liquidação da Classe, exceto nas hipóteses previstas nos itens 10.1(h) e (j) abaixo;
+(g) deliberar sobre o plano de resolução do Patrimônio Líquido negativo;
+(h) deliberar sobre o pedido de declaração judicial de insolvência da Classe e as demais
+alternativas previstas no item 9.1.5 acima;
+(i) deliberar se um Evento de Avaliação constitui um Evento de Liquidação;
+16
+
+[PAGINA 17]
+(j) deliberar sobre a interrupção dos procedimentos de liquidação da Classe ou o plano de
+liquidação elaborado pelos Prestadores de Serviços Essenciais, na ocorrência de um
+Evento de Liquidação; e
+(k) deliberar sobre os procedimentos a serem adotados no resgate das Cotas mediante a
+dação em pagamento dos Direitos Creditórios Cedidos, das Cotas Investidas e dos Ativos
+Financeiros de Liquidez.
+10.1.1 O Regulamento poderá ser alterado, independentemente de realização
+da Assembleia, nas seguintes hipóteses: (a) necessidade de atendimento a normas
+legais ou regulamentares ou a exigências da CVM, da entidade administradora do
+mercado organizado em que as Cotas sejam admitidas à negociação ou de entidade
+autorreguladora; (b) necessidade de atualização dos dados cadastrais dos Prestadores
+de Serviços Essenciais ou dos Demais Prestadores de Serviços; ou (c) redução da Taxa
+de Administração, da Taxa de Gestão, da Taxa Máxima de Distribuição, da Taxa de
+Performance ou da remuneração devida à Consultoria Especializada ou ao Agente de
+Cobrança.
+10.1.2 As alterações referidas nos itens 10.1.1(a) e (b) acima deverão ser
+comunicadas aos Cotistas no prazo máximo de 30 (trinta) dias contado da sua
+implementação. A alteração referida no item 10.1.1(c) acima deverá ser comunicada
+imediatamente aos Cotistas.
+10.2 Os Prestadores de Serviços Essenciais, o Custodiante ou os Cotistas titulares de,
+no mínimo, 5% (cinco por cento) das Cotas em circulação poderão, a qualquer tempo, requerer
+a convocação da Assembleia para deliberar sobre ordem do dia de interesse da Classe ou da
+comunhão de Cotistas.
+10.2.1 O pedido de convocação da Assembleia pela Gestora, pelo Custodiante
+ou pelos Cotistas será dirigido à Administradora, que, por sua vez, deverá convocar a
+Assembleia, no prazo máximo de 30 (trinta) dias contado do seu recebimento. A
+convocação e a realização da Assembleia serão custeadas pelos requerentes, salvo se a
+Assembleia assim convocada deliberar em contrário.
+10.2.2 A convocação da Assembleia deverá ser encaminhada pela
+Administradora a cada Cotista e disponibilizada nas páginas da Administradora, da
+Gestora e, durante a distribuição pública das Cotas, dos distribuidores na rede mundial
+de computadores.
+10.2.3 Na convocação, deverão constar o dia, a hora e o local em que será
+realizada a Assembleia, observado o disposto no item 10.6 abaixo. A convocação da
+Assembleia deverá enumerar expressamente, na ordem do dia, todas as matérias a
+serem deliberadas, não se admitindo que, sob a rubrica de assuntos gerais, haja
+matérias que dependam da aprovação da Assembleia.
+17
+
+[PAGINA 18]
+10.2.4 A Assembleia deverá ser convocada com, no mínimo, 10 (dez) dias de
+antecedência da data da sua realização.
+10.2.5 A presença da totalidade dos Cotistas supre a falta de convocação.
+10.3 A Assembleia será instalada com a presença de, pelo menos, 1 (um) Cotista.
+10.4 Respeitados os quóruns qualificados, as matérias deliberadas na Assembleia
+serão sempre aprovadas pelo voto favorável dos Cotistas representando a maioria das Cotas
+presentes na Assembleia.
+10.4.1 As matérias previstas nos itens 10.1(b), (d), (e) e (f) acima serão
+aprovadas, em primeira convocação, pelo voto favorável dos Cotistas representando a
+maioria das Cotas em circulação e, em segunda convocação, pelo voto favorável dos
+Cotistas representando a maioria das Cotas presentes na Assembleia.
+10.4.2 Para efeitos de apuração dos quóruns de deliberação estabelecidos
+neste item 10.4, o voto de cada Cotista será computado de acordo com a proporção do
+valor das suas Cotas, calculado nos termos da cláusula 12 do Anexo, em relação ao valor
+total agregado das Cotas da respectiva subclasse ou de todas as subclasses, presentes
+na Assembleia ou em circulação, conforme o caso, na data da convocação da
+Assembleia.
+10.4.3 Excepcionalmente caso, a qualquer tempo, o valor das Cotas de uma
+determinada subclasse em circulação seja zero e este item 10.4 exija o voto dos Cotistas
+titulares das Cotas da referida subclasse para a deliberação de qualquer matéria na
+Assembleia, o voto de tais Cotistas será computado considerando-se 1 (um) voto por
+Cota.
+10.4.4 Sempre que, nos termos deste item 10.4, for exigido o voto dos Cotistas
+titulares das Cotas de uma determinada subclasse para a deliberação de qualquer
+matéria na Assembleia, o voto de tais Cotistas deverá ser computado,
+independentemente da representatividade da referida subclasse de Cotas no
+Patrimônio Líquido.
+10.5 Somente poderão votar na Assembleia, os Cotistas inscritos no registro de
+cotistas do Fundo na data da convocação da Assembleia, bem como os seus representantes
+legais ou procuradores legalmente constituídos.
+10.5.1 Ressalvado o disposto neste item e 10.5.2 abaixo, não poderão votar na
+Assembleia (a) os Prestadores de Serviços Essenciais e os Demais Prestadores de
+Serviços; (b) os sócios, diretores e empregados dos Prestadores de Serviços Essenciais e
+18
+
+[PAGINA 19]
+dos Demais Prestadores de Serviços; (c) as partes relacionadas dos Prestadores de
+Serviços Essenciais, dos Demais Prestadores de Serviços e dos seus respectivos sócios,
+diretores e empregados, tais como definidas pelas regras contábeis que tratam desse
+assunto; (d) o Cotista que tenha interesse conflitante com o do Fundo ou da Classe no
+que se refere à matéria em deliberação; ou (e) o Cotista, na hipótese de deliberação
+relativa a laudo de avaliação de bens de sua propriedade.
+10.5.2 A vedação de que trata o item 10.5.1 acima também não se aplicará
+quando (a) os únicos Cotistas forem as pessoas mencionadas nos itens 10.5.1(a) a (e)
+acima; ou (b) houver a aquiescência expressa dos Cotistas representando a maioria das
+demais Cotas em circulação, que poderá ser manifestada na própria Assembleia ou
+constar em permissão, específica ou genérica, previamente concedida pelos Cotistas e
+arquivada pela Administradora.
+10.6 A Assembleia será realizada de modo parcial ou exclusivamente eletrônico, de
+acordo com o que for informado aos Cotistas na convocação. Nos termos do artigo 75 da parte
+geral da Resolução CVM nº 175/22, somente será admitida a participação presencial dos
+Cotistas, caso a Assembleia seja realizada de modo parcialmente eletrônico.
+10.6.1 A Administradora deverá tomar as medidas para garantir a
+autenticidade e a segurança na transmissão de informações, particularmente os votos,
+que deverão ser proferidos por meio de assinatura eletrônica ou outros meios eficazes
+para assegurar a identificação dos Cotistas.
+10.6.2 Os Cotistas poderão votar por meio de comunicação escrita ou
+eletrônica, desde que recebida pela Administradora com, no mínimo, 1 (um) dia de
+antecedência da realização da Assembleia.
+10.7 As deliberações da Assembleia poderão, ainda, ser tomadas por meio de
+processo de consulta formal, sem a necessidade de reunião dos Cotistas.
+10.7.1 A consulta será formalizada pelo envio de comunicação pela
+Administradora a todos os Cotistas, nos termos da cláusula 18 do Anexo, que deverá
+conter todos os elementos informativos necessários ao exercício do direito de voto.
+10.7.2 Os Cotistas terão, no mínimo, 10 (dez) dias para se manifestar no âmbito
+da consulta formal.
+10.8 O resumo das decisões da Assembleia deverá ser disponibilizado aos Cotistas no
+prazo máximo de 30 (trinta) dias contado da data da sua realização.
+19
+
+[PAGINA 20]
+11. INFORMAÇÕES PERIÓDICAS E OBRIGATÓRIAS
+11.1 As informações periódicas e eventuais do Fundo e da Classe deverão ser
+divulgadas nas páginas da Administradora e da Gestora na rede mundial de computadores, em
+lugar de destaque e disponível para acesso gratuito do público em geral, e mantidas disponíveis
+para os Cotistas.
+11.2 A Administradora será obrigada a divulgar, assim que tiver conhecimento,
+qualquer fato relevante ocorrido ou relacionado ao funcionamento do Fundo ou aos ativos
+integrantes da carteira da Classe. A Gestora e os Demais Prestadores de Serviços serão
+responsáveis por informar imediatamente a Administradora sobre qualquer fato relevante de
+que venham a ter conhecimento.
+11.2.1 Considera-se relevante qualquer fato que possa influir de modo
+ponderável no valor das Cotas ou na decisão dos investidores de adquirir, alienar ou
+manter as Cotas.
+11.2.2 Qualquer fato relevante deverá ser (a) comunicado a todos os Cotistas;
+(b) informado à entidade administradora do mercado organizado em que as Cotas sejam
+admitidas à negociação; (c) divulgado na página da CVM na rede mundial de
+computadores; e (d) mantido nas páginas da Administradora, da Gestora e, durante a
+distribuição pública das Cotas, dos distribuidores na rede mundial de computadores.
+11.2.3 São exemplos de fatos potencialmente relevantes (a) a alteração no
+tratamento tributário conferido ao Fundo ou aos Cotistas; (b) observado o disposto no
+Anexo, a contratação de formador de mercado e o término da prestação de tal serviço;
+(c) observado o disposto no Anexo, a contratação da Agência Classificadora de Risco e o
+término da prestação de tal serviço; (d) observado o disposto no Anexo, a mudança na
+classificação de risco atribuída às Cotas; (e) a substituição da Administradora ou da
+Gestora; (f) a fusão, a incorporação, a cisão ou a transformação da Classe; (g) a alteração
+do mercado organizado em que as Cotas sejam admitidas à negociação; (h) o
+cancelamento da admissão das Cotas à negociação em mercado organizado; e (i) a
+emissão de novas Cotas.
+11.3 A Administradora deverá disponibilizar a cada Cotista, mensalmente, extrato de
+conta, contendo:
+(a) nome e número de inscrição no CNPJ do Fundo;
+(b) nome, endereço e número de inscrição no CNPJ da Administradora;
+(c) nome do Cotista;
+(d) saldo e valor das Cotas no início e no final do período;
+20
+
+[PAGINA 21]
+(e) data de emissão do extrato de conta; e
+(f) telefone, correio eletrônico e endereço para correspondência do serviço de
+atendimento aos Cotistas de que trata o item 12.4 abaixo.
+11.3.1 A Administradora estará dispensada de disponibilizar o extrato de conta
+para os Cotistas que expressamente concordarem em não receber tal extrato.
+11.4 A Administradora deverá, no prazo de 15 (quinze) dias após o encerramento do
+mês a que se referirem as informações, encaminhar o informe mensal do Fundo à CVM, por
+meio do sistema eletrônico disponível na rede mundial de computadores, conforme o modelo
+no Suplemento G da Resolução CVM nº 175/22.
+11.5 A Administradora deverá, no prazo de 15 (quinze) dias após o encerramento do
+mês a que se referirem as informações, encaminhar o demonstrativo de composição e
+diversificação da carteira da Classe à CVM, por meio do sistema eletrônico disponível na rede
+mundial de computadores, conforme o formulário disponibilizado no referido sistema.
+11.6 A Administradora deverá, ainda, no prazo de 45 (quarenta e cinco) dias após o
+encerramento do trimestre civil a que se referirem as informações, encaminhar o demonstrativo
+trimestral do Fundo à CVM, por meio do sistema eletrônico disponível na rede mundial de
+computadores, evidenciando as informações exigidas pelo artigo 27, V, do Anexo Normativo II à
+Resolução CVM nº 175/22.
+11.6.1 Para fins do item 11.6 acima, a Gestora deverá, em até 40 (quarenta)
+dias após o encerramento do trimestre civil a que se referirem as informações, elaborar
+e encaminhar à Administradora o relatório contendo as informações previstas no
+artigo 27, §3º, do Anexo Normativo II à Resolução CVM nº 175/22.
+11.7 As demonstrações contábeis do Fundo deverão ser elaboradas e divulgadas de
+acordo com as regras específicas editadas pela CVM.
+11.7.1 O Fundo terá escrituração contábil própria.
+11.7.2 O exercício social do Fundo terá duração de 12 (doze) meses,
+encerrando-se em JUNHO de cada ano.
+11.7.3 As demonstrações contábeis do Fundo serão auditadas anualmente
+pelo Auditor Independente.
+12. DISPOSIÇÕES FINAIS
+12.1 Não será realizada a integralização, ou o resgate das Cotas em dias que não
+sejam Dias Úteis. Para fins de clareza, o Fundo opera normalmente durante feriados estaduais
+21
+
+[PAGINA 22]
+ou municipais, desde que sejam Dias Úteis, inclusive para fins de apuração do valor das Cotas e
+de realização da integralização, e do resgate das Cotas.
+12.2 Todas as obrigações previstas no Regulamento, inclusive obrigações de
+pagamento, cuja data de vencimento coincida com dia que não seja Dia Útil serão cumpridas no
+Dia Útil imediatamente subsequente, não havendo direito por parte dos Cotistas a qualquer
+acréscimo.
+12.3 Todos os prazos previstos no Regulamento serão contados na forma prevista no
+artigo 132 do Código Civil, isto é, excluindo-se o dia do começo e incluindo-se o dia do
+vencimento.
+12.4 A Administradora disponibiliza o serviço de atendimento aos Cotistas,
+responsável pelo esclarecimento de dúvidas e pelo recebimento de reclamações, por meio do
+e-mail adm.fundos@bancodaycoval.com.br e do endereço físico: Avenida Paulista, nº 1.793,
+Bela Vista, CEP 01311-200, cidade de São Paulo, Estado de São Paulo.
+13. FORO
+13.1 Fica eleito o foro da cidade de São Paulo, Estado de São Paulo, para dirimir
+quaisquer questões oriundas do Regulamento.
+22
+
+[PAGINA 23]
+ANEXO – CLASSE ÚNICA DE COTAS DO
+REN30 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS DE RESPONSABILIDADE LIMITADA
+Este Anexo é parte integrante do Regulamento do REN30 Fundo de Investimento em Cotas de
+Fundos de Investimento em Direitos Creditórios de Responsabilidade Limitada.
+Os termos e expressões utilizados no presente Anexo, quando iniciados com letra maiúscula,
+terão os significados a eles atribuídos na cláusula 1 da parte geral do Regulamento, aplicáveis
+tanto no singular quanto no plural.
+1. CARACTERÍSTICAS DA CLASSE
+1.1 A Classe se enquadra na categoria de fundo de investimento em direitos
+creditórios, conforme o Anexo Normativo II à Resolução CVM nº 175/22.
+1.2 A Classe é constituída em regime aberto, de modo que as Cotas poderão ser
+resgatadas de acordo com os procedimentos definidos no presente Anexo ou, ainda, em caso
+de liquidação da Classe.
+2. PRAZO DE DURAÇÃO DA CLASSE
+2.1 A Classe terá prazo de duração indeterminado.
+3. PÚBLICO-ALVO DA CLASSE
+Nos termos da regulamentação da CVM, especialmente da Resolução CVM n.º 30, de 11 de
+maio de 2021, conforme alterada (“Resolução CVM 30”) esta Classe de Cotas é destinada a
+Investidores Qualificados, doravante designados Cotistas, que estejam de acordo com as
+características desta Classe de Cotas conforme descrito neste anexo.
+4. DEMAIS PRESTADORES DE SERVIÇOS
+Demais Prestadores de Serviços contratados pela Administradora, em nome do Fundo
+4.1 A Administradora deverá contratar, em nome do Fundo, com terceiros
+devidamente habilitados e autorizados, os serviços de:
+(a) tesouraria, controle e processamento dos ativos integrantes da carteira da Classe;
+(b) escrituração das Cotas;
+(c) auditoria independente;
+23
+
+[PAGINA 24]
+(d) custódia, das Cotas Investidas e dos Ativos Financeiros de Liquidez integrantes da
+carteira da Classe, incluindo os serviços previstos nos artigos 37 a 39 do Anexo
+Normativo II à Resolução CVM nº 175/22;
+.
+4.1.1 A Administradora somente será responsável por fiscalizar as atividades
+dos Demais Prestadores de Serviços contratados pela Administradora, em nome do
+Fundo, se (a) os Demais Prestadores de Serviços não forem participantes de mercado
+regulados pela CVM; ou (b) os serviços prestados pelos Demais Prestadores de Serviços
+estiverem fora da esfera de atuação da CVM.
+Auditor Independente
+4.2 O Auditor Independente será contratado para auditar as demonstrações
+contábeis do Fundo, respeitado o disposto no item 11.7 da parte geral do Regulamento.
+Custodiante
+4.3 O Custodiante será contratado para prestar os serviços de:
+(a) tesouraria, controle e processamento dos ativos integrantes da carteira da Classe;
+(b) escrituração das Cotas;
+(c) custódia, das Cotas Investidas e dos Ativos Financeiros de Liquidez integrantes da
+carteira da Classe;
+4.3.1 O Custodiante não poderá ser parte relacionada à Gestora ou à
+Consultoria Especializada.
+Demais Prestadores de Serviços contratados pela Gestora, em nome do Fundo
+4.4 A Gestora deverá contratar, em nome do Fundo, com terceiros devidamente
+habilitados e autorizados, os serviços de:
+(a) distribuição das Cotas;
+4.4.1 A Gestora somente será responsável por fiscalizar as atividades dos
+Demais Prestadores de Serviços contratados pela Gestora, em nome do Fundo, se (a) os
+Demais Prestadores de Serviços não forem participantes de mercado regulados pela
+24
+
+[PAGINA 25]
+CVM; ou (b) os serviços prestados pelos Demais Prestadores de Serviços estiverem fora
+da esfera de atuação da CVM.
+Distribuidores
+4.5 A distribuição pública das Cotas deverá ser realizada por distribuidores
+devidamente autorizados pela CVM, nos termos da regulamentação aplicável.
+5. TAXA DE ADMINISTRAÇÃO, TAXA DE GESTÃO, TAXA DE PERFORMANCE, E
+OUTRAS TAXAS
+5.1 Pela prestação dos serviços de administração fiduciária do Fundo, a Classe
+pagará à Administradora a Taxa de Administração, equivalente a 0,07%% (sete centésimos por
+cento) ao ano incidente sobre o Patrimônio Líquido, com base em um ano de 252 (duzentos e
+cinquenta e dois) Dias Úteis, observado o valor mensal mínimo de R$1.500,00. (Um mil e
+quinhentos reais).
+5.2 Pela prestação dos serviços de custódia e controladoria do Fundo, o Fundo
+pagará ao Custodiante a Taxa de Custódia, equivalente a 0,03% (três centésimos por cento) ao
+ano incidente sobre o Patrimônio Líquido, com base em um ano de 252 (duzentos e cinquenta
+e dois) Dias Úteis, observado o valor mensal mínimo de R$ 1.500,00 (mil e quinhentos reais)
+5.3 Pela prestação dos serviços de gestão do Fundo, a Classe pagará à Gestora a Taxa
+de Gestão, equivalente a 0,50% (cinquenta centésimos por cento) ao ano incidente sobre o
+Patrimônio Líquido, com base em um ano de 252 (duzentos e cinquenta e dois) Dias Úteis,
+observado que não possui um valor mensal mínimo para taxa de gestão.
+5.4 A Taxa de Administração e a Taxa de Gestão serão calculadas e provisionadas
+todo Dia Útil e pagas no 5º (quinto) Dia Útil do mês subsequente ao mês da prestação dos
+serviços, sendo o primeiro pagamento da Taxa de Administração e da Taxa de Gestão devido no
+5º (quinto) Dia Útil do mês subsequente ao mês em que ocorrer a Data de Início do Fundo.
+5.5 A Administradora e a Gestora poderão estabelecer que parcelas da Taxa de
+Administração e da Taxa de Gestão, respectivamente, sejam pagas diretamente pelo Fundo aos
+Demais Prestadores de Serviços, desde que o somatório dessas parcelas não exceda o valor total
+da Taxa de Administração ou da Taxa de Gestão, conforme o caso.
+5.6 Os valores mensais mínimos previstos nos itens 5.1, 5.2 e 5.3 acima serão
+atualizados anualmente, a partir da Data de Início do Fundo, pela variação acumulada do IGP-
+M, ou outro índice que venha a substituí-lo.
+5.7 A Taxa de Administração e a Taxa de Gestão não incluem os demais encargos do
+Fundo ou da Classe, os quais serão debitados diretamente do patrimônio da Classe.
+25
+
+[PAGINA 26]
+5.8 A Taxa de Administração e a Taxa de Gestão compreendem as taxas de
+administração e de gestão das classes cujas cotas venham a ser adquiridas pela Classe, de acordo
+com a política de investimento descrita no presente Anexo. Para fins deste item 5.8, não serão
+consideradas as aplicações realizadas pela Classe em cotas que sejam (a) admitidas à negociação
+em mercado organizado; e (b) emitidas por fundos de investimento geridos por partes não
+relacionadas à Gestora.
+5.9 Adicionalmente à Taxa de Gestão, a Gestora fará jus à Taxa de Performance,
+equivalente a 20% do que exceder do CDI.
+5.9.1 O detalhamento do cálculo e da forma de pagamento da Taxa de
+Performance consta no Suplemento A deste Anexo.
+5.9.2 As disposições do artigo 28, §1º, §2º e §5º, do Anexo Normativo I à
+Resolução CVM nº 175/22 não serão aplicáveis à Taxa de Performance. As disposições
+dos artigos 28 e 29 do Anexo Normativo I à Resolução CVM nº 175/22 não serão
+aplicáveis à Taxa de Performance.
+5.10 Não serão cobradas dos Cotistas quaisquer outras taxas, tais como taxa de
+ingresso ou taxa de saída.
+6. POLÍTICA DE INVESTIMENTO
+6.1 A Classe tem como objetivo proporcionar aos Cotistas a valorização das suas
+Cotas por meio da aplicação de recursos, preponderantemente, nas Cotas Investidas, observada
+a política de investimento da Classe.
+6.1.1 Para fins do artigo 21 do Anexo Normativo II à Resolução CVM
+nº 175/22, a política de investimento da Classe abrange, além desta cláusula 6, o
+disposto nas cláusulas 7 e 8 e no Suplemento B do presente Anexo.
+6.2 Após 180 (cento e oitenta) dias contados da Data de Início do Fundo, a Classe
+deverá observar a Alocação Mínima.
+6.3 O remanescente do Patrimônio Líquido que não for aplicado em Cotas
+Investidas poderá ser mantido em moeda corrente nacional ou aplicado nos seguintes Ativos
+Financeiros de Liquidez:
+(a) títulos públicos federais;
+26
+
+[PAGINA 27]
+(b) ativos financeiros de renda fixa de emissão ou Coobrigação de instituições financeiras;
+(c) operações compromissadas com lastro nos Ativos Financeiros de Liquidez referidos nos
+itens 6.3(a) e (b) acima; e
+(d) cotas de classes de fundos de investimento que invistam exclusivamente nos Ativos
+Financeiros de Liquidez referidos nos itens 6.3(a) a (c) acima.
+6.4 A Classe poderá realizar operações com derivativos exclusivamente com o
+objetivo de proteção patrimonial. Inexistindo contraparte central, é vedado à Classe realizar
+operações com derivativos que tenham a Gestora ou as suas partes relacionadas como
+contraparte.
+6.5
+6.6 A Classe poderá investir até 100% (cem por cento) do Patrimônio Líquido em
+Cotas Investidas emitidas por uma mesma classe.
+6.6.1 A aplicação de recursos em Cotas Investidas e em Ativos Financeiros de
+Liquidez destinados exclusivamente a investidores qualificados, conforme definidos no artigo 12
+da Resolução CVM nº 30, de 11 de maio de 2021, estará limitada a 100% (cem por cento) do
+Patrimônio Líquido. Dentro do limite de que trata este item 6.6.1, até 20% (vinte por cento) do
+Patrimônio Líquido poderá ser investido em Cotas Investidas e em Ativos Financeiros de Liquidez
+destinados exclusivamente a investidores profissionais, conforme definidos no artigo 11 da
+Resolução CVM nº 30/21.
+6.7 A Classe poderá investir até 100% (cem por cento) do Patrimônio Líquido em
+Cotas Investidas de classes para as quais a Administradora, a Gestora, a Consultoria
+Especializada ou as suas respectivas partes relacionadas, tais como definidas pelas regras
+contábeis que tratam desse assunto, prestem serviços.
+6.8 A Classe poderá investir até 100% (cem por cento) do Patrimônio Líquido em
+Ativos Financeiros de Liquidez de emissão ou Coobrigação da Administradora, da Gestora ou das
+suas respectivas partes relacionadas, tais como definidas pelas regras contábeis que tratam
+desse assunto.
+6.9 É vedado à Classe aplicar recursos em Cotas Investidas e em Ativos Financeiros
+de Liquidez no exterior.
+27
+
+[PAGINA 28]
+6.10 Não obstante a diligência da Gestora em colocar em prática a política de
+investimento da Classe prevista neste Anexo, as aplicações da Classe estão, por sua natureza,
+sujeitas a flutuações típicas de mercado, risco de crédito, risco sistêmico, condições adversas de
+liquidez e negociação atípica nos mercados de atuação. Ainda que a Administradora e a Gestora
+mantenham sistemas de gerenciamento de riscos, não há garantia de completa eliminação da
+possibilidade de perdas para a Classe e os Cotistas. É recomendada aos investidores a leitura
+atenta dos fatores de risco a que o investimento nas Cotas está exposto, conforme descritos na
+cláusula 10 do presente Anexo.
+6.10.1 Os Prestadores de Serviços Essenciais, nas suas respectivas esferas de
+atuação, adotarão políticas, procedimentos e controles internos, consistentes e
+passíveis de verificação, para a gestão de liquidez da Classe, nos termos do Acordo
+Operacional e dos artigos 92 e 93 da parte geral da Resolução CVM nº 175/22.
+6.11 O investimento nas Cotas não conta com garantia dos Prestadores de Serviços
+Essenciais, dos Demais Prestadores de Serviços, de quaisquer terceiros, de qualquer mecanismo
+de seguro ou do Fundo Garantidor de Créditos (FGC).
+6.12 Conforme previsto nas “Regras e Procedimentos para o Exercício de Direito de
+Voto em Assembleias nº 02”, integrantes das diretrizes do Código de Administração de Recursos
+de Terceiros, da ANBIMA, A GESTORA ADOTA POLÍTICA DE EXERCÍCIO DE DIREITO DE VOTO EM
+ASSEMBLEIAS, QUE DISCIPLINA OS PRINCÍPIOS GERAIS, O PROCESSO DECISÓRIO E QUAIS SÃO
+AS MATÉRIAS RELEVANTES OBRIGATÓRIAS PARA O EXERCÍCIO DO DIREITO DE VOTO. TAL
+POLÍTICA ORIENTA AS DECISÕES DA GESTORA EM ASSEMBLEIAS DE DETENTORES DE ATIVOS
+QUE CONFIRAM AOS SEUS TITULARES O DIREITO DE VOTO.
+6.12.1 A política de exercício de direito de voto da Gestora está disponível na
+página da Gestora na rede mundial de computadores, no seguinte endereço:
+https://renovagestora.com.br/compliance/.
+7. COTAS INVESTIDAS
+.
+Características das Cotas Investidas
+7.1 O Fundo subscreverá ou adquirirá as Cotas Investidas, no mercado primário ou
+secundário, em caráter definitivo.
+7.1.1 Observado o disposto na cláusula 6 deste Anexo, a Classe poderá
+subscrever ou adquirir Cotas Investidas emitidas por classes cuja política de
+investimento admita a aquisição de direitos creditórios não-padronizados, conforme
+definidos no artigo 2º, caput, XIII, do Anexo Normativo II à Resolução CVM nº 175/22.
+28
+
+[PAGINA 29]
+7.1.2 Desde que respeitada a política de investimento da Classe prevista no
+presente Anexo, a Gestora terá plena discricionariedade na seleção e na diversificação
+das Cotas Investidas a serem subscritas ou adquiridas pela Classe, não tendo a Gestora
+qualquer compromisso formal de concentração em um segmento específico.
+7.2 A subscrição ou a aquisição das Cotas Investidas observará os procedimentos da
+B3 ou de outra entidade autorizada à prestação dos serviços de depósito centralizado de valores
+mobiliários, na qual as Cotas Investidas venham a ser depositadas. A subscrição ou a aquisição
+das Cotas Investidas abrangerá todos os direitos, garantias, privilégios, preferências,
+prerrogativas e ações a elas relacionados.
+7.3 Uma vez que o investimento nas Cotas Investidas não corresponde a um
+investimento direto em direitos creditórios, uma série de disposições comuns à securitização de
+direitos creditórios não será aplicável ao investimento nas Cotas Investidas. A título meramente
+exemplificativo, não existem processos de originação ou política de concessão de crédito
+adotada pela Gestora, tampouco há que se falar em verificação ou guarda de documentos
+comprobatórios. Da mesma forma, não há a necessidade de se prever a adoção de
+procedimentos específicos para a cobrança das Cotas Investidas. Cada Cotista deverá atestar
+que está ciente e concorda com o disposto neste item 7.3, por meio da assinatura do termo de
+ciência de risco e de adesão ao Regulamento.
+8. CRITÉRIOS DE ELEGIBILIDADE
+8.1 A Classe somente poderá adquirir Cotas Investidas que atendam aos seguintes
+Critérios de Elegibilidade, a serem verificados pela Gestora:
+I - fundos que têm como política de investimento a aquisição de direitos creditórios nos
+segmentos industrial, comercial, do agronegócio, financeiro e de prestação de serviços
+representados por:
+(a) títulos de crédito, tais como mas não mas limitadamente a duplicatas, notas
+promissórias, notas comerciais, cédulas de crédito bancário, cédulas de crédito
+imobiliário, cédulas de produtor rural;
+(b) todo e qualquer instrumento representativo de crédito, desde que aprovado pela
+Administradora e Gestora no que diz respeito às suas respectivas esferas de análise;
+(c) cotas de emissão de FIDCs; e
+(d) os direitos creditórios indicados nas alíneas anteriores que se enquadrem no
+conceito de direitos creditórios não-padronizados.
+8.1.1 O enquadramento das Cotas Investidas que a Classe pretenda adquirir
+aos Critérios de Elegibilidade será verificado pela Gestora na respectiva Data de
+Aquisição.
+29
+
+[PAGINA 30]
+8.1.2 Observados os termos e condições do presente Anexo, a verificação pela
+Gestora do enquadramento das Cotas Investidas aos Critérios de Elegibilidade será
+considerada como definitiva.
+9. PROCEDIMENTOS E CUSTOS DE COBRANÇA
+9.1 As Cotas Investidas serão pagas, em moeda corrente nacional, por meio (a) da
+B3 ou de outra entidade autorizada à prestação dos serviços de depósito centralizado de valores
+mobiliários pela CVM, na qual as Cotas Investidas venham a ser depositadas; ou (b) de
+transferência eletrônica disponível (TED) ou outra forma de transferência de recursos autorizada
+pelo BACEN, na conta de titularidade do Fundo.
+9.2 Todos os custos incorridos para a preservação de direitos e prerrogativas ou a
+cobrança extrajudicial ou judicial dos Direitos Creditórios Cedidos, das Cotas Investidas e dos
+Ativos Financeiros de Liquidez integrantes da carteira da Classe serão de inteira
+responsabilidade da Classe e, consequentemente, dos Cotistas, não estando os Prestadores de
+Serviços Essenciais e os Demais Prestadores de Serviços, de qualquer forma, obrigados pelo
+adiantamento ou pelo pagamento de tais custos.
+9.2.1 Os Prestadores de Serviços Essenciais e os Demais Prestadores de
+Serviços não serão responsáveis por quaisquer custos relacionados aos procedimentos
+no item 9.2 acima que a Classe venha a iniciar em face dos Devedores, dos Cedentes,
+dos eventuais Coobrigados ou de terceiros, os quais deverão ser arcados pela Classe ou
+diretamente pelos Cotistas.
+9.2.2 Os Prestadores de Serviços Essenciais e os Demais Prestadores de
+Serviços não serão responsáveis por qualquer perda ou dano sofrido pela Classe ou
+pelos Cotistas em decorrência da não propositura (ou do não prosseguimento), pela
+Classe, das medidas extrajudiciais ou judiciais necessárias à preservação de direitos e
+prerrogativas ou à cobrança extrajudicial ou judicial dos Direitos Creditórios Cedidos,
+das Cotas Investidas e dos Ativos Financeiros de Liquidez integrantes da carteira da
+Classe.
+10. FATORES DE RISCO
+10.1 O investimento nas Cotas apresenta riscos, especificamente aqueles indicados
+nesta cláusula 10. Não há garantia de completa eliminação da possibilidade de perdas para a
+Classe e os Cotistas, não podendo os Prestadores de Serviços Essenciais e os Demais Prestadores
+de Serviços, em hipótese alguma, ser responsabilizados por qualquer depreciação ou perda de
+valor dos Direitos Creditórios Cedidos, das Cotas Investidas e dos Ativos Financeiros de Liquidez
+integrantes da carteira da Classe, ou por eventuais prejuízos incorridos pelos Cotistas quando
+da amortização ou do resgate das suas Cotas, nos termos deste Anexo.
+30
+
+[PAGINA 31]
+10.1.1 Cada Cotista deverá atestar que está ciente dos riscos do investimento
+nas Cotas e concorda em, ainda assim, realizá-lo, por meio da assinatura do termo de
+ciência de risco e de adesão ao Regulamento.
+.
+10.2 Ausência de garantia das Cotas. As aplicações realizadas nas Cotas não contam
+com garantia dos Prestadores de Serviços Essenciais, dos Demais Prestadores de Serviços, de
+quaisquer terceiros, de qualquer mecanismo de seguro ou do Fundo Garantidor de Créditos
+(FGC). Os Prestadores de Serviços Essenciais e os Demais Prestadores de Serviços não prometem
+ou asseguram aos Cotistas qualquer rentabilidade em razão da aplicação nas Cotas. Os recursos
+para o pagamento da amortização e do resgate das Cotas decorrerão exclusivamente dos
+resultados e do patrimônio da Classe, a qual está sujeita a riscos diversos e cujo desempenho é
+incerto.
+.
+10.3 .
+.
+10.4 Cobrança extrajudicial ou judicial. No caso de inadimplemento, das Cotas
+Investidas ou dos Ativos Financeiros de Liquidez integrantes da carteira da Classe, não há
+garantia de que a cobrança extrajudicial ou judicial dos valores devidos atingirá os resultados
+almejados, o que poderá implicar perdas patrimoniais para a Classe e os Cotistas. Ainda, todos
+os custos incorridos para a cobrança extrajudicial ou judicial, das Cotas Investidas e dos Ativos
+Financeiros de Liquidez integrantes da carteira da Classe serão de inteira responsabilidade da
+Classe e, consequentemente, dos Cotistas, não estando os Prestadores de Serviços Essenciais e
+os Demais Prestadores de Serviços, de qualquer forma, obrigados pelo adiantamento ou pelo
+pagamento de tais custos. Os Prestadores de Serviços Essenciais e os Demais Prestadores de
+Serviços não serão responsáveis por qualquer perda ou dano sofrido pela Classe ou pelos
+Cotistas em decorrência da não propositura (ou do não prosseguimento), pela Classe, das
+medidas extrajudiciais ou judiciais necessárias à cobrança extrajudicial ou judicial dos Direitos
+Creditórios Cedidos, das Cotas Investidas e dos Ativos Financeiros de Liquidez integrantes da
+carteira da Classe.
+10.5 Patrimônio Líquido negativo. As aplicações da Classe estão, por sua natureza,
+sujeitas a flutuações típicas de mercado, risco de crédito, risco sistêmico, condições adversas de
+liquidez e negociação atípica nos mercados de atuação, não havendo garantia de completa
+eliminação da possibilidade de perdas para a Classe e os Cotistas. As estratégias de investimento
+da Classe poderão fazer com que o Patrimônio Líquido seja negativo, hipótese em que os
+Cotistas não serão obrigados a realizar aportes adicionais de recursos. É possível, portanto, que
+a Classe não possua recursos suficientes para satisfazer as suas obrigações.
+10.6 Prazo para pagamento do resgate das Cotas. A Classe é constituída em regime
+aberto, de modo que as Cotas poderão ser resgatadas de acordo com os procedimentos
+definidos no presente Anexo ou, ainda, em caso de liquidação da Classe. Nos termos da cláusula
+31
+
+[PAGINA 32]
+14 deste Anexo, o resgate das Cotas será realizado em até 30 (trinta) dias a contar da data da
+solicitação dos Cotistas. O investimento nas Cotas não é recomendável a investidores que
+necessitem de liquidez imediata ou em prazo inferior ao prazo para pagamento do resgate das
+Cotas.
+.
+10.7 Falhas operacionais. A aquisição, a liquidação e a cobrança dos Direitos
+Creditórios Cedidos, das Cotas Investidas e dos Ativos Financeiros de Liquidez dependem da
+atuação conjunta e coordenada dos Prestadores de Serviços Essenciais, dos Demais Prestadores
+de Serviços e de eventuais terceiros. A Classe poderá sofrer perdas patrimoniais, caso os
+procedimentos operacionais descritos no Regulamento e nos demais documentos relacionados
+ao Fundo e à Classe venham a sofrer falhas técnicas ou sejam comprometidos pela necessidade
+de substituição de qualquer dos prestadores de serviços contratados.
+10.8 Troca de informações. Dada a complexidade operacional própria das operações
+da Classe, não há garantia de que as trocas de informações entre os Prestadores de Serviços
+Essenciais, os Demais Prestadores de Serviços e eventuais terceiros ocorrerão livre de erros.
+Caso tal risco venha a se materializar, o funcionamento regular do Fundo e da Classe será
+afetado adversamente, prejudicando os resultados e o patrimônio da Classe.
+10.9 Interrupção da prestação de serviços. O funcionamento do Fundo e da Classe
+depende da atuação conjunta e coordenada dos Prestadores de Serviços Essenciais e dos Demais
+Prestadores de Serviços. Qualquer interrupção na prestação dos serviços pelos Prestadores de
+Serviços Essenciais ou pelos Demais Prestadores de Serviços, inclusive em razão da sua
+substituição, poderá prejudicar o regular funcionamento do Fundo ou da Classe. Ademais, caso
+qualquer dos Prestadores de Serviços Essenciais ou dos Demais Prestadores de Serviços seja
+substituído, poderá haver um aumento dos custos do Fundo ou da Classe com a contratação de
+um novo prestador de serviços.
+.
+10.10 Liquidação da Classe. Existem eventos que podem ensejar a liquidação da
+Classe, conforme previsto no presente Anexo. Assim, há a possibilidade de os Cotistas
+receberem os valores investidos de forma antecipada, frustrando a sua expectativa inicial, sendo
+que os Cotistas poderão não conseguir reinvestir os recursos recebidos com a mesma
+rentabilidade, até então, proporcionada pela Classe. Ademais, ocorrendo a liquidação da Classe,
+poderá não haver recursos imediatos suficientes para o pagamento do resgate das Cotas aos
+Cotistas (por exemplo, em razão de o pagamento dos ativos integrantes da carteira da Classe
+ainda não ser exigível). Nesse caso, o pagamento da amortização e do resgate das Cotas ficaria
+condicionado (a) ao vencimento ou ao resgate, das Cotas Investidas e dos Ativos Financeiros de
+Liquidez integrantes da carteira da Classe; (b) à alienação, das Cotas Investidas e dos Ativos
+Financeiros de Liquidez a terceiros, podendo o preço de venda causar perdas patrimoniais para
+a Classe e os Cotistas; ou (c) ao resgate das Cotas mediante a dação em pagamentos, das Cotas
+Investidas e dos Ativos Financeiros de Liquidez integrantes da carteira da Classe.
+32
+
+[PAGINA 33]
+10.11 Dação em pagamento de ativos. Ocorrendo a liquidação da Classe, as Cotas
+poderão ser resgatadas mediante a dação em pagamento dos Direitos Creditórios Cedidos, das
+Cotas Investidas e dos Ativos Financeiros de Liquidez integrantes da carteira da Classe. Os
+Cotistas poderão encontrar dificuldades para negociar ou cobrar, as Cotas Investidas e os Ativos
+Financeiros de Liquidez recebidos.
+10.12 Observância da Alocação Mínima. Não há garantia de que a Classe encontrará e
+Cotas Investidas suficientes, que atendam aos Critérios de Elegibilidade e às Condições de
+Cessão, para fazer frente à Alocação Mínima. A existência da Classe, no tempo, depende da
+manutenção dos fluxos de originação e de aquisição e das Cotas Investidas.
+..
+10.13 Intervenção ou liquidação de instituição. Os recursos decorrentes do
+pagamento, das Cotas Investidas e dos Ativos Financeiros de Liquidez integrantes da carteira da
+Classe serão recebidos (a) na conta de titularidade do Fundo; (b) em uma Conta Vinculada; ou
+(c) em uma conta de livre movimentação de titularidade do respectivo Cedente, para posterior
+transferência à conta de titularidade do Fundo, nos termos do artigo 52, III, do Anexo
+Normativo II à Resolução CVM nº 175/22. No caso de decretação de regime de administração
+especial temporária (RAET), intervenção, liquidação extrajudicial, insolvência ou falência da
+instituição na qual seja mantida qualquer dessas contas, os recursos nela depositados poderão
+ser bloqueados e não vir a ser recuperados, afetando negativamente o patrimônio da Classe.
+...
+10.14 Ausência de propriedade direta dos ativos. Os direitos dos Cotistas serão
+exercidos sobre todos os ativos da carteira da Classe de modo não individualizado,
+proporcionalmente à quantidade de Cotas detidas por cada um. Portanto, os Cotistas não terão
+qualquer direito de propriedade direta sobre, as Cotas Investidas e os Ativos Financeiros de
+Liquidez integrantes da carteira da Classe.
+.
+10.15 Operações com derivativos. A Classe poderá realizar operações com derivativos
+exclusivamente com o objetivo de proteção patrimonial. As operações com derivativos, pela sua
+própria natureza, acrescentam riscos à carteira da Classe e poderão afetar negativamente a sua
+rentabilidade.
+10.16 Risco de Desenquadramento para Fins Tributários: Caso (a) os ativos previstos
+na aplicação mínima nos fundos investidos deixem de satisfazer qualquer uma das condições
+previstas na Lei 14.754, de 12 de dezembro de 2023, e neste Regulamento; ou (b) por meio de
+instrumentos de alavancagem o FUNDO não mantenha a proporção de 95% na Aplicação
+Mínima nos Fundos Investidos, não é possível garantir que estes ativos e, consequentemente, o
+FUNDO continuarão a receber o tratamento tributário destinado ao Regime Específico dos
+Fundos Não Sujeitos à Tributação Periódica, considerando a hipótese prevista no capítulo de
+tributação.
+33
+
+[PAGINA 34]
+11. COTAS
+Características gerais das Cotas
+11.1 As Cotas serão escriturais e nominais e corresponderão a frações ideais do
+patrimônio da Classe, observadas as características de cada subclasse ou série de Cotas previstas
+neste Anexo e no respectivo Apêndice. O Custodiante será responsável pela inscrição do nome
+de cada Cotista no registro de cotistas do Fundo. A titularidade das Cotas será comprovada por
+extrato emitido pela B3, enquanto estiverem eletronicamente custodiadas na B3 e
+adicionalmente por extrato emitido pelo Escriturador, com base nas informações prestadas pela
+B3, quando as Cotas do Fundo estiverem eletronicamente custodiadas na B3.
+As Cotas serão emitidas em classe única.
+11.1.1 As Cotas terão valor unitário de emissão de R$1.000,00 (mil reais).
+11.1.2 A responsabilidade dos Cotistas será limitada ao valor das Cotas por eles
+subscritas. Desse modo, os Cotistas somente serão obrigados a integralizar as Cotas que
+efetivamente subscreverem, observadas as condições estabelecidas neste Anexo e no
+respectivo boletim de subscrição. Caso não haja saldo de Cotas subscrito e não
+integralizado ou compromisso de subscrição e integralização de novas Cotas assumido
+contratualmente, de forma expressa e por escrito, pelos Cotistas, os Cotistas não serão
+obrigados a realizar novos aportes de recursos na Classe, mesmo na hipótese de o
+Patrimônio Líquido ser negativo ou de a Classe não ter recursos suficientes para fazer
+frente às suas obrigações, observadas as disposições da cláusula 9 da parte geral do
+Regulamento.
+Emissão das Cotas
+11.2 A critério da Gestora, mediante prévia solicitação, por escrito, dos Cotistas
+titulares das Cotas, sem a necessidade de aprovação da Assembleia, poderão ser emitidas, a
+qualquer tempo, Cotas, desde que:
+(a) nenhum Evento de Avaliação, Evento de Liquidação ou Evento de Verificação do
+Patrimônio Líquido tenha ocorrido e esteja em curso; e
+(b) a nova emissão não implique (1) o desenquadramento da Alocação Mínima ou (2) o
+rebaixamento da classificação de risco das Cotas em circulação.
+11.3 Em qualquer hipótese de emissão de Cotas, os Cotistas não terão direito de
+preferência na sua subscrição.
+34
+
+[PAGINA 35]
+Distribuição das Cotas
+11.4 As Cotas serão distribuídas de acordo com a forma de colocação estabelecida
+no Apêndice da respectiva subclasse ou série. As Cotas do Fundo ofertadas publicamente
+poderão ser depositadas para distribuição no mercado primário, por meio do MDA - Módulo de
+Distribuição de Ativos (“MDA”), administrado e operacionalizado pela B3, sendo a distribuição
+liquidada financeiramente por meio da B3.
+11.5 Na distribuição pública das Cotas de uma determinada subclasse ou série, será
+admitida a colocação parcial das Cotas, desde que assim previsto no respectivo Apêndice. Na
+hipótese deste item 11.5, as Cotas que não forem colocadas no período de distribuição da
+respectiva oferta serão canceladas automaticamente.
+11.6 Os recursos recebidos pela Classe em decorrência da integralização das Cotas
+deverão ser mantidos em moeda corrente nacional ou aplicados nos Ativos Financeiros de
+Liquidez, até o encerramento da respectiva oferta ou a distribuição da quantidade mínima de
+Cotas, no caso de colocação parcial. Uma vez encerrada a respectiva oferta ou distribuída a
+quantidade mínima de Cotas, no caso de colocação parcial, os recursos decorrentes da
+integralização das Cotas poderão ser investidos conforme previsto no presente Anexo.
+11.7 O funcionamento da Classe não está condicionado à distribuição de uma
+quantidade mínima de Cotas.
+Subscrição e integralização das Cotas
+11.8 Por ocasião da subscrição das Cotas, cada Cotista deverá assinar (a) o termo de
+ciência de risco e de adesão ao Regulamento, declarando, além do disposto no artigo 29 da parte
+geral da Resolução CVM nº 175/22, a sua condição de Investidor Autorizado.
+11.9 As Cotas serão integralizadas, observado o disposto no respectivo Apêndice,
+(a) à vista, no ato da subscrição.
+11.9.1 As Cotas deverão ser integralizadas, em moeda corrente nacional, por
+meio (a) da B3, caso as Cotas estejam depositadas na B3; ou (b) de transferência
+eletrônica disponível (TED) ou outra forma de transferência de recursos autorizada pelo
+BACEN, na conta de titularidade do Fundo.
+11.10 Para o cálculo do número de Cotas a que tem direito cada Cotista, não serão
+deduzidas do valor entregue à Classe quaisquer taxas ou despesas.
+11.11 É admitida a subscrição por um mesmo Cotista de todas as Cotas emitidas. Não
+haverá, portanto, requisitos de dispersão das Cotas.
+35
+
+[PAGINA 36]
+Negociação das Cotas
+11.12 As Cotas estarão sujeitas a eventuais restrições de negociação estabelecidas na
+regulamentação aplicável, incluindo, sem limitação, a Resolução CVM nº 160, de 13 de julho de
+2022.
+11.13 Os Cotistas serão os únicos responsáveis pelo pagamento dos custos, tributos
+ou emolumentos decorrentes da negociação ou da transferência das suas Cotas.
+11.14 As Cotas poderão ser depositadas para negociação em bolsa de valores ou
+mercado de balcão organizado, a critério da Administradora.
+11.14.1 Caso as Cotas sejam depositadas em bolsa de valores ou mercado de
+balcão organizado, caberá exclusivamente ao eventual intermediário verificar se os
+adquirentes das Cotas são Investidores Autorizados, bem como o atendimento às
+demais formalidades previstas no Regulamento e na regulamentação aplicável.
+12. VALORIZAÇÃO DAS COTAS
+As Cotas, independentemente da subclasse ou série, serão valorizadas todo Dia Útil, para fins
+de determinação do seu valor de integralização, e resgate. A valorização das Cotas ocorrerá a
+partir do Dia Útil seguinte à Data da 1ª Integralização da respectiva subclasse ou série, sendo
+que a última valorização ocorrerá na respectiva data de resgate.
+12.1 O procedimento de valorização das Cotas estabelecido nesta cláusula 12 não
+constitui promessa de rendimentos, estabelecendo meramente uma preferência na valorização
+das diferentes subclasses de Cotas. Portanto, os Cotistas somente receberão rendimentos, se os
+resultados da Classe e o valor do Patrimônio Líquido assim permitirem.
+13. DISTRIBUIÇÃO DE RESULTADOS E RESGATE DAS COTAS
+13.1 Respeitado o período de carência definido no respectivo Apêndice, os Cotistas
+poderão solicitar o resgate das suas Cotas, a qualquer tempo, por meio de comunicação
+eletrônica.
+13.1.1 Observada a ordem de alocação de recursos prevista na cláusula 15 do
+presente Anexo, o resgate das Cotas será pago em até 1 (um) dia a contar da Data de
+Conversão.
+13.2 Observada a ordem de alocação de recursos prevista na cláusula 15 do presente
+Anexo, as Cotas poderão ser resgatadas, de forma compulsória, a critério da Gestora, caso
+ocorra o desenquadramento da Alocação Mínima. O resgate compulsório de que trata este
+item 13.2 será realizado de forma equânime, simultânea e proporcional entre todos os Cotistas
+titulares das Cotas de uma mesma subclasse, não sendo cobrada a Taxa de Saída.
+36
+
+[PAGINA 37]
+13.2.1 O resgate compulsório das Cotas deverá ser comunicado aos Cotistas
+com, no mínimo, 2 (dois) dias de antecedência da data prevista para a sua realização.
+13.3 A solicitação do resgate das Cotas será irrevogável e irretratável. Uma vez
+solicitado, os Cotistas não poderão adiar ou cancelar o resgate das suas Cotas.
+13.3.1 A solicitação do resgate das Cotas será considerada recebida na data em
+que for realizada, desde que recebida até as 14h (doze horas) de um Dia Útil. Caso não
+seja realizada em um Dia Útil ou seja recebida após as 14h (doze horas) de um Dia Útil,
+a solicitação do resgate das Cotas será considerada recebida no Dia Útil imediatamente
+seguinte, inclusive para efeitos de início da contagem do prazo para pagamento do
+resgate das Cotas.
+13.4 Na hipótese de fechamento dos mercados e em casos excepcionais de iliquidez
+das Cotas Investidas e dos Ativos Financeiros de Liquidez integrantes da carteira da Classe, a
+Administradora poderá declarar o fechamento da Classe para a realização de resgates.
+13.4.1 Todos os pedidos de resgate pendentes de conversão, quando do
+fechamento da Classe, deverão ser cancelados.
+13.4.2 Caso a Classe permaneça fechada para resgates por período superior a
+5 (cinco) Dias Úteis, a Administradora deverá convocar, no prazo máximo de 1 (um) dia,
+a Assembleia, a ser realizada em até 15 (quinze) dias, para deliberar sobre as seguintes
+alternativas, nos termos do artigo 44 da parte geral da Resolução CVM nº 175/22, as
+quais poderão ser adotadas de forma isolada ou conjunta: (a) a reabertura ou a
+manutenção do fechamento da Classe para resgates; (b) a cisão da Classe; (c) a
+liquidação da Classe; (d) o resgate das Cotas mediante a dação em pagamento das Cotas
+Investidas e dos Ativos Financeiros de Liquidez integrantes da carteira da Classe; e (e) a
+substituição da Administradora ou da Gestora.
+13.4.3 A Classe deverá permanecer fechada para aplicações, enquanto
+perdurar o período de suspensão de resgates.
+13.4.4 O fechamento da Classe para resgates deverá ser imediatamente
+comunicado pela Gestora à CVM.
+13.5 As Cotas deverão ser resgatadas, em moeda corrente nacional, por meio de
+transferência eletrônica disponível (TED) ou outra forma de transferência de recursos autorizada
+pelo BACEN, servindo o comprovante de depósito ou transferência como recibo de quitação.
+13.5.1 O valor das Cotas, para fins do seu resgate, será apurado na respectiva
+Data de Conversão.
+37
+
+[PAGINA 38]
+13.5.2 As Cotas poderão ser resgatadas mediante a dação em pagamento das
+Cotas Investidas e dos Ativos Financeiros de Liquidez integrantes da carteira da Classe,
+exclusivamente em caso de liquidação da Classe, nos termos da cláusula 17 deste Anexo,
+ou na hipótese prevista no artigo 17, III, do Anexo Normativo II à Resolução CVM
+nº 175/22.
+13.6 O procedimento de resgate das Cotas nesta cláusula 13 não constitui promessa
+de pagamento, estabelecendo meramente uma preferência no resgate das diferentes
+subclasses de Cotas. Portanto, as Cotas somente serão resgatadas, se os resultados da Classe e
+o valor do Patrimônio Líquido assim permitirem.
+13.7 Em caso excepcional de liquidez do FUNDO, o resgate poderá ser realizado em
+prazo inferior ao informado nos itens acima, desde que o GESTOR comunique o
+ADMINISTRADOR com, no mínimo, 1 (um) dia útil de antecedência.“
+14. RESERVAS
+14.1 Observada a ordem de alocação de recursos prevista na cláusula 15 do presente
+Anexo, a Administradora deverá manter a Reserva de Encargos, por conta e ordem da Classe,
+desde a Data de Início do Fundo até a liquidação da Classe, equivalente à estimativa do valor
+necessário para o pagamento dos encargos do Fundo e da Classe, referente aos 3 (três) meses
+subsequentes.
+14.2 Os procedimentos descritos nesta cláusula 14 não constituem promessa ou
+garantia, por parte da Administradora, de que haverá recursos suficientes para a constituição
+ou a recomposição da Reserva de Encargos o, representando apenas um objetivo a ser
+perseguido.
+14.3 Os recursos da Reserva de Encargos serão mantidos em Disponibilidades.
+15. ORDEM DE ALOCAÇÃO DOS RECURSOS
+15.1 A partir da Data de Início do Fundo e até a liquidação da Classe, os recursos
+decorrentes da integralização das Cotas e do pagamento dos ativos integrantes da carteira da
+Classe serão alocados na seguinte ordem:
+(a) em datas que não sejam Datas de Pagamento e desde que não esteja em curso a
+liquidação da Classe:
+(1) pagamento dos encargos do Fundo e da Classe, nos termos da cláusula 7 da
+parte geral do Regulamento e da regulamentação aplicável;
+(2) constituição ou recomposição da Reserva de Encargos;
+38
+
+[PAGINA 39]
+(3) aquisição de novas Cotas Investidas e de novos Ativos Financeiros de Liquidez;
+e
+(b) em Datas de Pagamento e desde que não esteja em curso a liquidação da Classe:
+(1) pagamento dos encargos do Fundo e da Classe, nos termos da cláusula 7 da
+parte geral do Regulamento e da regulamentação aplicável;
+(2) constituição ou recomposição da Reserva de Encargos;
+(3) aquisição de novas Cotas Investidas e de novos Ativos Financeiros de Liquidez.
+15.1.1 Exclusivamente caso esteja em curso a liquidação da Classe, os recursos
+decorrentes da integralização das Cotas e do pagamento dos ativos integrantes da
+carteira da Classe serão alocados na seguinte ordem:
+(a) pagamento dos encargos do Fundo e da Classe, nos termos da cláusula 7 da
+parte geral do Regulamento e da regulamentação aplicável;
+16. EVENTOS DE VERIFICAÇÃO DO PATRIMÔNIO LÍQUIDO
+A Administradora deverá imediatamente verificar se o Patrimônio Líquido está negativo, na
+ocorrência de qualquer dos seguintes Eventos de Verificação do Patrimônio Líquido: (a) pedido
+de declaração judicial de insolvência da Classe; e (b) identificação de indícios de fraudes
+envolvendo o lastro de quaisquer Direitos Creditórios Adquiridos; e (c) condenação da Classe
+de natureza judicial e/ou arbitral e/ou administrativa e/ou outras similares ao pagamento de
+valor relevante de seu Patrimônio Líquido ..
+16.1.1 Caso a Administradora verifique que o Patrimônio Líquido está negativo,
+deverão ser adotadas as medidas previstas na cláusula 9 da parte geral do Regulamento.
+17. LIQUIDAÇÃO, EVENTOS DE AVALIAÇÃO E EVENTOS DE LIQUIDAÇÃO
+17.1 A Classe poderá ser liquidada por deliberação da Assembleia.
+17.2 São considerados Eventos de Avaliação:
+(a) aquisição de Cotas Investidas em desacordo com a política de investimento da Classe.
+39
+
+[PAGINA 40]
+17.2.1 Na ocorrência de qualquer Evento de Avaliação, a Administradora
+imediatamente (a) suspenderá a subscrição de novas Cotas e o pagamento da
+amortização e do resgate das Cotas; (b) comunicará tal fato à Gestora, que deverá
+interromper a aquisição de novos Direitos Creditórios e de novas Cotas Investidas; e
+(c) convocará a Assembleia para deliberar se o Evento de Avaliação constitui um Evento
+de Liquidação.
+17.2.2 Caso o Evento de Avaliação seja sanado antes da realização da
+Assembleia prevista no item 17.2.1(c) acima, a Assembleia será cancelada pela
+Administradora.
+17.2.3 Na hipótese do item 17.2.2 acima ou, então, caso a Assembleia delibere
+que o Evento de Avaliação não constitui um Evento de Liquidação, sem prejuízo da
+adoção de medidas adicionais que venham a ser aprovadas pela Assembleia, as medidas
+previstas nos itens 17.2.1(a) e (b) acima deverão ser cessadas.
+17.3 São considerados Eventos de Liquidação:
+(a) impossibilidade de aquisição de Cotas Investidas que atendam à política de investimento
+da Classe e
+(b) caso seja deliberado na Assembleia que um Evento de Avaliação constitui um Evento de
+Liquidação.
+17.3.1 Na ocorrência de qualquer Evento de Liquidação, a Administradora
+imediatamente (a) suspenderá a subscrição de novas Cotas e o pagamento da
+amortização e do resgate das Cotas; (b) comunicará tal fato à Gestora, que deverá
+interromper a aquisição de novos Direitos Creditórios e de novas Cotas Investidas; e
+(c) convocará a Assembleia para deliberar sobre a interrupção dos procedimentos de
+liquidação da Classe ou o plano de liquidação elaborado pelos Prestadores de Serviços
+Essenciais, nos termos do artigo 126 da parte geral da Resolução CVM nº 175/22,
+incluindo o tratamento a ser conferido aos Cotistas que não puderam ser contatados.
+17.3.2 Não sendo instalada a Assembleia referida no item 17.3.1(c) acima, em
+segunda convocação, por falta de quórum, a Administradora deverá dar início aos
+procedimentos de liquidação da Classe, de acordo com o disposto nesta cláusula 17.
+17.3.3 Caso a Assembleia prevista no item 17.3.1(c) acima aprove a
+interrupção dos procedimentos de liquidação da Classe, sem prejuízo da adoção de
+medidas adicionais que venham a ser aprovadas pela Assembleia, as medidas previstas
+nos itens 17.3.1(a) e (b) acima deverão ser cessadas. Adicionalmente, os Cotistas
+dissidentes titulares de Cotas terão a faculdade de solicitar o resgate das suas Cotas pelo
+seu respectivo valor atualizado, observado o que for definido na Assembleia.
+40
+
+[PAGINA 41]
+17.4 No âmbito da liquidação da Classe, respeitado o disposto na Resolução CVM
+nº 175/22, a Administradora (a) fornecerá as informações relevantes sobre a liquidação da
+Classe a todos os Cotistas, de maneira simultânea e assim que tiver conhecimento, atualizando-
+as sempre que necessário; e (b) verificará se a precificação e a liquidez da carteira da Classe
+asseguram um tratamento isonômico na distribuição dos resultados aos Cotistas.
+17.5 Respeitado o que dispuser o plano de liquidação da Classe aprovado na
+Assembleia de que trata o item 17.3.1(c) acima, as Cotas deverão ser resgatadas, em moeda
+corrente nacional, observados os seguintes procedimentos:
+(a) a Gestora não adquirirá novas Cotas Investidas e deverá resgatar ou alienar as Cotas
+Investidas e os Ativos Financeiros de Liquidez integrantes da carteira da Classe,
+adotando as medidas prudenciais necessárias para que o resgate ou a alienação das
+Cotas Investidas e dos Ativos Financeiros de Liquidez não afete a sua rentabilidade
+esperada; e
+(b) após o pagamento ou o provisionamento dos encargos do Fundo e da Classe, todas as
+Disponibilidades e os recursos decorrentes do pagamento dos ativos integrantes da
+carteira da Classe deverão ser destinados para o pagamento do resgate das Cotas em
+circulação, respeitada a ordem de alocação de recursos prevista na cláusula 15 do
+presente Anexo.
+17.6 Caso, em até 25 (vinte e cinco) dias contados do início dos procedimentos de
+liquidação da Classe, a totalidade das Cotas não tenha sido resgatada, as Cotas em circulação
+poderão ser resgatadas mediante a dação em pagamento das Cotas Investidas e dos Ativos
+Financeiros de Liquidez integrantes da carteira da Classe.
+17.6.1 A Administradora deverá convocar a Assembleia para deliberar sobre os
+procedimentos de dação em pagamento, das Cotas Investidas e dos Ativos Financeiros
+de Liquidez integrantes da carteira da Classe.
+18. COMUNICAÇÕES AOS COTISTAS
+18.1 A divulgação de informações sobre a Classe deverá ser abrangente, equitativa e
+simultânea para todos os Cotistas.
+18.1.1 As informações exigidas pela Resolução CVM nº 175/22 deverão ser
+passíveis de acesso por meio eletrônico pelos Cotistas. As obrigações de
+“encaminhamento”, “comunicação”, “acesso”, “envio”, “divulgação” ou
+“disponibilização” na Resolução CVM nº 175/22 serão consideradas cumpridas na data
+em que as informações se tornarem acessíveis aos Cotistas.
+18.1.2 Nas hipóteses em que a Resolução CVM nº 175/22 exigir “atestado”,
+“ciência”, “manifestação” ou “concordância” dos Cotistas, (a) as manifestações dos
+Cotistas serão armazenadas pela Administradora; e (b) os seguintes procedimentos,
+41
+
+[PAGINA 42]
+passíveis de verificação, serão aplicáveis: as manifestações serão realizadas através do
+sistema de informação, que são os sistemas informatizados que automatizam processos
+podendo coletar, armazenar e/ou processar informações, tais como, porém não
+limitados, a sistema operacional, rede, base de dados, aplicações de mercado ou
+aplicações desenvolvidas pela Administradora.
+18.1.3 Não haverá o envio de correspondências físicas aos Cotistas.
+18.1.4 Caso qualquer Cotista deixe de comunicar a atualização de seu endereço
+eletrônico à Administradora, a Administradora ficará exonerada do dever de enviar as
+informações previstas na Resolução CVM nº 175/22 ou no Regulamento, a partir da
+primeira correspondência que for devolvida por incorreção no endereço informado.
+42
+
+[PAGINA 43]
+SUPLEMENTO A – TAXA PERFORMANCE
+Este suplemento é parte integrante do Anexo ao Regulamento do REN30 Fundo de Investimento
+em Cotas de Fundos de Investimento em Direitos Creditórios de Responsabilidade Limitada.
+Os termos e expressões utilizados no presente suplemento, quando iniciados com letra
+maiúscula, terão os significados a eles atribuídos no capítulo 1 da parte geral do Regulamento,
+aplicáveis tanto no singular quanto no plural.
+1. Cálculo da Taxa de Performance
+Taxa de Performance: 20% (vinte por cento)
+Método de cálculo: Passivo
+Linha D’agua: CDI
+Índice a superar: CDI
+% a superar: 100%
+Periodicidade da Cobrança: Semestral
+Período de Apuração: Mensal
+Meses de apuração: 6 meses
+Periodicidade de Provisionamento: Diário
+Data de Pagamento: 5° dia útil do mês subsequente ao de apuração
+2. Forma de pagamento da Taxa de Performance
+Periodicidade da Cobrança: Semestral
+43
+

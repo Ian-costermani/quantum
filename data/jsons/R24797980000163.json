@@ -1,0 +1,20 @@
+{
+  "regulamento": {
+    "pagina_inicio": 1,
+    "pagina_fim": 1,
+    "titulo_parte": "REGULAMENTO"
+  },
+  "anexos": [
+    {
+      "pagina_inicio": 2,
+      "pagina_fim": 43,
+      "titulo_parte": "ANEXO I – DEFINIÇÕES ................................................................................................................ 44"
+    },
+    {
+      "pagina_inicio": 44,
+      "pagina_fim": 49,
+      "titulo_parte": "ANEXO I – DEFINIÇÕES"
+    }
+  ],
+  "apendices": []
+}

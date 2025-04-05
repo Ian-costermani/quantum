@@ -1,0 +1,1846 @@
+[PAGINA 1]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS EM FUNDOS DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+PARTE GERAL
+CAPÍTULO 1 – FUNDO
+1.1 SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS EM FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS (“FUNDO”), regido pela Lei nº 10.406, de 10 de janeiro de 2002, conforme alterada
+(“Código Civil”), pela parte geral e o Anexo Normativo II da Resolução nº 175, de 23 de dezembro de 2022,
+conforme alterada, da Comissão de Valores Mobiliários (respectivamente, “CVM” e “Resolução CVM 175”),
+terá como principais características:
+Classe de Cotas Classe única.
+Indeterminado, exceto se de outra forma vier a ser deliberado pelos cotistas
+Prazo de Duração
+reunidos em assembleia geral de cotistas.
+BTG Pactual Serviços Financeiros S.A. Distribuidora de Títulos e Valores
+Mobiliários, instituição financeira, com sede na Cidade e Estado do Rio de
+Janeiro, na Praia de Botafogo, nº 501, 5º andar (parte), Torre Corcovado,
+ADMINISTRADOR
+Botafogo, CEP 22250-040, inscrita no CNPJ sob o nº 59.281.253/0001-23 e
+credenciada como administradora de carteira, de acordo com o Ato Declaratório
+CVM nº 8.695, de 20 de março de 2006 (“ADMINISTRADOR”).
+Solis Investimentos Ltda., com sede na Cidade e Estado de São Paulo, na
+Avenida Pedroso de Morais, 1553, conj. 42, Pinheiros, CEP 05419-001, inscrita
+no CNPJ sob o nº 17.254.708/0001-71, autorizado à prestação dos serviços de
+GESTOR administração de carteira de títulos e valores mobiliários de acordo com o Ato
+Declaratório nº 13.427, de 6 de dezembro de 2013 (“GESTOR” e, quando
+referido conjuntamente e indistintamente com o ADMINISTRADOR, os
+“Prestadores de Serviços Essenciais”).
+Foro Aplicável Foro da Cidade de São Paulo, Estado de São Paulo.
+Encerramento do Último dia útil do mês de março de cada ano.
+Exercício Social
+1.2 Este regulamento é composto por esta parte geral, um ou mais anexos, conforme o número de classes
+aqui previsto e respectivos apêndices relativos a cada subclasse de cotas, conforme aplicável
+(respectivamente, “Regulamento”, “Parte Geral”, “Anexos” e “Apêndices”).
+Denominação da Classe Anexo
+CLASSE ÚNICA DO SOLIS 051 FUNDO DE
+INVESTIMENTO EM COTAS DE FUNDOS DE Anexo I
+INVESTIMENTO EM DIREITOS CREDITÓRIOS
+
+[PAGINA 2]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+1.3 O Anexo de cada classe de cotas, conforme aplicável, dispõe, sem prejuízo de outros requisitos e
+informações previstos na regulamentação, sobre as respectivas: (i) características gerais, incluindo a indicação
+dos demais prestadores de serviços; (ii) responsabilidade dos cotistas e regime de insolvência; (iii)
+características, direitos, condições de emissão, subscrição, integralização, amortização e resgate das Cotas;
+(iv) ordem de alocação de recursos; (v) assembleia especial de cotistas e demais procedimentos aplicáveis às
+manifestações de vontade dos cotistas; (vi) remuneração dos prestadores de serviços; (vii) política de
+investimento e composição e diversificação da carteira; (viii) eventos de avaliação, eventos de liquidação e
+liquidação antecipada da classe; (ix) origem dos direitos creditórios; (x) critérios de elegibilidade; (xi) custos
+referentes à defesa dos interesses de cada classe de cotas; e (xii) fatores de risco.
+CAPÍTULO 2 – RESPONSABILIDADE DOS PRESTADORES DE SERVIÇOS ESSENCIAIS E DEMAIS
+PRESTADORES DE SERVIÇOS DO FUNDO
+2.1 Os Prestadores de Serviços Essenciais e demais prestadores de serviços do FUNDO respondem
+perante a CVM, nas suas respectivas esferas de atuação, por seus próprios atos e omissões contrários à lei,
+ao Regulamento ou à regulamentação vigente, sem prejuízo do exercício do dever de fiscalizar, nas hipóteses
+previstas na regulamentação aplicável.
+2.1.1 Não obstante as atribuições previstas neste Regulamento e na regulamentação aplicável, cabe ao
+ADMINISTRADOR praticar os atos necessários à administração do FUNDO, o que inclui, mas não se limita à
+contratação, em nome do FUNDO ou de classe, dos seguintes serviços: (a) registro de direitos creditórios; (b)
+guarda da documentação que constitui o lastro dos direitos creditórios; (c) liquidação física ou eletrônica e
+financeira dos direitos creditórios; (d) tesouraria, controle e processamento dos ativos; (e) escrituração das
+cotas; (f) auditoria independente; (g) custódia; e, eventualmente, (h) outros serviços em benefício do FUNDO
+ou da classe.
+2.1.2 Não obstante as atribuições previstas neste Regulamento e na regulamentação aplicável, cabe ao
+GESTOR praticar os atos necessários à gestão da carteira de ativos do FUNDO, o que inclui mas não se limita
+à contratação, em nome do FUNDO ou da classe, dos seguintes serviços: (a) intermediação de operações para
+carteira de ativos; (b) distribuição de cotas; (c) consultoria de investimentos; (d) classificação de risco por
+agência classificadora de risco; (e) cogestão da carteira de ativos; (f) formador de mercado; e, eventualmente,
+(g) outros serviços em benefício do FUNDO ou da classe.
+2.1.3 Caso o prestador de serviço contratado pelos Prestadores de Serviços Essenciais não seja um
+participante de mercado regulado pela CVM, ou o serviço prestado ao FUNDO não se encontre dentro da
+esfera de atuação da CVM, o Prestador de Serviço Essencial será responsável pela sua contratação, deverá
+fiscalizar tal serviço. As atribuições e a responsabilidade pela prestação deste tipo de serviço perante o FUNDO
+e seus cotistas continuarão a exclusivo cargo do respectivo prestador de serviço ora contratado.
+BTG Pactual
+2
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 3]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+2.2 Os Prestadores de Serviços Essenciais respondem, perante os cotistas, em suas respectivas esferas
+de atuação, por eventuais prejuízos causados em virtude de condutas contrárias a este Regulamento ou à
+regulamentação aplicável, comprovados em sentença judicial ou arbitral transitada em julgado.
+2.2.1 Os Prestadores de Serviços Essenciais não serão responsabilizados por prejuízos, danos ou perdas,
+inclusive de rentabilidade, que o FUNDO venha a sofrer em virtude da realização de suas operações.
+2.3 Não há solidariedade entre os prestadores de serviços do FUNDO, incluindo os Prestadores de
+Serviços Essenciais, e a contratação de outros prestadores de serviços não altera o regime de
+responsabilidade dos Prestadores de Serviços Essenciais e demais prestadores de serviço perante os cotistas,
+o FUNDO ou a CVM.
+2.4 Os investimentos no FUNDO não são garantidos pelo ADMINISTRADOR, pelo GESTOR, por qualquer
+mecanismo de seguro ou pelo Fundo Garantidor de Crédito – FGC.
+CAPÍTULO 3 – ENCARGOS E RATEIO DE DESPESAS E CONTINGÊNCIAS DO FUNDO
+3.1 O FUNDO terá encargos que lhe poderão ser debitados diretamente, nos termos da parte geral da
+Resolução CVM 175, e quaisquer despesas que não constituam encargos do FUNDO, nos termos deste
+Regulamento ou da regulamentação aplicável, correm por conta do Prestador de Serviço Essencial que a tiver
+contratado, sem prejuízo da existência de encargos adicionais previstos no anexo de classe restrita.
+CAPÍTULO 4 – ASSEMBLEIA GERAL DE COTISTAS
+4.1 A assembleia geral de cotistas é responsável por deliberar sobre as matérias comuns a todas as
+classes de cotas, conforme aplicável, na forma prevista na Resolução CVM 175, observado que as matérias
+específicas de cada classe ou subclasse de cotas serão deliberadas em sede de assembleia especial de
+cotistas, sem prejuízo de outros requisitos e informações previstos na regulamentação vigente, sendo-lhe
+aplicáveis as mesmas disposições procedimentais da assembleia geral de cotistas.
+4.1.1 Para os efeitos de cômputo de quórum e manifestações de voto, a cada cotista cabe uma quantidade
+de votos representativa de sua participação na classe, no caso de assembleia geral de cotistas, ou subclasse,
+no caso de assembleia especial de cotistas, exceto se de outro modo previsto nesta Parte Geral e/ou no
+respectivo Anexo.
+4.1.2 A alteração do regulamento no tocante à matéria que seja comum a todos os cotistas deve ser
+deliberada pela assembleia geral de cotistas.
+4.2 Este regulamento pode ser alterado, independentemente da assembleia geral de cotistas, nos casos
+previstos na Resolução CVM 175. A convocação da assembleia geral de cotistas deve ser feita com, no mínimo,
+10 (dez) dias corridos de antecedência, e far-se-á por meio de correio eletrônico (e-mail) endereçado aos
+cotistas, conforme dados cadastrais do cotista junto ao ADMINISTRADOR e/ou ESCRITURADOR, ou
+BTG Pactual
+3
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 4]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+conforme posteriormente informados pelos respectivos agentes de custódia ao mercado organizado em que
+as cotas estejam admitidas à negociação, conforme aplicável.
+4.2.1 A presença da totalidade dos cotistas suprirá eventual ausência de convocação.
+4.3 As deliberações da assembleia geral de cotistas poderão ser tomadas mediante processo de consulta
+formal, por meio eletrônico, dirigido pelo ADMINISTRADOR a cada cotista, para resposta no prazo mínimo de
+10 (dez) dias corridos contado da consulta, devendo constar da consulta todos os elementos informativos
+necessários ao exercício do direito de voto. A aprovação da matéria objeto da consulta formal obedecerá aos
+mesmos quóruns de aprovação previstos neste Regulamento, considerando-se a presentes os cotistas que
+tenham respondido a consulta.
+4.4 Toda e qualquer matéria submetida à deliberação dos cotistas, nos termos deste Regulamento, deverá
+ser aprovada por maioria dos votos dos presentes:
+(i) aprovação das demonstrações contábeis do FUNDO;
+(ii) alteração da Parte Geral deste Regulamento;
+(iii) substituição ou remoção do Prestador de Serviços Essenciais do FUNDO, ressalvada a possibilidade
+prevista no Art. 70, §1º, da Parte Geral da Resolução CVM 175;
+(iv) alterações nos quóruns de deliberação definidos neste Regulamento;
+(v) cobrança de taxas e encargos pelo ADMINISTRADOR, de qualquer natureza, que não estejam
+expressamente previstos neste Regulamento; e
+(vi) liquidação do FUNDO.
+CAPÍTULO 5 – TRIBUTAÇÃO
+5.1 O disposto neste Capítulo foi elaborado com base na legislação e regulamentação em vigor e produzindo
+efeitos, e tem por objetivo descrever de forma sumária o tratamento tributário aplicável em regra aos cotistas e
+ao FUNDO, não se aplicando aos cotistas sujeitos a regras de tributação específicas, na forma da legislação e
+regulamentação em vigor.
+5.2 Há exceções (inclusive relativas à natureza ou ao domicílio do investidor) e tributos adicionais que
+podem ser aplicados, motivo pelo qual os cotistas devem consultar seus assessores jurídicos com relação à
+tributação aplicável nos investimentos realizados no FUNDO.
+5.3 O GESTOR buscará perseguir a composição da carteira do Fundo adequada ao Regime Específico
+dos Fundos Não Sujeitos à Tributação Periódica, conforme definido pela Lei nº 14.754, de 12 de dezembro de
+2023 (Lei 14.754/23).
+Tributação aplicável às operações da carteira:
+BTG Pactual
+4
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 5]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+De acordo com a legislação vigente, as operações da carteira do FUNDO são isentas do Imposto sobre
+a Renda (“IR”) e estão sujeitas ao Imposto sobre Operações Financeiras, na modalidade TVM
+(“IOF/TVM”), à alíquota zero.
+Tributação na fonte dos rendimentos auferidos pelos cotistas:
+I.Imposto de Renda na Fonte (“IRF”):
+Cotistas Residentes no Brasil:
+Os rendimentos auferidos pelo cotista do FUNDO estarão sujeitos à tributação pelo IR, à alíquota de
+15% (quinze por cento), na data da distribuição de rendimentos ou do resgate de cotas, considerando
+que o FUNDO seja classificado como entidade de investimento e cumpra os critérios de composição
+da carteira com, no mínimo, 67% (sessenta e sete por cento) de Cotas de FIDCs de acordo com a Lei
+nº 14.754, de 12 de dezembro de 2023 (“Lei 14.754”) e a Resolução do Conselho Monetário Nacional
+nº 5.111, de 21 de dezembro de 2023 (“Resolução CMN 5.111”).
+O IRF será considerado antecipação do devido no caso de beneficiário pessoa jurídica tributada com
+base no lucro real, presumido ou arbitrado e, nos demais casos, será considerado tributação exclusiva.
+Cotistas Não-residentes (“INR”):
+Os rendimentos decorrentes de investimento no FUNDO realizado por investidores residentes ou
+domiciliados no exterior que invistam de acordo com as normas e condições estabelecidas pelo
+Conselho Monetário Nacional (Resolução nº 4.373, de 29 de setembro de 2014 – “Resolução CMN
+4.373”) estarão sujeitos à tributação pelo IRF, à alíquota de 15%, na data da distribuição de rendimentos
+ou do resgate de cotas.
+Desenquadramento para fins fiscais:
+A GESTORA do FUNDO buscará manter o cumprimento do requisito de composição da carteira do
+FUNDO com, no mínimo 67% (sessenta e sete por cento) em Cotas de FIDCs. Todavia, caso a
+composição mínima do patrimônio líquido do FUNDO não seja atingida e ocorra o efetivo
+desenquadramento tributário da carteira, os cotistas pessoa física ou jurídica residentes no Brasil
+passarão a se sujeitar à regra geral de tributação de fundos, conforme previsto no art. 17 da Lei 14.754,
+segundo a qual: (1) haverá incidência periódica de IR todo mês de maio e novembro de cada ano-
+calendário sobre os rendimentos auferidos pelo cotista em relação ao investimento nas cotas do
+FUNDO, à alíquota de 15% (quinze por cento) ou 20% (vinte por cento), a depender da carteira do
+FUNDO ser classificada, respectivamente, como de curto ou longo prazo; e (2) haverá incidência de IR
+complementar, conforme alíquotas regressivas que variam de 22,5% (vinte e dois e meio por cento) a
+15% (quinze por cento) a depender do prazo de aplicação, por ocasião do resgate ou liquidação das
+quotas do FUNDO. Certos tipos de investidor podem se beneficiar de alíquotas diferenciadas.
+Por sua vez, para os Cotistas não-residentes em Jurisdição de Tributação Favorecida que invistam de
+acordo com as normas e condições estabelecidas pelo Conselho Monetário Nacional (Resolução CMN
+4.373), os rendimentos auferidos serão tributados pelo IR na fonte à alíquota de 15%.
+Em regra, os rendimentos auferidos pelos cotistas serão tributados pelo IRF
+Cobrança do IRF:
+na data da distribuição de rendimentos ou do resgate de cotas do FUNDO,
+BTG Pactual
+5
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 6]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+caso ocorra antes.
+II.IOF:
+O IOF/TVM incide à alíquota de 1% (um por cento) ao dia, sobre o valor de
+resgates, alienações ou amortizações, limitado ao rendimento da aplicação
+em função do prazo de acordo com tabela regressiva anexa ao Decreto nº
+6.306/2007. Atualmente, o IOF limita-se a 96% (noventa e seis por cento)
+do rendimento para resgates no 1º (primeiro) dia útil subsequente ao da
+aplicação. Resgates e alienações em prazo inferior a 30 (trinta) dias da data
+IOF/TVM:
+de aplicação na classe de cotas podem sofrer a tributação pelo IOF/TVM,
+conforme tabela decrescente em função do prazo. A partir do 30º (trigésimo)
+dia de aplicação não há incidência de IOF/TVM. Ressalta-se que a alíquota
+do IOF/TVM pode ser alterada a qualquer tempo por ato do Poder Executivo
+até o percentual de 1,50% (um inteiro e cinquenta centésimos por cento) ao
+dia.
+As operações de conversões de moeda estrangeira para moeda Brasileira,
+bem como de moeda Brasileira para moeda estrangeira, estão sujeitas ao
+IOF-Câmbio. Atualmente, as operações de câmbio referentes ao ingresso
+IOF/Câmbio: no País para investimentos nos mercados financeiros e de capitais e retorno
+estão sujeitas à alíquota de 0% (zero por cento). De igual modo, as
+operações para remessas e ingressos de recursos, realizadas pelo FUNDO
+relativas às suas aplicações no mercado internacional, nos limites e
+condições fixados pela CVM, também estão sujeitas à alíquota de 0% (zero
+por cento). Ressalta-se que a alíquota do IOF/Câmbio pode ser majorada a
+qualquer tempo por ato do Poder Executivo, até o percentual de 25% (vinte
+e cinco por cento).
+Aporte de ativos financeiros
+1.2 O aporte de ativos financeiros na classe única de cotas, quando o caso, será feito de acordo com a
+legislação em vigor, notadamente o Artigo 1º, da Lei nº 13.043 de 13 de novembro de 2014 e alterações
+posteriores, devendo ser realizado a valor de mercado e mediante a apresentação dos documentos e
+comprovações nele previstos.
+1.3 Por ocasião do aporte, o ADMINISTRADOR se reserva no direito de apurar eventuais tributos devidos
+e exigir, como condição para a efetivação da operação e a seu exclusivo critério, o prévio recebimento dos
+recursos necessários à quitação desses. Ainda, o ADMINISTRADOR se reserva no direito de reclassificar
+operações que, na essência, sejam equivalentes a aportes para a elas aplicar as exigências previstas neste
+item.
+BTG Pactual
+6
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 7]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+CAPÍTULO 6 – DIVULGAÇÃO DE INFORMAÇÕES E SERVIÇO DE ATENDIMENTO AO COTISTA
+6.1 Os Prestadores de Serviços Essenciais disponibilizarão em suas páginas na rede mundial de
+computadores ou encaminharão de forma eletrônica as informações de envio obrigatório previstas na
+regulamentação aplicável.
+6.2 O ADMINISTRADOR mantém serviço de atendimento ao cotista, responsável pelo esclarecimento de
+dúvidas e pelo recebimento de reclamações, que pode ser acessado nos meios abaixo:
+Website: www.btgpactual.com
+SAC: 0800 772 2827
+Ouvidoria: 0800 722 0048
+Rio de Janeiro, 19 de julho de 2024.
+BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DISTRIBUIDORA DE TÍTULOS E VALORES
+MOBILIÁRIOS
+BTG Pactual
+7
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 8]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+ANEXO I AO REGULAMENTO
+CLASSE ÚNICA DO SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO EM DIREITOS CREDITÓRIOS
+CAPÍTULO 1 – CARACTERÍSTICAS GERAIS
+1.1 Para fins do disposto neste Anexo, em seus Apêndices e, os termos e expressões iniciados em letra
+maiúscula neste terão os significados a eles atribuídos no Glossário deste Anexo, exceto se de outro modo
+expressamente especificado.
+1.2 As principais características da classe única de cotas do FUNDO estão descritas abaixo.
+Tipo de Condomínio Aberto.
+Indeterminado, exceto se de outra forma vier a ser deliberado pelos
+Prazo de Duração
+Cotistas reunidos em Assembleia Especial de Cotistas.
+Classe de Investimento em Sim
+Cotas
+Tipo “Outros”.
+Classificação ANBIMA
+Foco de atuação “Multicarteira Outros”.
+O objetivo da classe é proporcionar aos seus Cotistas a valorização de
+suas Cotas por meio da aplicação de seu Patrimônio Líquido na aquisição
+de: (i) Cotas de FIDCs que atendam aos Critérios de Elegibilidade
+estabelecidos no Capítulo VII abaixo, e (ii) Ativos Financeiros de Liquidez,
+observados todos os limites de composição e diversificação da Carteira da
+Objetivo Classe, estabelecidos neste Regulamento e na regulamentação aplicável.
+O objetivo da Classe não representa, sob qualquer hipótese, promessa,
+garantia ou sugestão do FUNDO ou de seus Prestadores de Serviços
+Essenciais quanto à segurança, rentabilidade e liquidez dos títulos
+componentes de sua carteira.
+Investidores Qualificados administrados e/ou geridos pela ZERO CINCO
+UM CAPITAL GESTÃO DE RECURSOS LTDA., inscrita no CNPJ sob o
+Público-Alvo
+nº 30.193.705/0001-33.
+Banco BTG Pactual S.A., instituição financeira, com sede na Cidade e
+Estado do Rio de Janeiro, na Praia de Botafogo, nº 501, 5º andar (parte),
+Custódia Torre Corcovado, Botafogo, CEP 22250-040, inscrita no CNPJ sob o nº
+30.306.294/0001-45 e credenciado como custodiante, de acordo com o
+Ato Declaratório nº 7.204, de 25 de abril de 2003 (“CUSTODIANTE”).
+BTG Pactual
+8
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 9]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+Tesouraria, Controladoria e ADMINISTRADOR.
+Escrituração
+Subclasses Única
+As Cotas não podem ser negociadas, exceto nas hipóteses previstas no
+Negociação
+item 5.7 deste Anexo.
+Cálculo do Valor da Cota Conforme CAPÍTULO 6 deste Anexo.
+A distribuição de quaisquer ganhos e rendimentos do FUNDO aos
+Distribuição de Proventos Cotistas será feita exclusivamente mediante o resgate de Cotas,
+observado o disposto no Regulamento.
+Utilização de Ativos A integralização e o resgate de Cotas apenas serão realizados em moeda
+Financeiros Direitos corrente nacional, sendo vedado o uso de Cotas de FIDCs para fins de
+Creditórios na Aplicação e integralização de Cotas.
+Resgate
+O GESTOR, em relação a esta Classe, adota política de exercício de
+Adoção de Política de Voto direito de voto, disponível em sua página na rede mundial de
+computadores.
+CAPÍTULO 2 – RESPONSABILIDADE DOS COTISTAS
+2.1 A responsabilidade do Cotista não está limitada ao valor por ele subscrito, de modo que os Cotistas
+respondem por eventual Patrimônio Líquido negativo da Classe, sem prejuízo da responsabilidade do
+ADMINISTRADOR e do GESTOR em caso de inobservância da Política de Investimentos ou de seus deveres
+nos termos deste Regulamento e da regulamentação aplicável, quando agirem com culpa ou dolo.
+2.2 Os Cotistas estão cientes da ausência de limitação de responsabilidade, pelo que assinarão no ato de
+subscrição de suas Cotas “Termo de Ciência e Assunção de Responsabilidade Ilimitada”.
+2.3 Eventuais prejuízos decorrentes dos investimentos realizados pela Classe serão rateados entre os
+Cotistas, na proporção de suas Cotas e segundo os critérios definidos no CAPÍTULO 6 abaixo, sendo certo
+que, as aplicações realizadas pelos Cotistas na Classe não contam com garantia do ADMINISTRADOR, do
+GESTOR ou de qualquer instituição pertencente ao mesmo conglomerado financeiro.
+CAPÍTULO 3 – ENCARGOS DA CLASSE
+3.1 A Classe terá Encargos que lhe poderão ser debitados diretamente, nos termos da Resolução CVM
+175, e quaisquer despesas que não constituam Encargos correm por conta do Prestador de Serviço Essencial
+que a tiver contratado1, incluindo, sem se limitar a:
+(i) Taxa de Performance;
+(ii) Taxa Máxima de Custódia; e
+BTG Pactual
+9
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 10]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+(iii) Se aplicável, despesas com registro das Cotas de FIDCs;
+(iv) Despesas com serviços de originação, cobranças ordinária e/ou extraordinária das Cotas de FIDCs,
+e/ou verificação de lastro das Cotas de FIDCs, conforme aplicável; e
+(v) Despesas com a contratação de atividades relacionadas à verificação de lastro.
+CAPÍTULO 4 – POLÍTICA DE INVESTIMENTOS E COMPOSIÇÃO DA CARTEIRA
+Características dos Direitos Creditórios
+4.1 Os Direitos Creditórios serão representados por Cotas de FIDCs, as quais serão adquiridas ou
+subscritas pela Classe de forma integral, sempre de acordo com a Política de Investimentos.
+4.1.1 As Cotas de FIDCS podem possuir ampla política de investimentos e natureza variada de direitos
+creditórios passíveis de aquisição, razão pela qual não é possível precisar os processos de origem das Cotas
+de FIDCs. 175.
+4.2 A subscrição ou a aquisição das Cotas de FIDCs observará os procedimentos (i) da B3 ou de outra
+entidade autorizada à prestação dos serviços de depósito centralizado de valores mobiliários pela CVM, na
+qual as Cotas de FIDCs venham a ser depositadas; ou (ii) estabelecidos pela administradora dos Fundos-Alvo,
+observada a Política de Investimentos e as demais disposições deste Regulamento e da legislação e
+regulamentação aplicáveis.
+4.3 A subscrição ou a aquisição das Cotas de FIDCs abrangerá todos os direitos, garantias, privilégios,
+preferências, prerrogativas e ações a elas relacionados.
+4.4 Os pagamentos relativos às Cotas de FIDCs de titularidade da Classe serão realizados, conforme o
+caso, por meio de:
+(i) dos procedimentos adotados pela B3 ou de outra entidade autorizada à prestação dos serviços de
+depósito centralizado de valores mobiliários pela CVM, na qual as Cotas dos Fundos-Alvo venham a
+ser depositadas; ou
+(ii) transferência Eletrônica Disponível (TED), ou por outra forma de transferência de recursos autorizada
+pelo BACEN que permita a identificação da conta bancária de origem dos recursos direcionados para
+a Conta da Classe.
+4.5 As Cotas de FIDCs deverão contar com Documentos Comprobatórios que evidenciem sua existência,
+validade e exequibilidade perante os respectivos Devedores.
+4.5.1 As Cotas de FIDCs serão adquiridas pela Classe por meio de: (i) de contratos de aquisição de Cotas
+de FIDCs firmados entre a Classe e os respectivos vendedores das Cotas de FIDCs(ii) negociação em mercado
+organizado; e/ou (iii) da subscrição de Cotas de FIDCs, colocadas de forma privada ou ofertadas publicamente,
+independentemente do regime de distribuição, observada a Política de Investimentos e as demais disposições
+deste Regulamento e da legislação e regulamentação aplicáveis.
+BTG Pactual
+10
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 11]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+4.6 Uma vez que o investimento nas Cotas de FIDCs não corresponde a um investimento direto em Direitos
+Creditórios, uma série de disposições comuns à securitização de Cotas de Fundos-Alvo não será aplicável ao
+investimento nas Cotas de FIDCs. A título meramente exemplificativo, não existem processos de originação ou
+política de concessão de crédito adotada pelo GESTOR, tampouco há que se falar em verificação ou guarda
+de documentos comprobatórios. Da mesma forma, não há a necessidade de se prever a adoção de
+procedimentos específicos para a cobrança das Cotas de FIDCs. Cada Cotista deverá atestar que está ciente
+e concorda com o disposto neste item 4.5, por meio da assinatura do Termo de Adesão.
+Critérios de Elegibilidade
+4.7 A Classe investirá exclusivamente em Cotas de FIDCs, sendo esse o único Critério de Elegibilidade, a
+serem verificado e validado pelo GESTOR, de forma individualizada e integral, previamente à cessão e na
+respectiva Data de Aquisição.
+4.7.1 Para fins da verificação dos Critérios de Elegibilidade, será considerado o Patrimônio Líquido e o valor
+das Cotas de FIDCs integrantes da Carteira no Dia Útil imediatamente anterior à Data de Aquisição.
+4.7.2 Na hipótese de a Cota de FIDCs elegível deixar de atender a qualquer Critério de Elegibilidade após
+sua aquisição pela Classe tal fato não será entendido como um desenquadramento da Carteira, tampouco
+haverá direito de regresso contra o ADMINISTRADOR ou o GESTOR. Para fins da verificação dos Critérios de
+Elegibilidade, será considerado o Patrimônio Líquido e o valor dos Direitos Creditórios integrantes da Carteira
+no Dia Útil imediatamente anterior à Data de Aquisição.
+Ainda, considerada pro forma a aquisição pretendida, as Cotas de FIDCs devem observar os limites de
+concentração previsto no item 4.10 abaixo, sendo permitida a alocação de até 100% (cem por cento) do
+Patrimônio Líquido da Classe em Cotas de FIDCs administrados e/ou geridos pelo ADMINISTRADOR e/ou
+pelo GESTOR.
+4.8 É vedada a aquisição de Cotas de FIDCs que invistam diretamente no FUNDO.
+Ativos Financeiros de Liquidez
+4.9 A parcela do Patrimônio Líquido que não estiver alocada em Cotas de FIDCs será necessariamente
+alocada em Ativos Financeiros de Liquidez.
+4.9.1 É vedada à Classe a aplicação de recursos de seu Patrimônio Líquido na aquisição de Ativos
+Financeiros de Liquidez no exterior.
+Limites de Concentração e Vedações para a Composição da Carteira
+4.10 Decorridos 180 (cento e oitenta) dias do início de suas atividades, a Classe deverá manter alocado, no
+mínimo, 67% (sessenta e sete por cento) do seu Patrimônio Líquido em Cotas de FIDCs.
+BTG Pactual
+11
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 12]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+4.11 Nos termos do Art. 48 do Anexo Normativo II da Resolução CVM 175, o Gestor deverá observar que a
+Classe poderá investir:
+(i) até 100% (cem por cento) de seu Patrimônio Líquido em Cotas de FIDCs de um mesmo FIDC ou de
+uma mesma classe; e
+(ii) até 20% (vinte por cento) de seu Patrimônio Líquido em Cotas de FIDCs destinados exclusivamente a
+investidores profissionais, sendo que, dentro desse limite, poderá ser investido até 10% (dez por cento)
+do Patrimônio Líquido da Classe em Cotas de FIDCs que admitam a aquisição de direitos creditórios
+não-padronizados.
+4.12 Sem prejuízo de limites mais restritivos definidos neste Regulamento, o GESTOR deverá observar,
+ainda, os seguintes limites de concentração para a composição da Carteira:
+(i) No máximo, 20% (vinte por cento) do Patrimônio Líquido investido em Ativos Financeiros de Liquidez
+de emissão ou que envolvam retenção de risco por parte do ADMINISTRADOR, GESTOR e/ou suas
+partes relacionadas, observadas as exceções previstas no art. 45, § 3º, do Anexo II, da Resolução
+CVM 175; e
+(ii) No máximo, 20% (vinte por cento) do Patrimônio Líquido investido em operações com derivativos nos
+quais, inexistindo contraparte central, se tenha como contraparte o Gestor e/ou suas partes
+relacionadas.
+4.10. É vedada à Classe a aplicação recursos de seu Patrimônio Líquido na aquisição de Direitos Creditórios
+no exterior.
+Revolvência da Carteira de Direitos Creditórios
+4.11. Os recursos recebidos pela Classe em razão da liquidação das Cotas de FIDCs, a qualquer título,
+incluindo pagamento regular ou por excução ou execução de garantia, alienação, recompra, indenização e/ou
+desinvestimento de Ativo Recuperado, poderão ser destinados à aquisição pela Classe de novas Cotas de
+FIDCs e/ou destinados à Amortização das Cotas, conforme decisão do GESTOR e desde que observada a
+ordem de alocação de recursos definida no item 7.1 abaixo.
+Ativos Recuperados
+4.12. Sem prejuízo da Política de Investimento da Classe prevista neste item, poderão eventualmente compor
+a carteira de investimento da Classe imóveis (ou direitos reais relacionados), participações societárias, cotas
+de fundos de investimento, bens móveis em geral, produtos ou insumos agrícolas, direitos disponíveis, dentre
+outros ativos, bens ou direitos que não as Cotas de FIDCs ou os Ativos Financeiros (“Ativos Recuperados”),
+em decorrência, exclusivamente, dos procedimentos judiciais ou extrajudiciais envolvidos na recuperação das
+Cotas de FIDCs Inadimplidas, seja por força de: (i) expropriação de ativos; (ii) excussão de garantias; (iii) dação
+BTG Pactual
+12
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 13]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+em pagamento; (iv) conversão; (v) adjudicação ou arrematação de bem penhorado pela Classe; ou (vi)
+transação, nos termos do artigo 840 e seguintes do Código Civil Brasileiro.
+4.13 No caso de Ativos Recuperados passarem a compor a carteira da Classe, o GESTOR envidará seus
+melhores esforços para liquidar os Ativos Recuperados da forma mais eficaz, sempre levando em consideração
+sua natureza, valor intrínseco e liquidez, cabendo ao GESTOR enviar ao ADMINISTRADOR relatório que
+demonstre os seus esforços na tentativa de alienação dos Ativos Recuperados.
+4.14 Considerando que a Classe passará a ser proprietária dos Ativos Recuperados com o objetivo
+específico de vendê-los a terceiros para fins de recuperação do investimento nas Cotas de FIDCs, caberá ao
+GESTOR providenciar o registro da propriedade dos Ativos Recuperados em nome da Classe nas competentes
+entidades registrarias. Havendo qualquer impossibilidade, o registro deverá ser feito em nome do
+ADMINISTRADOR, na qualidade de administrador e proprietário fiduciário dos Ativos Recuperados, ficando
+averbado que estes: (i) não integram o ativo do ADMINISTRADOR; (ii) não respondem direta ou indiretamente
+por qualquer obrigação de responsabilidade do ADMINISTRADOR; (iii) não compõem a lista de bens e direitos
+do ADMINISTRADOR, para efeitos de liquidação judicial ou extrajudicial; (iv) não podem ser dados em garantia
+de débito de operação do ADMINISTRADOR; (v) não são passíveis de execução por quaisquer credores do
+ADMINISTRADOR, por mais privilegiados que possam ser; e (vi) não podem ser onerados, no todo ou em
+parte, direta ou indiretamente, para qualquer terceiro.
+4.15 Ainda que integrem a carteira da Classe, os Ativos Recuperados não serão, sob qualquer hipótese,
+adquiridos como parte da Política de Investimento da Classe, de forma que serão de sua propriedade
+exclusivamente, não devendo, portanto, ser contabilizados para fins de enquadramento da Classe.
+Outras disposições relativas à Política de Investimentos
+4.16 A Classe poderá realizar aplicações que coloquem em risco parte ou a totalidade de seu patrimônio.
+Dentre os diversos riscos aos quais está sujeita a Carteira da Classe estão, exemplificativamente, os
+analisados no CAPÍTULO 14 abaixo, o qual deve ser cuidadosamente lido pelo subscritor ou adquirente das
+Cotas.
+4.17 A Classe poderá utilizar instrumentos derivativos, desde que com o objetivo de proteção patrimonial,
+ou, desde que não resulte em exposição a risco de capital, conforme definida no inciso XXIV do Art. 3º da parte
+geral da Resolução CVM 175, troca de indexador a que os ativos estão indexados e o índice de referência de
+cada Subclasse.
+4.18 A Classe não realizará operações de day trade, assim consideradas aquelas iniciadas e encerradas
+no mesmo dia, independentemente de a Classe possuir estoque ou posição anterior do mesmo Ativo
+Financeiro.
+4.19 É vedada qualquer forma de antecipação de recursos aos alienantes de Cotas de FIDCS para posterior
+BTG Pactual
+13
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 14]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+reembolso pela Classe, seja pelo ADMINISTRADOR, GESTOR, ou CUSTODIANTE.
+4.20 A Classe, o ADMINISTRADOR e o GESTOR, bem como seus controladores, sociedades coligadas,
+controladas ou sob controle comum, e/ou subsidiárias, não respondem pela certeza, liquidez, exigibilidade,
+conteúdo, exatidão, veracidade, legitimidade, validade e/ou correta formalização das Cotas de FIDCs
+adquiridos pela Classe, tampouco pela solvência dos Devedores e/ou Cedentes das respectivas Cotas de
+FIDCs.
+4.21 Sem prejuízo do disposto no item acima, o GESTOR será a instituição responsável por verificar e
+validar, na Data de Aquisição das Cotas de FIDCs pela Classe, o atendimento das Classes de FIDCs aos
+Critérios de Elegibilidade em cada operação de aquisição das Cotas de FIDCs pela Classe.
+4.22 As aplicações na Classe não contam com garantia: (i) do ADMINISTRADOR; (ii) do GESTOR; (iii) do
+Cedente; (iv) do CUSTODIANTE; (v) dos demais prestadores de serviço da Classe; (vii) de qualquer
+mecanismo de seguro; e/ou (viii) do Fundo Garantidor de Créditos – FGC. Caso o Patrimônio Líquido torne-se
+inferior a zero, os Cotistas poderão ser chamados a aportar recursos adicionais na Classe.
+CAPÍTULO 5 – CARACTERÍSTICAS, DIREITOS, CONDIÇÕES DE EMISSÃO, SUBSCRIÇÃO,
+INTEGRALIZAÇÃO E RESGATE
+5.1 As Cotas são escriturais, nominativas e correspondem a frações ideais do patrimônio da Classe, cuja
+propriedade presume-se: (i) pelo registro do nome do Cotista no livro de registro de Cotistas, enquanto
+mantidas em conta de depósito mantidas junto ao Escriturador em nome dos respectivos Cotistas, nos termos
+do Art. 15 da Resolução CVM 175; (ii) pelos controles de titularidade mantidos pelo depositário central junto ao
+qual as Cotas estejam depositadas, nos termos do Art. 25 da Lei nº 12.810, de 15 de maio de 2013, conforme
+alterada.
+5.2 As Cotas terão o seu Valor Unitário calculado e divulgado no fechamento de todo Dia Útil, para efeito
+de definição de seu valor de integralização e resgate, observados os critérios definidos neste Anexo.
+5.3 As Cotas possuem as seguintes características e atribuem os seguintes direitos e obrigações aos seus
+titulares:
+(i) conferem direito de voto em todas e quaisquer matérias objeto de deliberação nas Assembleias Gerais,
+sendo que a cada Cota corresponderá 1 (um) voto;
+(ii) na primeira Data de Emissão de Cotas, terão o Valor Unitário, sendo que as Cotas distribuídas
+posteriormente terão seu Valor Unitário calculado com base na alínea (iii) abaixo;
+(iii) o Valor Unitário após a primeira Data de Emissão será calculado todo Dia Útil, no fechamento dos
+mercados para efeito de definição de seu valor de integralização ou resgate, observado que tal valor
+será equivalente ao resultado da divisão do valor do Patrimônio Líquido pelo número de Cotas em
+circulação; e
+BTG Pactual
+14
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 15]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+(iv) os direitos dos titulares das Cotas contra o Patrimônio Líquido nos termos deste Regulamento, são pari
+passu entre si, não havendo qualquer tipo de preferência, prioridade ou subordinação entre os titulares
+de Cotas.
+Transferência das Cotas
+5.4 Dada a sua natureza, as Cotas não podem ser objeto de cessão ou transferência, exceto nas seguintes
+hipóteses previstas na Resolução CVM 175 e alterações posteriores:
+(i) decisão judicial ou arbitral;
+(ii) operações de cessão fiduciária;
+(iii) execução de garantia;
+(iv) sucessão universal;
+(v) dissolução de sociedade conjugal ou união estável por via judicial ou escritura pública que disponha
+sobre a partilha de bens;
+(vi) transferência de administração ou portabilidade de planos de previdência;
+(vii) integralização de participações acionárias em companhias ou no capital social de sociedades limitadas;
+(viii) integralização de Cotas de outras classes, passando assim à propriedade da classe cujas cotas foram
+integralizadas; e
+(ix) resgate ou amortização de Cotas em cotas de outras classes, passando assim essas últimas cotas à
+propriedade do investidor cujas cotas foram resgatadas.
+Classificação de Risco das Cotas
+As Cotas não serão objeto de classificação de risco pela Agência Classificadora de Risco. Se e quando
+aplicável, qualquer alteração na classificação de risco das Cotas deverá ser comunicada aos Cotistas por meio
+de correspondência eletrônica endereçada a cada um dos Cotistas.
+Emissão e Distribuição de Cotas
+5.5 A Classe poderá emitir novas Cotas a qualquer momento.
+5.6 Na emissão das cotas da Classe deve ser utilizado o Valor Unitário relativo ao Dia útil de efetiva
+disponibilidade de recursos para o ADMINISTRADOR (D+0), desde que respeitado o horário máximo fixado,
+periodicamente, pelo ADMINISTRADOR.
+5.7 A distribuição de Cotas da Classe independe de prévio registro na CVM.
+Subscrição e Integralização de Cotas
+5.8 As Cotas serão emitidas, subscritas e integralizadas à vista pelo respectivo Valor Unitário, nos termos
+deste Regulamento e do respectivo Apêndice, quando houver, sendo certo que, nas emissões de novas Cotas
+que não difiram, em sua respectiva Subclasse, das Cotas então em circulação, o Valor Unitário de
+integralização corresponderá ao Valor Unitário da Cota apurado na forma dos itens acima, respeitados os
+BTG Pactual
+15
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 16]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+horários máximos de aplicação fixados pelo ADMINISTRADOR.
+5.9 A integralização e o resgate de Cotas serão efetuados por débito e crédito em conta corrente,
+documento de ordem de crédito, B3 ou outro mecanismo de transferência de recursos autorizado pelo BACEN,
+sendo vedada a integralização e o resgate de Cotas em Cotas de FIDCs, excetuada a hipótese de liquidação
+antecipada da Classe, desde que observados os procedimentos previstos no CAPÍTULO 10 abaixo.
+5.10 É facultado ao GESTOR suspender, a qualquer momento, novas aplicações em Classe ou Subclasse,
+conforme aplicável, desde que tal suspensão se aplique indistintamente a novos investidores e cotistas atuais.
+5.10.1 A suspensão do recebimento de novas aplicações em um dia não impede a reabertura posterior para
+aplicações.
+5.10.2 O GESTOR deve comunicar imediatamente aos distribuidores sobre a eventual existência de Classes
+e Subclasses de cotas que não estejam admitindo captação, conforme aplicável.
+5.11 As Cotas têm o seu valor determinado com base na divisão do valor do Patrimônio Líquido da Classe
+pelo número de Cotas integralizadas ao final de cada dia, observadas as normas contábeis aplicáveis a Classe
+e as disposições do presente Anexo. Assim, a Classe terá o valor de suas Cotas calculadas diariamente.
+Resgate de Cotas
+5.12 As Cotas podem ser resgatadas a qualquer tempo com rendimento, ressalvadas as restrições previstas
+neste Anexo e na regulamentação aplicável. Os resgates de Cotas Seniores serão processados da seguinte
+forma:
+(i) A conversão das Cotas, assim entendida como a definição do Valor Unitário para efeito do pagamento
+de seu resgate, será realizada no 65º (sexagésimo quinto) dia útil da Data de Solicitação de Resgate,
+ou no Dia Útil subsequente, caso tal data não seja considerada Dia Útil (D+65); e
+(ii) O resgate de Cotas será pago no primeiro Dia Útil subsequente à respectiva data de conversão,
+realizada nos termos do item (i) acima (D+66).
+Outras disposições sobre o resgate e a amortização de Cotas
+5.13 Quando a data estipulada para pagamento de resgate cair em dia que não seja Dia Útil, tal pagamento
+será efetuado no primeiro Dia Útil seguinte.
+5.14 O resgate da totalidade de Cotas não impede a emissão posterior de novas Cotas, independentemente
+da realização de Assembleia de Cotistas.
+5.15 No âmbito do processo de liquidação antecipada, os Cotistas poderão resgatar Cotas em Cotas de
+BTG Pactual
+16
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 17]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+FIDCs e Ativos Financeiros de Liquidez.
+5.16 O GESTOR e/ou o ADMINISTRADOR podem, a seu exclusivo critério, declarar o fechamento da
+Classe de Cotas para a realização de resgates no caso de fechamento dos mercados e em casos excepcionais
+de iliquidez dos ativos componentes da Carteira da Classe de Cotas, inclusive em decorrência de pedidos de
+resgate incompatíveis com a liquidez existente, ou que possam implicar alteração do tratamento tributário da
+Classe ou dos Cotistas, aplicando-se, em tal situação, o disposto na regulamentação aplicável.
+5.17 Alternativamente à convocação de Assembleia Especial de Cotistas para deliberar sobre determinadas
+possibilidades, em caso de fechamento da Classe de Cotas para a realização de resgates, nos termos da
+regulamentação aplicável, o GESTOR poderá, a seu critério, e sob sua responsabilidade, cindir do patrimônio
+da Classe de Cotas os ativos excepcionalmente ilíquidos, para sua utilização na integralização de Cotas de
+uma nova classe fechada ou de uma nova subclasse fechada já existente, observadas as disposições da
+regulamentação aplicável.
+CAPÍTULO 6 – ATRIBUIÇÃO DE RESULTADO ÀS COTAS
+6.1 As Cotas, independentemente da classe, terão seu valor calculado e divulgado pelo ADMINISTRADOR
+todo Dia Útil, no fechamento dos mercados, a partir do Dia Útil seguinte à primeira integralização de Cotas da
+respectiva classe, até a data de resgate total das Cotas da respectiva classe, ou na data de liquidação do
+Fundo, conforme o caso.
+6.2 A partir da primeira Data de Emissão e integralização de Cotas, o Valor Unitário das Cotas, calculado
+no fechamento de cada Dia Útil, equivalerá ao resultado da divisão do valor do Patrimônio Líquido apurado
+para o respectivo dia, pelo número de Cotas em circulação na respectiva data de cálculo.
+6.2.1 Este Regulamento não constitui promessa de rendimentos, estabelecendo meramente critérios e
+preferências para distribuição de rendimentos entre as Cotas das diferentes Subclasses existentes. As Cotas
+auferirão rendimentos somente se os resultados da Carteira da Classe assim o permitirem.
+CAPÍTULO 7 – ORDEM DE ALOCAÇÃO DE RECURSOS
+7.1 O ADMINISTRADOR e o GESTOR obrigam-se a, a partir da primeira Data de Emissão de Cotas até a
+liquidação integral das Obrigações do da Classe, utilizar os recursos disponíveis na Conta da Classe e/ou
+mantidos em Ativos Financeiros de Liquidez, em cada Dia Útil, de acordo com a seguinte ordem de prioridade
+de alocação de modo que cada item abaixo listado apenas será contemplado após o direcionamento do
+montante total necessário para a satisfação dos itens anteriores, ressalvado, enquanto em curso um Evento
+de Avaliação e/ou um Evento de Liquidação, o disposto nos itens 10.1.3 e 10.3.1 abaixo:
+(i) pagamento dos Encargos;
+(ii) pagamento de resgate de Cotas aos Cotistas Dissidentes, nos termos do item 10.3.1 abaixo;
+(iii) pagamento de amortização ou resgate de Cotas, se houver; e
+BTG Pactual
+17
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 18]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+(iv) aquisição pela Classe Cotas de FIDCs e de Ativos Financeiros de Liquidez, observando-se a Política
+de Investimentos.
+CAPÍTULO 8 – METODOLOGIA DE AVALIAÇÃO DOS ATIVOS DA CLASSE
+8.1 As Cotas de FIDCs e Ativos Financeiros de Liquidez que compõem a Carteira da Classe terão seus
+valores calculados todo Dia Útil conforme a metodologia de avaliação descrita no manual do ADMINISTRADOR
+ou, ainda, nos manuais do CUSTODIANTE, disponíveis nos seus respectivos websites.
+8.2 As provisões para perdas e as perdas havidas com Direitos Creditórios ou com os Ativos Financeiros
+de Liquidez integrantes da Carteira serão, respectivamente, efetuadas ou reconhecidas nos termos da
+Instrução CVM 489. Desta forma, o valor do saldo dos Direitos Creditórios e/ou Ativos Financeiros de Liquidez
+será reduzido pelo valor da provisão efetuada ou perda reconhecida.
+8.2.1 O efeito de perda ou provisão para devedores duvidosos de Direitos Creditórios de um mesmo Devedor
+deverá ser mensurado levando-se em consideração o disposto no Art. 13 da Instrução CVM 489, sendo
+facultada a análise individualizada dos Direitos Creditórios, observada a metodologia de avaliação descrita no
+manual do ADMINISTRADOR ou, ainda, no manual do CUSTODIANTE.
+CAPÍTULO 9 – ASSEMBLEIA ESPECIAL DE COTISTAS
+9.1 Sem prejuízo de outros requisitos e informações previstos na regulamentação vigente, são aplicáveis
+à Assembleia Especial de Cotistas as mesmas disposições procedimentais da Assembleia Geral de Cotistas.
+9.2 A Assembleia Especial de Cotistas é responsável por deliberar sobre as matérias específicas da Classe
+de Cotas, sem prejuízo das demais disposições previstas na regulamentação aplicável, incluindo, mas não se
+limitando a:
+(i) deliberar sobre as demonstrações contábeis da Classe;
+(ii) deliberar sobre substituição de Prestadores de Serviços Essenciais, observado o disposto no Art. 70,
+§1º da parte geral da Resolução CVM 175, quando aplicável;
+(iii) deliberar sobre elevação da Taxa de Administração e/ou Taxa de Performance, inclusive na hipótese
+de restabelecimento de taxa que tenha sido objeto de redução;
+(iv) deliberar sobre incorporação, fusão, cisão total ou parcial, a transformação ou liquidação da Classe;
+(v) alterações das características, vantagens, direitos e obrigações das Cotas;
+(vi) alterar critérios e procedimentos para resgate de Cotas mediante dação em pagamento de Direitos
+Creditórios;
+(vii) deliberar sobre a eventual necessidade de aportes adicionais de recursos na Classe pelos Cotistas;
+(viii) alterações na Política de Investimentos;
+(ix) alterações nos Critérios de Elegibilidade; e
+BTG Pactual
+18
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 19]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+(x) alteração dos Eventos de Avaliação, dos Eventos de Liquidação e/ou das consequências deles
+decorrentes em função do previsto neste Regulamento.
+CAPÍTULO 10 – EVENTOS DE AVALIAÇÃO, EVENTOS DE
+LIQUIDAÇÃO, E PROCEDIMENTOS DE LIQUIDAÇÃO ANTECIPADA
+Eventos de Avaliação
+10.1 As seguintes hipóteses são consideradas Eventos de Avaliação:
+(i) inobservância pelo ADMINISTRADOR, pelo CUSTODIANTE e/ou pelo GESTOR de seus deveres e
+obrigações previstos neste Regulamento, bem como suas atribuições específicas nos outros contratos
+existentes referentes ao funcionamento da Classe, verificada pelo ADMINISTRADOR, pelo
+CUSTODIANTE e/ou pelo GESTOR ou por qualquer dos Cotistas, desde que, uma vez notificados
+para sanar ou justificar o descumprimento, o ADMINISTRADOR, o CUSTODIANTE e/ou o GESTOR,
+conforme o caso, não o sane no prazo de 10 (dez) Dias Úteis contados do recebimento da referida
+notificação;
+(ii) aquisição, pela Classe, de Cotas de FIDCs que estejam em desacordo com os Critérios de
+Elegibilidade previstos neste Regulamento no momento de sua aquisição, verificada pelo
+ADMINISTRADOR, pelo CUSTODIANTE e/ou pelo GESTOR, desde que, uma vez notificados para
+sanar ou justificar o descumprimento, o GESTOR não o sane no prazo de 10 (dez) Dias Úteis contados
+do recebimento da referida notificação;
+(iii) não pagamento em até 30 (trinta) dias, dos valores dos resgates das Cotas nas datas e hipóteses
+previstas neste Regulamento, inclusive em virtude de caso fortuito ou força maior;
+(iv) alteração na classificação de risco das Cotas, se houver, que, para qualquer dado período após a
+classificação de risco inicial das Cotas e/ou após a deliberação da Assembleia Especial de Cotistas a
+respeito de um rebaixamento da classificação de risco das Cotas, implique no rebaixamento de dois
+níveis na escala de risco pertinente elaborada pela Agência Classificadora de Risco; e/ou
+(v) renúncia do GESTOR, sem que tenham sido tomadas tempestivamente as providências previstas no
+CAPÍTULO 2 da parte geral deste Regulamento.
+10.1.2 Na ocorrência de qualquer Evento de Avaliação, será convocada Assembleia Especial de Cotistas,
+para avaliar o grau de comprometimento das atividades da Classe em razão do Evento de Avaliação, podendo
+a Assembleia Especial de Cotistas deliberar: (i) pela continuidade das atividades da Classe; ou (ii) que o Evento
+de Avaliação que deu causa à Assembleia Especial de Cotistas constitui um Evento de Liquidação, hipótese
+em que deverão ser deliberadas as matérias referidas no item 10.3.1 abaixo e adotados os procedimentos
+previstos no item 10.3.3 abaixo.
+10.1.3 No momento de verificação de qualquer Evento de Avaliação, os procedimentos de aquisição de novos
+Direitos Creditórios e, se aplicável, de Amortização Extraordinária das Cotas, deverão ser imediatamente
+interrompidos, até que: (i) seja proferida decisão final em Assembleia Especial de Cotistas, convocada
+BTG Pactual
+19
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 20]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+especificamente para este fim, nos termos do item 10.1.2 acima, autorizando a retomada dos procedimentos
+de aquisição de novas Cotas de FIDCs, Amortização Extraordinária e resgate das Cotas; e/ou (ii) seja sanado
+o Evento de Avaliação.
+10.1.4 Na hipótese de não instalação da Assembleia Especial de Cotistas por falta de quórum, o
+ADMINISTRADOR dará início aos procedimentos referentes à liquidação da Classe, com o consequente
+resgate das Cotas, nos termos do item 10.3 e seguintes, abaixo.
+Eventos de Liquidação
+10.2 As seguintes hipóteses são consideradas Eventos de Liquidação:
+(i) caso seja deliberado em Assembleia Especial de Cotistas que um Evento de Avaliação constitui um
+Evento de Liquidação;
+(ii) na hipótese de resilição do Contrato de Custódia ou renúncia do CUSTODIANTE, sem que tenha
+havido sua substituição por outra instituição, de acordo com os procedimentos estabelecidos neste
+Regulamento;
+(iii) renúncia do ADMINISTRADOR sem que a Assembleia Especial de Cotistas eficazmente nomeie
+instituição habilitada para substituí-lo, nos termos estabelecidos neste Regulamento;
+(iv) por determinação da CVM, em caso de violação de normas legais ou regulamentares;
+(v) sempre que assim decidido pelos Cotistas em Assembleia Especial de Cotistas especialmente
+convocada para tal fim;
+(vi) intervenção ou liquidação extrajudicial do CUSTODIANTE, ADMINISTRADOR, ou GESTOR, sem a
+sua efetiva substituição nos termos deste Regulamento;
+(vii) se, após 90 (noventa) dias do início das atividades do FUNDO, o Patrimônio Líquido diário inferior da
+Classe for inferior a R$ 1.000.000,00 (um milhão de reais) pelo período de 90 (noventa) dias
+consecutivos; e/ou
+(viii) caso, por inexistência de recursos líquidos, a Classe não possa fazer frente aos Encargos nas
+respectivas datas de vencimento;
+Procedimentos de Liquidação Antecipada
+10.3 Verificado quaisquer dos Eventos de Liquidação, o ADMINISTRADOR deverá dar início aos
+procedimentos de liquidação antecipada da Classe, definidos nos itens a seguir.
+10.3.1 Na hipótese prevista no item 10.3 acima, o ADMINISTRADOR deverá: (i) interromper os procedimentos
+de aquisição de novas Cotas de FIDCs e, se aplicável, de subscrição e resgate das Cotas; e (ii) convocar
+imediatamente uma Assembleia Geral de Cotistas, a fim de que os Cotistas deliberem sobre os procedimentos
+que serão adotados para preservar seus direitos, interesses e prerrogativas, assegurando-se, no caso de
+decisão assemblear pela interrupção dos procedimentos de liquidação antecipada da Classe, que os Cotistas
+Dissidentes solicitem o resgate de suas respectivas Cotas por seu respectivo Valor Unitário e de acordo com
+os prazos previstos neste Regulamento.
+BTG Pactual
+20
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 21]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+10.3.2 Caso a Assembleia Geral de Cotistas referida no item 10.3.1 acima não seja instalada em segunda
+convocação, em virtude do não comparecimento de quaisquer Cotistas, o ADMINISTRADOR convocará nova
+Assembleia Geral de Cotistas; após o que, caso novamente não seja instalada em segunda convocação a
+referida Assembleia Geral de Cotistas, o ADMINISTRADOR poderá adotar os procedimentos descritos no item
+10.3.3 abaixo.
+10.3.3 Exceto se a Assembleia Geral de Cotistas referida no item 10.3.1 acima determinar a não
+liquidação antecipada da Classe, a Classe resgatará todas as Cotas. O resgate das Cotas será realizado ao
+mesmo tempo, observados os seguintes procedimentos:
+(i) O ADMINISTRADOR e o GESTOR, em suas respectivas esferas de competência, (i) liquidarão todos
+os investimentos e aplicações detidas pela Classe, e (ii) transferirão todos os recursos recebidos à
+Conta da Classe;
+(ii) todos os recursos decorrentes do recebimento, pela Classe, dos valores das Cotas de FIDCs serão
+imediatamente destinados à Conta da Classe; e
+(iii) observada a ordem de alocação dos recursos definida no CAPÍTULO 7 acima, o ADMINISTRADOR
+debitará a Conta da Classe e procederá ao resgate antecipado das Cotas até o limite dos recursos
+disponíveis.
+10.3.4 Na hipótese de insuficiência de recursos para o pagamento integral das Cotas, o ADMINISTRADOR
+poderá convocar Assembleia Especial de Cotistas para deliberar sobre a possibilidade do resgate dessas Cotas
+em Cotas de FIDCs e/ou Ativos Financeiros de Liquidez, nos termos e condições constantes da legislação em
+vigor, que deverá observar a ordem de alocação dos recursos definida no CAPÍTULO 7 acima e os
+procedimentos previstos no item 10.4 abaixo.
+10.4 Caso a Classe não detenha, na data de liquidação antecipada da Classe, recursos em moeda corrente
+nacional suficientes para efetuar o pagamento do resgate devido às Cotas, as Cotas poderão ser resgatadas
+mediante a entrega das Cotas de FIDCs e/ou dos Ativos Financeiros de Liquidez integrantes da Carteira em
+pagamento aos Cotistas. Os Cotistas poderão receber Direitos Creditórios e/ou Ativos Financeiros de Liquidez
+no resgate de suas Cotas, sendo o respectivo pagamento realizado fora do ambiente da B3.
+10.4.1 Qualquer entrega de Cotas de FIDCs e/ou Ativos Financeiros de Liquidez, para fins de pagamento de
+resgate aos Cotistas, deverá ser realizada mediante a utilização de procedimento de rateio, considerando a
+proporção do número de Cotas detido por cada um dos Cotistas no momento do rateio em relação ao
+Patrimônio Líquido, fora do âmbito da B3.
+10.5 A Assembleia Especial de Cotistas deverá deliberar sobre os procedimentos de entrega das Cotas de
+FIDCs e Ativos Financeiros de Liquidez integrantes da Carteira como pagamento aos Cotistas pelo resgate de
+suas Cotas, observado o quórum de deliberação de que trata este Regulamento e a regulamentação aplicável.
+BTG Pactual
+21
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 22]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+10.5.1 Caso a Assembleia Especial de Cotistas referida no item 10.5 acima não seja instalada em segunda
+convocação, em virtude do não comparecimento de quaisquer Cotistas, o ADMINISTRADOR convocará nova
+Assembleia Especial de Cotistas; após o que, caso novamente não seja instalada em segunda convocação a
+referida Assembleia Especial de Cotistas, o ADMINISTRADOR poderá adotar os procedimentos descritos no
+item 10.6 abaixo.
+10.6 Na hipótese do item 10.5.1 acima ou na hipótese de a Assembleia Especial de Cotistas referida no
+item 10.5 acima não chegar a acordo comum referente aos procedimentos de entrega das Cotas de FIDCs
+e/ou Ativos Financeiros de Liquidez integrantes da Carteira como pagamento aos Cotistas pelo resgate de
+suas Cotas, o ADMINISTRADOR – desde já investido pelos Cotistas dos bastantes poderes para tanto –
+entregará aos Cotistas, a título de resgate de suas Cotas, as Cotas de FIDCs e/ou os Ativos Financeiros de
+Liquidez integrantes da Carteira mediante a constituição de um condomínio civil, nos termos do Art. 1.314 do
+Código Civil, o qual sucederá a Classe em todos os seus direitos e obrigações, sendo que o quinhão que
+caberá a cada Cotista será calculado de acordo com a proporção de Cotas detidas frente ao Patrimônio Líquido
+quando da constituição da efetiva liquidação da Classe. Após a constituição do condomínio acima referido, o
+ADMINISTRADOR estará desobrigada em relação às responsabilidades estabelecidas neste Regulamento,
+ficando autorizada a liquidar a Classe perante as autoridades competentes.
+10.6.1 O ADMINISTRADOR deverá notificar os Cotistas, por meio (i) de carta endereçada a cada um dos
+Cotistas e/ou (ii) correio eletrônico endereçado a cada um dos Cotistas, conforme disposto neste Regulamento,
+para que os mesmos elejam um administrador para o referido condomínio de Cotas de FIDCs e Ativos
+Financeiros de Liquidez, na forma do Art. 1.323 do Código Civil, informando a proporção de Cotas de FIDCs e
+Ativos Financeiros de Liquidez a que cada Cotista faz jus, sem que isso represente qualquer responsabilidade
+do ADMINISTRADOR perante os Cotistas após a constituição do condomínio.
+10.6.2 Caso os titulares das Cotas não procedam à eleição do administrador do condomínio dentro do prazo
+de 30 (trinta) dias contados da notificação acima referida, essa função será exercida pelo titular de Cotas que
+detenha a maioria das Cotas.
+10.7 O CUSTODIANTE e ou o Depositário, conforme o caso, fará a guarda dos Documentos
+Comprobatórios e dos Ativos Financeiros de Liquidez pelo prazo improrrogável de 30 (trinta) dias contados da
+notificação referida no item 10.6.2 acima, dentro do qual o administrador do condomínio, eleito pelos Cotistas
+ou ao qual essa função tenha sido atribuída nos termos deste Regulamento, indicará ao CUSTODIANTE, hora
+e local para que seja feita a entrega das Cotas de FIDCs, dos Documentos Comprobatórios e Ativos Financeiros
+de Liquidez. Expirado este prazo, o ADMINISTRADOR poderá promover a consignação das Cotas de FIDCs,
+dos Documentos Comprobatórios e dos Ativos Financeiros de Liquidez, na forma do Art. 334 do Código Civil.
+BTG Pactual
+22
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 23]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+CAPÍTULO 11 – PRESTADORES DE SERVIÇOS
+Administração
+11.1 A Classe será administrada pelo ADMINISTRADOR. Observadas as limitações estabelecidas neste
+Regulamento e nas demais disposições legais e regulamentares vigentes, o ADMINISTRADOR tem poderes
+para praticar todos os atos necessários à administração da Classe, observadas as competências inerentes ao
+GESTOR.
+11.2 Incluem-se entre as obrigações do ADMINISTRADOR, contratar, em nome da Classe, se necessário,
+com terceiros devidamente habilitados e autorizados, os seguintes serviços: (i) tesouraria, controle e
+processamento dos ativos; (ii) escrituração das Cotas; e (iii) auditoria independente, nos termos do Art. 69 da
+Resolução CVM 175.
+11.3 Incumbe, ainda, ao ADMINISTRADOR as seguintes atividades:
+(i) sem prejuízo da observância dos procedimentos relativos às demonstrações contábeis, manter,
+separadamente, registros com informações completas sobre toda e qualquer modalidade de
+negociação realizada entre o ADMINISTRADOR, GESTOR, CUSTODIANTE, entidade registradora,
+Consultora e respectivas partes relacionadas, de um lado; e a Classe, de outro;
+(ii) encaminhar, ao Sistema de Informações de Créditos do BACEN – SCR, mensalmente, no prazo de
+até 10 (dez) Dias úteis após o mês a que se referirem, documento composto pelos dados
+individualizados de risco de crédito referentes a cada operação de crédito, conforme modelos
+disponíveis na página do BACEN na rede mundial de computadores;
+(iii) obter autorização específica do Devedor, passível de comprovação, para fins de consulta às
+informações constantes do SCR; e
+(iv) no que se refere à classe que adquira os precatórios federais, monitorar e informar, imediatamente,
+via comunicado ao mercado ou fato relevante, a depender da relevância, sobre quaisquer eventos de
+reavaliação do ativo.
+11.4 Incluem-se entre as obrigações do ADMINISTRADOR, sem prejuízo de outras previstas na
+regulamentação:
+(i) diligenciar para que sejam mantidos, às suas expensas, atualizados e em perfeita ordem:
+(a) o registro de Cotistas;
+(b) o livro de atas das Assembleias de Cotistas;
+(c) o livro ou lista de presença de Cotistas;
+(d) os pareceres do Auditor Independente; e
+(e) os registros contábeis referentes às operações e ao patrimônio da Classe;
+(ii) solicitar, se for o caso, a admissão à negociação das Cotas em mercado organizado;
+(iii) pagar a multa cominatória às suas expensas, nos termos da legislação vigente, por cada dia de atraso
+BTG Pactual
+23
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 24]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+no cumprimento dos prazos previstos na regulamentação aplicável;
+(iv) elaborar e divulgar as informações periódicas e eventuais da Classe;
+(v) manter atualizada junto à CVM a lista de todos os prestadores de serviços contratados pela Classe,
+inclusive os Prestadores de Serviços Essenciais, bem como as demais informações cadastrais da
+Classe e suas Subclasses de Cotas;
+(vi) manter serviço de atendimento ao Cotista, responsável pelo esclarecimento de dúvidas e pelo
+recebimento de reclamações;
+(vii) receber e processar os pedidos de resgate;
+(viii) monitorar as hipóteses de Liquidação Antecipada;
+(ix) observar as disposições constantes do Regulamento; e
+(x) cumprir as deliberações da Assembleia de Cotistas.
+11.5 É vedado ao ADMINISTRADOR, praticar os seguintes atos em nome da Classe:
+(i) contrair ou efetuar empréstimos;
+(ii) vender Cotas à prestação, sem prejuízo da possibilidade de integralização a prazo de Cotas Subscritas;
+(iii) garantir rendimento predeterminado aos Cotistas;
+(iv) utilizar recursos da classe para pagamento de seguro contra perdas financeiras de Cotistas; e
+(v) praticar qualquer ato de liberalidade.
+11.6 É vedado ao ADMINISTRADOR receber ou orientar o recebimento de depósito em conta corrente que
+não seja de titularidade da Classe ou seja conta-vinculada.
+11.7 É vedado ao ADMINISTRADOR, em nome da Classe: (a) prestar fiança, aval, aceite ou coobrigar-se
+sob qualquer outra forma; (b) realizar operações e negociar com ativos financeiros ou modalidades de
+investimento não previstos neste Regulamento; (c) aplicar recursos diretamente no exterior; (d) adquirir Cotas;
+(e) pagar ou ressarcir-se de multas impostas em razão do descumprimento de normas previstas neste
+Regulamento; (f) vender Cotas a prestação; (g) vender Cotas a instituições financeiras e sociedades de
+arrendamento mercantil cedentes de direitos creditórios, exceto quando se tratar de Cotas cuja Subclasse
+subordine-se às demais para efeito de resgate; (h) prometer rendimento predeterminado aos Cotistas; (i) fazer,
+em sua propaganda ou em outros documentos apresentados aos investidores, promessas de retiradas ou de
+rendimentos, com base em seu próprio desempenho, no desempenho alheio ou no de ativos financeiros ou
+modalidades de investimento disponíveis no âmbito do mercado financeiro; (j) delegar poderes de gestão da
+Carteira; (k) obter ou conceder empréstimos; e (l) efetuar locação, empréstimo, penhor ou caução dos direitos
+e demais ativos integrantes da Carteira. O ADMINISTRADOR dispõe de regras e procedimentos adequados,
+por escrito e passíveis de verificação, que lhe permitem verificar o cumprimento, pelos prestadores de serviços
+contratos da Classe das funções para os quais foram contratados, sendo certo que tais regras e procedimentos
+disponibilizados e mantidos atualizados em seu website, no endereço www.btgpactual.com/asset-
+management/administracao-fiduciaria.
+BTG Pactual
+24
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 25]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+Gestão
+11.8 O GESTOR, observadas as limitações legais e as previstas na regulamentação aplicável, tem poderes
+para praticar os atos necessários à gestão da Carteira de ativos, na sua respectiva esfera de atuação.
+11.9 Compete ao GESTOR negociar os Ativos da Carteira, bem como firmar, quando for o caso, todo e
+qualquer contrato ou documento relativo à negociação de Ativos, qualquer que seja a sua natureza,
+representando a Classe para essa finalidade.
+11.9.1 Sem prejuízo de outras atribuições impostas pela regulamentação aplicável, o GESTOR será
+responsável pelas seguintes atividades, de acordo com os termos deste Regulamento:
+(i) estruturar a Classe;
+(ii) adquirir, em nome da Classe, Cotas de FIDCs e Ativos Financeiros de Liquidez, nos termos deste
+Regulamento, observados os termos e condições aplicáveis à referida aquisição (incluindo, mas não
+se limitando, a Política de Investimento e os Critérios de Elegibilidade, conforme aplicável;
+(iii) gerir as Cotas de FIDCs e Ativos Financeiros de Liquidez integrantes da Carteira, em nome da Classe;
+(iv) executar a Política de Investimento e adotar todas as demais medidas relacionadas à gestão da
+Carteira, observadas a legislação e a regulamentação aplicáveis;
+(v) efetuar a correta formalização dos documentos relativos à aquisição das Cotas de FIDCs; e
+(vi) quando e se aplicável, registrar as Cotas de FIDCs na entidade registradora da Classe ou entregá-los
+ao CUSTODIANTE ou ADMINISTRADOR, conforme o caso.
+11.10 Incluem-se entre as obrigações do GESTOR:
+(i) informar ao ADMINISTRADOR, de imediato, caso ocorra qualquer alteração em prestador de serviço
+por ela contratado;
+(ii) se aplicável, providenciar a elaboração do material de divulgação da classe para utilização pelos
+distribuidores, às suas expensas; e
+(iii) diligenciar para manter atualizada e em perfeita ordem, às suas expensas, a documentação relativa às
+operações da Classe.
+11.11 É vedado ao GESTOR receber ou orientar o recebimento de depósito em conta corrente que não seja
+de titularidade da Classe ou seja conta-vinculada.
+11.12 É vedado ao GESTOR, em sua respectiva esfera de atuação, aceitar que as garantias em favor da
+classe sejam formalizadas em nome de terceiros que não representem a Classe, ressalvada a possibilidade
+de formalização de garantias em favor do ADMINISTRADOR, GESTOR ou terceiros que representem a Classe
+como titular da garantia, que devem diligenciar para segregá-las adequadamente dos seus próprios
+patrimônios.
+BTG Pactual
+25
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 26]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+Verificação do Lastro quando da Aquisição de Cotas de FIDCs
+11.13 No âmbito das diligências relacionadas à aquisição de Cotas de FIDCs caracterizados como direitos e
+títulos representativos de crédito, conforme referidos na alínea “a” do inciso XII do art. 2º do Anexo Normativo
+II da Resolução CVM 175, o GESTOR deve verificar a existência, integridade e titularidade do lastro, de forma
+individualizada ou por amostragem, utilizando modelo estatístico consistente e passível de verificação,
+observados os parâmetros previstos neste Regulamento.
+11.13.1 As regras e procedimentos aplicáveis à verificação de lastro por amostragem devem ser
+disponibilizados e mantidos atualizados pelo ADMINISTRADOR na mesma página eletrônica onde estejam
+disponibilizadas as informações periódicas e eventuais da Classe.
+11.13.2 O GESTOR pode contratar terceiros para efetuar a verificação do lastro, inclusive a entidade
+registradora, o CUSTODIANTE ou a Consultora, devendo constar do contrato de prestação de serviços as
+regras e procedimentos aplicáveis à verificação, sendo que o GESTOR será responsável pela fiscalização da
+atuação do agente contratado no tocante à observância às regras e procedimentos aplicáveis à verificação.
+Custódia e Verificação do Lastro quando do inadimplemento ou substituição das Cotas de FIDCs
+11.14 Caso a classe aplique recursos em Cotas de FIDCs que não sejam passíveis de registro em entidade
+registradora na data deste Regulamento, o ADMINISTRADOR deve contratar o serviço de custódia para a
+Carteira de Ativos.
+11.15 Os serviços de custódia qualificada das Cotas de FIDCs e dos Ativos Financeiros de Liquidez, bem
+como a guarda física dos originais dos Direitos Creditórios e dos Documentos Comprobatórios, serão prestados
+pelo CUSTODIANTE.
+11.16 São atribuições do CUSTODIANTE, observado o disposto neste Regulamento e na regulamentação
+aplicável:
+(i) realizar a liquidação física ou eletrônica e financeira das Cotas de FIDCs;
+(ii) cobrar e receber, em nome da classe, pagamentos, resgate de títulos ou qualquer outro rendimento
+relativo aos ativos da Carteira, depositando os valores recebidos diretamente em conta de titularidade
+da classe ou, se for o caso, em conta-vinculada; e
+(iii) realizar a guarda da documentação relativa ao lastro das Cotas de FIDCs.
+11.17 O CUSTODIANTE poderá subcontratar prestadores de serviços para a prestação de determinados
+serviços ao Fundo, na forma da regulamentação aplicável, observado que os prestadores de serviços
+eventualmente subcontratados não podem ser, em relação à Classe, o originador, cedente, o GESTOR,
+consultoria especializada ou partes a eles relacionadas.
+11.18 Eventuais vícios verificados nos Documentos Comprobatórios que evidenciam o lastro das Cotas de
+BTG Pactual
+26
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 27]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+FIDCs serão comunicados por escrito pelo CUSTODIANTE ao ADMINISTRADOR em até 5 (cinco) Dias Úteis
+da sua verificação, para que sejam tomadas as medidas necessárias.
+Cobrança das Cotas de FIDCs Inadimplidas
+11.19 O GESTOR, em nome da Classe, quando e se aplicável, será responsável por cobrar as Cotas de
+FIDCs Inadimplidas.
+CAPÍTULO 12 – TAXAS DE ADMINISTRAÇÃO, GESTÃO, MÁXIMA DE DISTRIBUIÇÃO, PERFORMANCE
+E MÁXIMA DE CUSTÓDIA
+Taxa de Administração
+12.1 Pelos serviços de administração, tesouraria, controladoria e escrituração, a Classe pagará a Taxa de
+Administração nos seguintes moldes: o valor correspondente a 0,08% (oito centésimos por cento) ao ano
+aplicado sobre o Patrimônio Líquido, observado o valor mínimo de: R$ 7.000,00 (sete mil reais) mensais,
+atualizado pela variação positiva do IGP-M no mês de Janeiro de cada ano.
+.
+12.1.1 Na hipótese de extinção do IGP-M, não divulgação ou impossibilidade de sua utilização, será utilizado
+o Índice Geral de Preços – Disponibilidade Interna, divulgado pela Fundação Getúlio Vargas, ou, na falta de
+ambos, pela variação do IPC – Índice de Preços ao Consumidor, divulgado pela Fundação Instituto de
+Pesquisas Econômicas – FIPE.
+12.1.2 A Taxa de Administração será calculada e provisionada todo Dia Útil à razão de 1/252 (um inteiro e
+duzentos e cinquenta e dois avos) com base no valor do Patrimônio Líquido do Dia Útil anterior.
+12.1.3 A Taxa de Administração será paga mensalmente ao ADMINISTRADOR, observado o disposto no item
+12.2 abaixo, por período vencido, até o quinto Dia Útil do mês subsequente à prestação dos serviços, a partir
+do mês em que ocorrer a primeira integralização de Cotas da Classe.
+12.2 O ADMINISTRADOR poderá estabelecer que parcelas da Taxa de Administração sejam pagas
+diretamente pela Classe aos prestadores de serviços contratados, desde que o somatório dessas parcelas não
+exceda o montante total da Taxa de Administração.
+12.3 Não serão cobradas da Classe ou dos Cotistas taxas de ingresso ou de saída.
+Taxa de Gestão
+12.4 Pelos serviços de gestão, a Classe pagará a Taxa de Gestão nos seguintes moldes: o valor
+correspondente a 0,52% (cinquenta e dois centésimos por cento) ao ano aplicado sobre o Patrimônio
+Líquido.
+BTG Pactual
+27
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 28]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+12.4.1 A Taxa de Gestão será calculada e provisionada todo Dia Útil à razão de 1/252 (um inteiro e duzentos
+e cinquenta e dois avos) com base no valor do Patrimônio Líquido do Dia Útil anterior.
+12.5 A Taxa de Gestão será paga mensalmente ao GESTOR, observado o disposto no item 12.6 abaixo,
+por período vencido, até o quinto Dia Útil do mês subsequente à prestação dos serviços, a partir do mês em
+que ocorrer a primeira integralização de Cotas da classe.
+12.6 O GESTOR poderá estabelecer que parcelas da Taxa de Gestão sejam pagas diretamente pela Classe
+aos prestadores de serviços contratados, desde que o somatório dessas parcelas não exceda o montante total
+da Taxa de Gestão.
+Taxa de Performance
+12.7 Será cobrada da Classe Taxa de Performance, a ser paga diretamente ao GESTOR, pelo método do
+passivo, correspondente a 20% (vinte por cento) da valorização do Valor Unitário das Cotas que exceder 100%
+(cem por cento) da Taxa DI, acrescida de 2,5% (dois vírgula cinco por cento) ao ano, já deduzidos os demais
+Encargos, inclusive a Taxa de Administração.
+12.7.1 Para fins do cálculo da Taxa de Performance, o Valor Unitário no momento de apuração será
+comparado à Cota Base, atualizada por 100% (cem por cento) da Taxa DI, segregando-se cada integralização
+de Cotas realizada (método do passivo), nos termos do Art. 35, do Anexo Normativo II da Resolução CVM 175
+e do Art. 29 do Anexo Normativo I da Resolução CVM 175, de modo que, caso sejam realizadas novas
+emissões de Cotas posteriormente à primeira emissão: (i) a Taxa de Performance será calculada
+separadamente para as tranches correspondentes a cada emissão de Cotas; (ii) a Taxa de Performance em
+cada data de apuração será o eventual resultado positivo entre a soma dos valores apurados para cada
+tranche.
+12.7.2 A Taxa de Performance será calculada e provisionada diariamente, por Dia Útil, sendo efetivamente
+apurada no último Dia Útil dos meses de junho e dezembro de cada ano e paga em até 10 (dez) Dias Úteis de
+referida apuração.
+12.7.3 É vedada a cobrança da Taxa de Performance quando o Valor Unitário das Cotas for inferior à Cota
+Base.
+12.8 Caso haja resgate parcial ou total de Cotas em qualquer data, será efetuada a cobrança da Taxa de
+Performance aplicável até o quinto Dia Útil do mês subsequente à data de cotização do resgate, nos termos
+expostos neste Capítulo, comparando o valor da Cota da data de cotização do resgate com o valor da Cota
+Base.
+Taxa Máxima de Custódia
+BTG Pactual
+28
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 29]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+12.9 Pelos serviços de custódia qualificada das Cotas de FIDCS e dos Ativos Financeiros de Liquidez será
+devida pela Classe, ao CUSTODIANTE, a taxa máxima de custódia corresponde a 0,03% (três centésimos por
+cento) ao ano, aplicado sobre o Patrimônio Líquido.
+Taxa Máxima de Distribuição
+12.10 A Taxa Máxima de Distribuição a ser paga ao ADMINISTRADOR observará os seguintes parâmetros,
+respeitado o limite máximo de 0,01% aplicado sobre o Patrimônio Líquido da Classe:
+12.11
+Número de Cotistas por Classe Taxa (R$ fixo)
+1-5 R$ 790,00
+6-20 R$ 1.290,00
+21-50 R$ 1.950,00
+Acima de 50 R$ 1.950,00 + R$ 50,00 por cada Cotista
+adicional
+12.11.1 A Taxa Máxima de Distribuição será calculada e provisionada todo Dia Útil à razão de 1/252 (um inteiro
+e duzentos e cinquenta e dois avos) com base no valor do Patrimônio Líquido do Dia Útil anterior.
+CAPÍTULO 13 – CUSTOS REFERENTES À DEFESA DOS INTERESSES DA CLASSE
+13.1 Sem prejuízo do disposto neste Regulamento, caso a Classe não possua recursos disponíveis, em
+moeda corrente nacional, suficientes para a adoção e manutenção, direta ou indireta, dos procedimentos
+judiciais e extrajudiciais necessários à cobrança das Cotas de FIDCs e dos Ativos Financeiros de Liquidez de
+titularidade da Classe e à defesa dos direitos, interesses e prerrogativas da Classe, a maioria dos titulares das
+Cotas, reunidos em Assembleia Especial de Cotistas, poderá aprovar o aporte de recursos à Classe, por meio
+da integralização de novas Cotas, a ser realizada por todos os titulares das Cotas para assegurar, se for o
+caso, a adoção e manutenção dos procedimentos acima referidos.
+13.2 Todos os custos e despesas referidos neste Capítulo, inclusive para salvaguarda de direitos e
+prerrogativas da Classe e/ou com a cobrança judicial e/ou extrajudicial de Cotas de FIDCs inadimplidas serão
+de inteira responsabilidade da Classe, não estando o ADMINISTRADOR, o GESTOR, os Cedentes, os
+Devedores, o CUSTODIANTE e quaisquer de suas respectivas pessoas controladoras, sociedades por estes
+direta ou indiretamente controladas, a estes coligadas ou outras sociedades sob controle comum, em conjunto
+ou isoladamente, obrigados pelo adiantamento ou pagamento de valores relacionados aos procedimentos
+referidos neste Capítulo.
+13.3 Observado o disposto no item 13.1., acima, a realização de despesas ou a assunção de obrigações,
+por conta e ordem da Classe, nos termos deste Capítulo, deverá ser previamente aprovada pelos titulares da
+maioria das Cotas reunidos na Assembleia Especial de Cotistas. Caso a realização das referidas despesas ou
+a assunção de obrigações seja aprovada na forma deste Capítulo, os Cotistas deverão definir na referida
+BTG Pactual
+29
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 30]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+Assembleia Especial de Cotistas o cronograma de integralização das novas Cotas, as quais deverão ser
+integralizadas pelos titulares das Cotas, em moeda corrente nacional, na medida em que os recursos se façam
+necessários à realização dos procedimentos deliberados na referida Assembleia Especial de Cotistas, sendo
+vedada qualquer forma de compensação pelos Cotistas.
+13.4 Na hipótese do item 13.1, nenhuma medida judicial ou extrajudicial será iniciada ou mantida pelo
+ADMINISTRADOR antes do recebimento integral do adiantamento a que se refere este Capítulo e da assunção
+pelos titulares das Cotas do compromisso de prover, na proporção de seus respectivos créditos, os recursos
+necessários ao pagamento de verba de sucumbência a que a Classe venha a ser eventualmente condenada.
+13.5 O ADMINISTRADOR, o GESTOR e o CUSTODIANTE, seus administradores, empregados e demais
+prepostos não são responsáveis por eventuais danos ou prejuízos, de qualquer natureza, sofridos pela Classe
+e pelos titulares das Cotas em decorrência da não propositura (ou prosseguimento) de medidas judiciais ou
+extrajudiciais necessárias à salvaguarda de seus direitos, garantias e prerrogativas, caso os referidos Cotistas
+não aportem os recursos suficientes para tanto, na forma prevista acima.
+13.6 Todos os valores aportados pelos Cotistas à Classe, nos termos deste Capítulo, deverão ser realizados
+em moeda corrente nacional, livres e desembaraçados de quaisquer taxas, impostos, contribuições ou
+encargos, presentes ou futuros, que incidam ou venham a incidir sobre tais pagamentos, incluindo as despesas
+decorrentes de tributos ou de contribuições incidentes sobre os pagamentos intermediários,
+independentemente de quem seja o contribuinte, de forma que a Classe receba as verbas devidas pelos seus
+valores integrais, acrescidos dos montantes necessários para que o mesmo possa honrar integralmente suas
+obrigações, nas respectivas datas de pagamento, sem qualquer desconto ou dedução, sendo expressamente
+vedada qualquer forma de compensação pelos Cotistas.
+CAPÍTULO 14 – FATORES DE RISCO
+A Carteira e, por consequência, seu patrimônio, estão submetidos a diversos riscos, incluindo, mas não se
+limitando, aos riscos abaixo relacionados. Antes de adquirir Cotas, o investidor deve ler cuidadosamente este
+Capítulo.
+I - Riscos de Mercado
+(i) Flutuação de Preços dos Ativos – Os preços e a rentabilidade dos ativos da Classe poderão flutuar em
+razão de diversos fatores de mercado, tais como variação da liquidez e alterações na política de crédito,
+econômica e fiscal, bem como em razão de alterações na regulamentação sobre a precificação de ativos que
+componham a carteira da Classe. Essa oscilação dos preços poderá fazer com que parte ou a totalidade
+daqueles ativos que integram a carteira da Classe seja avaliada por valores inferiores ao da emissão e/ou
+contabilização inicial, levando à redução do patrimônio da Classe e, consequentemente, a prejuízos por parte
+dos Cotistas.
+(ii) Alteração da Política Econômica - A Classe, as Cotas de FIDCs e os Ativos Financeiros estão sujeitos
+BTG Pactual
+30
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 31]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+aos efeitos da política econômica praticada pelo Governo Federal. O Governo Federal intervém
+frequentemente na política monetária, fiscal e cambial, e, consequentemente, também na economia do País.
+As medidas que podem vir a ser adotadas pelo Governo Federal para estabilizar a economia e controlar a
+inflação compreendem controle de salários e preços, desvalorização cambial, controle de capitais e limitações
+no comércio exterior, entre outras. As Cotas de FIDCs e os Ativos Financeiros podem ser adversamente
+afetados por mudanças nas políticas governamentais, bem como por: (i) flutuações das taxas de câmbio; (ii)
+alterações na inflação; (iii) alterações nas taxas de juros; (iv) alterações na política fiscal; e (v) outros eventos
+políticos, diplomáticos, sociais e econômicos que possam afetar o Brasil, ou os mercados internacionais. As
+medidas do Governo Federal para manter a estabilidade econômica, bem como a especulação sobre eventuais
+atos futuros do governo podem gerar incertezas sobre a economia brasileira e uma maior volatilidade no
+mercado de capitais nacional, podendo impactar negativamente o Patrimônio Líquido da Classe e a
+rentabilidade das Cotas. As Cotas de FIDCs e Ativos Financeiros estão sujeitos a oscilações nos seus preços
+em função da reação dos mercados frente a notícias econômicas e políticas, tanto no Brasil como no exterior,
+podendo ainda responder a notícias específicas a respeito dos respectivos emissores. As variações do valor
+das Cotas de FIDCs e Ativos Financeiros poderão ocorrer também em função de alterações nas expectativas
+dos participantes do mercado, podendo inclusive ocorrer mudanças nos padrões de comportamento de preços
+das Cotas de FIDCs e Ativos Financeiros sem que haja mudanças significativas no contexto econômico e/ou
+político nacional e internacional. Dessa forma, as oscilações acima referidas podem impactar negativamente o
+Patrimônio Líquido da Classe e a rentabilidade das Cotas.
+II - Riscos de Crédito
+(i) Risco de crédito das Cotas dos FIDCs e dos Ativos Financeiros integrantes da carteira da Classe. As
+Cotas dos FIDCs, bem como os Ativos Financeiros que compõem a carteira da Classe estão sujeitos à
+capacidade dos seus emissores em honrar os respectivos compromissos de pagamento de juros e principal de
+suas dívidas. Eventos que afetem as condições financeiras dos emissores de tais títulos, bem como alterações
+nas condições econômicas, legais e políticas que possam comprometer a sua capacidade de pagamento
+podem trazer impactos significativos em termos de preços e liquidez dos ativos dos referidos emissores.
+Mudanças na percepção da qualidade dos créditos dos emissores, mesmo que não fundamentadas, poderão
+trazer impactos nos preços dos títulos e valores mobiliários, comprometendo também sua liquidez.
+(ii) Risco decorrente da precificação das Cotas de FIDCs. As Cotas de FIDCs integrantes da carteira da
+Classe serão avaliadas de acordo com critérios e procedimentos estabelecidos para registro e avaliação
+conforme disposto nos Regulamentos dos FIDCs e na regulamentação em vigor. Referidos critérios poderão
+causar variações no valor da carteira da Classe, resultando em aumento ou redução do valor das Cotas.
+(iii) Amortização e resgate condicionado das Cotas. As únicas fontes de recursos da Classe para efetuar
+o pagamento da amortização e/ou resgate das Cotas são (i) o pagamento das amortizações e resgates das
+Cotas de FIDCs de propriedade da Classe e (ii) a liquidação dos Ativos Financeiros pelas respectivas
+contrapartes. Após o recebimento desses recursos e, se for o caso, depois de esgotados todos os meios
+cabíveis para a cobrança, extrajudicial ou judicial, dos referidos ativos, a Classe não disporá de quaisquer
+BTG Pactual
+31
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 32]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+outras verbas para efetuar a amortização e/ou o resgate, total ou parcial, das Cotas, o que poderá acarretar
+prejuízo aos Cotistas. Caso tal evento ocorra não será devido aos Cotistas pela Classe ou qualquer pessoa,
+incluindo o ADMINISTRADOR, o CUSTODIANTE e o GESTOR, qualquer multa ou penalidade, de qualquer
+natureza.
+(iv) Amortização e resgate condicionado das Cotas de FIDCs. As únicas fontes de recursos dos FIDCs
+para efetuar o pagamento da amortização e/ou resgate de suas cotas são liquidação: (i) dos direitos creditórios
+pelos respectivos devedores; e (ii) dos ativos financeiros pelas respectivas contrapartes. Após o recebimento
+desses recursos e, se for o caso, depois de esgotados todos os meios cabíveis para a cobrança, extrajudicial
+ou judicial, dos referidos ativos, o FIDC não disporá de quaisquer outras verbas para efetuar a amortização
+e/ou o resgate, total ou parcial, das cotas, o que poderá acarretar prejuízo aos cotistas dos FIDCs, incluindo a
+Classe. Ademais, os FIDCs estão expostos a determinados riscos inerentes aos direitos creditórios e ativos
+financeiros e aos mercados em que são negociados, incluindo a eventual impossibilidade de suas
+administradoras e gestoras alienarem os respectivos ativos em caso de necessidade, especialmente os direitos
+creditórios, devido à inexistência de um mercado secundário ativo e organizado para a negociação dessa
+espécie de ativo. Considerando‐se a sujeição da amortização e/ou resgate das Cotas de FIDCs à liquidação
+dos direitos creditórios e/ou dos ativos financeiros, conforme descrito acima, a ADMINISTRADORA, a
+GESTORA e o CUSTODIANTE estão impossibilitados de assegurar que as amortizações e/ou resgates das
+Cotas de FIDCs e, por consequência, das Cotas, ocorrerão nas datas originalmente previstas, não sendo
+devido, nesta hipótese, pela Classe ou qualquer outra pessoa, incluindo a ADMINISTRADORA, a GESTORA
+e o CUSTODIANTE, qualquer multa ou penalidade, de qualquer natureza.
+(v) Risco de Originação – Não obstante a diligência da ADMINISTRADORA, do CUSTODIANTE e da
+GESTORA na prestação de seus serviços e na esfera de suas respectivas responsabilidades, a Classe poderá
+ter dificuldade em adquirir Cotas de FIDCs em montante suficiente para atender os limites previstos em sua
+Política de Investimento.
+III - Riscos de Liquidez
+(i) Liquidez relativa aos Ativos Financeiros. Diversos motivos podem ocasionar a falta de liquidez dos
+mercados nos quais os títulos e valores mobiliários integrantes da carteira da Classe e dos FIDCs são
+negociados e/ou outras condições atípicas de mercado. Caso isso ocorra, a Classe e os FIDCs estarão sujeitos
+a riscos de liquidez dos Ativos Financeiros detidos em carteira, situação em que a Classe e os FIDCs poderão
+não estar aptos a efetuar pagamentos relativos às amortizações e resgates de suas Cotas.
+(ii) Liquidez relativa aos direitos creditórios de propriedade dos FIDCs. O investimento dos FIDCs em
+direitos creditórios apresenta peculiaridades em relação às aplicações usuais da maioria dos fundos de
+investimento brasileiros, tendo em vista que não existe, no Brasil, mercado secundário com liquidez para tais
+direitos creditórios. Caso um FIDC precise vender os direitos creditórios detidos em carteira, poderá não haver
+mercado comprador e/ou o preço de alienação de tais direitos creditórios poderá refletir essa falta de liquidez,
+causando perda patrimonial para o FIDC e, por consequência, para a Classe.
+BTG Pactual
+32
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 33]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+(iii) Insuficiência de Recursos no Momento da Liquidação da Classe – A Classe poderá ser liquidado
+antecipadamente conforme o disposto neste Regulamento. Ocorrendo a liquidação, a Classe pode não dispor
+de recursos para pagamento aos Cotistas em hipótese de, por exemplo, o pagamento das Cotas de FIDCs
+ainda não ser exigível. Neste caso, o pagamento aos Cotistas ficaria condicionado: (i) ao vencimento e
+pagamento das Cotas de FIDCs; (ii) à venda das Cotas de FIDCs a terceiros, com risco de deságio capaz de
+comprometer a rentabilidade da Classe; ou (iii) ao resgate de Cotas em Cotas de FIDCs e Ativos Financeiros,
+exclusivamente nas hipóteses de liquidação antecipada da Classe. Nas três situações, os Cotistas podem
+sofrer prejuízos patrimoniais.
+IV - Riscos de Concentração
+(i) Risco de concentração em FIDCs. Nos termos previstos neste Regulamento, a Classe deverá aplicar,
+no mínimo, 67% (sessenta e sete por cento) do seu Patrimônio Líquido em Cotas de FIDCs, sendo certo que
+a Classe poderá aplicar até 100% (cem por cento) de seu Patrimônio Líquido em cotas emitidas por um único
+FIDC. Alterações na condição econômico‐financeira e na expectativa de desempenho/resultado dos FIDCs
+podem, isolada ou cumulativamente, afetar de forma negativa o preço e/ou rendimento dos investimentos da
+Classe e, consequentemente, dos Cotistas, de forma mais severa se a Classe adotasse uma estratégia de
+investimento de maior diversificação de seus investimentos em diversos FIDCs. O risco associado às
+aplicações da Classe é diretamente proporcional à concentração das aplicações. Quanto maior a concentração
+das aplicações da Classe em um único emissor maior será a vulnerabilidade da Classe em relação ao risco de
+crédito desse emissor. Além disso, não há qualquer limitação ou restrição no Regulamento quanto a classe de
+Cotas de FIDCs que a Classe poderá aplicar. Assim, se a carteira da Classe estiver composta por cotas
+subordinadas júnior ou cotas subordinadas mezanino, a Classe estará exposta ao risco específico da
+subordinação entre as classes de cotas dos FIDCs.
+V - Riscos relativos aos FIDCs
+(i) Risco de crédito relativo aos direitos creditórios. Decorre da capacidade dos devedores dos direitos
+creditórios adquiridos pelos FIDCs em honrarem seus compromissos pontual e integralmente, conforme
+contratados. Em caso de instauração de pedido de falência, recuperação judicial, de plano de recuperação
+extrajudicial ou qualquer outro procedimento de insolvência dos devedores ou dos cedentes (coobrigados dos
+devedores), os FIDCs poderão não receber os direitos creditórios que compõem sua carteira, o que poderá
+afetar adversamente seus resultados e por consequência os resultados da Classe.
+(ii) Risco de crédito relativo aos ativos financeiros. Decorre da capacidade dos devedores e/ou emissores
+dos ativos financeiros e/ou das contrapartes dos FIDCs em operações com tais ativos. Alterações no cenário
+macroeconômico que possam comprometer a capacidade de pagamento, bem como alterações nas condições
+financeiras dos emissores dos referidos ativos e/ou na percepção do mercado acerca de tais emissores ou da
+qualidade dos créditos, podem trazer impactos significativos aos preços e liquidez dos ativos desses emissores,
+provocando perdas para os FIDCs e para os seus cotistas, incluindo a Classe. Ademais, a falta de capacidade
+e/ou disposição de pagamento de qualquer dos emissores dos ativos ou das contrapartes nas operações
+BTG Pactual
+33
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 34]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+integrantes da carteira dos FIDCs, acarretará perdas para os FIDCs, podendo esses, inclusive, incorrer em
+custos com o fim de recuperar os seus créditos, podendo, por consequência impactar negativamente os
+resultados da Classe.
+(iii) Risco Operacional. Dada a complexidade operacional própria dos fundos de investimento em direitos
+creditórios, apesar dos contratos de cobrança celebrados entre os agentes envolvidos nas operações dos
+FIDCs, podem ocorrer falhas técnicas ou erros na troca de informações entre os sistemas eletrônicos, o que,
+por sua vez, pode vir a dificultar a execução da cobrança dos documentos afetados, reduzindo os resultados
+dos FIDCs, proporcionando prejuízo para os FIDCs e, consequentemente, para seus condôminos, dentre os
+quais, a Classe.
+(iv) Direitos creditórios com taxas prefixadas. Parte dos direitos creditórios integrantes da carteira dos
+FIDCs pode ser contratada a taxas prefixadas. Na maioria dos casos, a distribuição dos resultados das carteiras
+dos FIDCs para suas cotas tem como parâmetro a Taxa DI. Caso a Taxa DI se eleve substancialmente, os
+recursos dos FIDCs poderão ser insuficientes para pagar a meta de rentabilidade dos FIDCs, no todo ou em
+parte aos cotistas dos FIDCs (dentre os quais, a Classe), não sendo possível aos FIDCs e a suas
+administradoras, nos termos da legislação em vigor, prometer ou assegurar rentabilidade a seus cotistas.
+(v) Risco de descontinuidade dos FIDCs. A política de investimento dos FIDCs estabelece que os FIDCs
+devem voltar‐se, primordialmente, à aplicação em direitos creditórios originados pelos cedentes.
+Consequentemente, a continuidade dos FIDCs pode ser comprometida, independentemente de qualquer
+expectativa por parte dos cotistas quanto ao tempo de duração de seus investimentos nos FIDCs, em função
+da falta de continuidade das operações regulares dos cedentes e da falta de capacidade destas de originar
+direitos creditórios elegíveis para os FIDCs. Tendo em vista que a política de investimentos da Classe
+estabelecida neste Regulamento determina que a Classe deve voltar‐se, principalmente, à aplicação em Cotas
+de FIDCs, a Classe poderá sofrer impactos negativos em função da descontinuidade dos FIDCs.
+(vi) Performance e riscos relacionados ao cedente. De acordo com a estrutura dos FIDCs, e durante o
+prazo de duração da Classe, ocorrerão diversas cessões de direitos creditórios pelos cedentes aos FIDCs.
+Nenhuma garantia pode ser dada de que os cedentes continuarão atuando no ramo de atividade que
+atualmente possibilitam os cedentes a originação dos direitos creditórios integrantes das carteiras dos FIDCs.
+Portanto, o patrimônio líquido dos FIDCs e, consequentemente, o Patrimônio Líquido da Classe, poderão ser
+afetados caso qualquer dos cedentes venha a interromper as atividades que resultam na originação dos direitos
+creditórios.
+(vii) Inadimplência dos devedores dos FIDCs e possível não existência de coobrigação ou garantia dos
+cedentes pela solvência dos direitos creditórios. Parte dos cedentes de direitos creditórios aos FIDCs poderá
+ser responsável somente pela obrigação e formalização dos direitos creditórios cedidos aos FIDCs, não
+assumindo quaisquer responsabilidades pelo seu pagamento ou pela solvência dos clientes. Dessa forma, na
+hipótese de inadimplência, total ou parcial, por parte dos devedores no pagamento dos direitos creditórios, os
+BTG Pactual
+34
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 35]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+FIDCs poderão sofrer impactos decorrentes do não pagamento dos valores correspondentes aos referidos
+direitos creditórios, proporcionando prejuízo para os FIDCs e, consequentemente, para seus condôminos,
+dentre os quais, a Classe.
+(viii) Falhas de procedimentos. Falhas nos procedimentos de cadastro, cobrança e fixação da política de
+crédito e controles internos adotados pelos FIDCs podem afetar negativamente a qualidade dos direitos
+creditórios passíveis de aquisição pelos FIDCs e sua respectiva cobrança, em caso de inadimplemento.
+(ix) Risco de sistemas. Dada a complexidade operacional própria dos fundos de investimento em direitos
+creditórios, não há garantia de que as trocas de informações entre os sistemas eletrônicos dos devedores,
+cedentes, e dos prestadores de serviços para os FIDCs ocorrerão livre de erros. Caso qualquer desses riscos
+venha a se materializar, a aquisição, cobrança ou realização dos direitos creditórios poderá ser adversamente
+afetada, prejudicando o desempenho da Classe.
+(x) Riscos e custos de cobrança. Os custos incorridos pelos FIDCs com os procedimentos judiciais ou
+extrajudiciais necessários à cobrança dos direitos creditórios e dos demais ativos integrantes de sua carteira e
+à salvaguarda dos direitos, interesses ou garantias de seus condôminos, são de sua inteira e exclusiva
+responsabilidade, devendo ser suportados até o limite total de seu patrimônio líquido, sempre observado o que
+seja deliberado pelos seus cotistas em Assembleia Geral. A CLASSE, a ADMINISTRADORA, a GESTORA, o
+CUSTODIANTE e quaisquer de suas respectivas pessoas controladoras, as sociedades por estes, direta ou
+indiretamente, controladas e coligadas ou outras sociedades sob controle comum, não são responsáveis, em
+conjunto ou isoladamente, pela adoção ou manutenção dos referidos procedimentos, caso os cotistas dos
+FIDCs deixem de aportar os recursos necessários para tanto.
+(xi) Risco de pré-pagamento. Os FIDCs cujas cotas serão adquiridas pela Classe poderão adquirir direitos
+creditórios que tenham uma alta taxa de pré-pagamento pelos respectivos devedores. A existência de uma alta
+taxa de pré-pagamento dos direitos creditórios de titularidade dos FIDCs pelos seus respectivos devedores
+pode implicar no recebimento, pelos FIDCs, de um valor inferior ao previamente previsto no momento de sua
+aquisição, em decorrência do desconto dos juros que seriam cobrados ao longo do período compreendido
+entre a data do pré-pagamento e a data original de vencimento do crédito ou do eventual desconto concedido
+em razão do pré-pagamento, resultando na redução da rentabilidade das Cotas de FIDCs adquiridas pela
+Classe e, consequentemente, da rentabilidade da Classe e dos Cotistas. Adicionalmente, os FIDCs podem ser
+objeto de amortização antecipada das suas cotas e de liquidação antecipada tendo em vista, principalmente,
+a ocorrência de eventos de avaliação e de eventos de liquidação no âmbito dos FIDCs. A liquidação antecipada
+dos FIDCs poderá implicar, inclusive, que a Classe receba direitos creditórios em dação em pagamento às
+Cotas de FIDCs investidas. O recebimento pela Classe de direitos creditórios em dação em pagamento das
+Cotas de FIDCs, a amortização antecipada das Cotas de FIDCs adquiridas pela Classe, a liquidação
+antecipada dos FIDCs pode gerar perdas financeiras, tendo em vista a não obtenção do retorno integralmente
+esperado para o investimento realizado pelos Cotistas na Classe, bem como dificuldade de reinvestimento do
+capital investido pelos investidores à mesma taxa estabelecida para as Cotas de FIDCs originalmente
+BTG Pactual
+35
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 36]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+adquiridas pela Classe.
+(xii) Risco de Questionamento de Validade e Eficácia da Cessão. As Cotas de FIDC e os Ativos Financeiros
+a serem adquiridos pela Classe serão transferidos por meio de registros escriturais feitos pelas respectivas
+instituições custodiantes dos referidos ativos, na condição de integrantes do sistema financeiro. Deste modo,
+uma vez que não serão adquiridos direitos creditórios, a Classe não está sujeita ao risco de questionamento
+de validade e cessão dos direitos creditórios. Os FIDCs cujas cotas serão adquiridas pela Classe poderão,
+entretanto, estar sujeitos ao risco de questionamento de validade e eficácia da cessão dos direitos creditórios
+que adquirir. A materialização do referido risco nos FIDCs poderá prejudicar a rentabilidade das Cotas de
+FIDCs adquiridas pela Classe e, consequentemente, a rentabilidade da Classe e a dos Cotistas.
+(xiii) Riscos de Fungibilidade. A Classe receberá diretamente na sua conta o pagamento da amortização e
+resgate das Cotas de FIDCs que forem adquiridas. Deste modo, uma vez que não serão adquiridos direitos
+creditórios, a Classe não está sujeita aos riscos decorrentes da ausência de segregação do fluxo de pagamento
+dos direitos creditórios. Os FIDCs cujas cotas serão adquiridas pela Classe poderão, entretanto, estar sujeitos
+aos riscos decorrentes da ausência de segregação do fluxo de pagamento dos direitos creditórios que adquirir.
+A materialização do referido risco nos FIDCs poderá prejudicar a rentabilidade das Cotas de FIDCs adquiridas
+pela Classe e, consequentemente, a rentabilidade da Classe e a dos Cotistas.
+(xiv) Risco de Originação. Os FIDCs cujas cotas serão adquiridas pela Classe poderão adquirir direitos
+creditórios que estejam sujeitos à rescisão ou à existência de vícios, inclusive de formalização, nos
+instrumentos que deram origem aos referidos direitos creditórios, principalmente com relação aos direitos
+creditórios a performar. Os FIDCs também poderão ter dificuldade em analisar e selecionar direitos creditórios
+em montante suficiente para atender ao cumprimento das metas de rentabilidade das suas cotas que forem
+adquiridas pela Classe. A rescisão ou a existência de vícios com relação aos direitos creditórios adquiridos
+pelos FIDCs, bem como a incapacidade dos FIDCs em analisar e selecionar direitos creditórios em montante
+suficiente poderá prejudicar a rentabilidade das Cotas de FIDCs adquiridas pela Classe e, consequentemente,
+rentabilidade da Classe e a dos Cotistas.
+(xv) Risco do Originador. Os FIDCs, cujas cotas serão adquiridas pela Classe poderão adquirir direitos
+creditórios que sejam decorrentes de operações realizadas nos segmentos comercial, industrial, imobiliário,
+financeiro, de hipotecas, de arrendamento mercantil e de prestação de serviços realizadas, dentre outros. Os
+devedores e originadores dos direitos creditórios que serão adquiridos pelos FIDCs estão sujeitos aos riscos
+que são inerentes ao seu segmento de atuação a exemplo da sazonalidade do referido setor, do aumento dos
+seus custos operacionais, da dificuldade em obter suprimentos para desenvolver as suas atividades, da
+concorrência de terceiros que atuam no seu mesmo segmento, da ocorrência de problemas operacionais no
+desenvolvimento de suas atividades, das responsabilidades decorrentes do descumprimento da legislação,
+principalmente a ambiental e, ainda, estão sujeitos aos fatores políticos e econômicos globais e do Brasil,
+dentre outras questões poderão afetar aos devedores e originadores dos direitos creditórios. A materialização
+dos riscos e das questões descritas no parágrafo antecedente poderá provocar uma diminuição da capacidade
+BTG Pactual
+36
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 37]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+de pagamento dos devedores e originadores dos direitos creditórios, bem como uma diminuição dos diretos
+creditórios que são originados pelos referidos devedores e ofertados aos FIDCs pelos respectivos cedentes.
+Referida diminuição de capacidade poderá resultar em inadimplemento pelos respectivos devedores e
+originadores dos direitos creditórios constantes das carteiras dos FIDCs, bem como em redução da oferta de
+direitos creditórios pelos cedentes aos FIDCs, sendo que, tais fatores poderão prejudicar a rentabilidade das
+Cotas de FIDCs adquiridas pela Classe e, consequentemente, a rentabilidade da Classe e a dos Cotistas.
+(xvi) Risco de despesas com a defesa dos direitos dos cotistas dos FIDCs – Caso os FIDCs, cujas cotas
+serão adquiridas pela Classe, não possuam recursos disponíveis suficientes para a adoção e manutenção dos
+procedimentos judiciais e extrajudiciais necessários à cobrança dos direitos creditórios e dos ativos financeiros
+de sua titularidade e à defesa dos seus direitos, interesses e prerrogativas, as instituições administradoras de
+tais FIDCs poderão exigir um novo aportes de recursos para assegurar, se for o caso, a adoção e manutenção
+dos procedimentos acima referidos. Desta forma, existe a possibilidade de a Classe ser demandada a efetuar
+novos aportes em tais FIDCs, o que poderá afetar negativamente o patrimônio da Classe.
+VI - Outros Riscos
+(i) Risco de Intervenção ou Liquidação do CUSTODIANTE – A Classe terá conta corrente no
+CUSTODIANTE. Na hipótese de intervenção ou liquidação extrajudicial deste, há possibilidade dos recursos
+ali depositados serem bloqueados e não serem recuperados para a Classe, o que afetaria sua rentabilidade e
+poderia levá-lo a perder parte do seu patrimônio.
+(ii) Risco de Alteração do Regulamento – O presente Regulamento e Anexo, em consequência de normas
+legais ou regulamentares ou de determinação da CVM, pode ser alterado independentemente da realização
+de Assembleia Geral. Tais alterações poderão afetar o modo de operação da Classe e acarretar perdas
+patrimoniais aos Cotistas.
+(iii) Risco de Governança: Caso a Classe venha a emitir novas Cotas, a proporção da participação corrente
+detida pelos Cotistas na Classe poderá ser alterada e os novos Cotistas poderão, mediante deliberação em
+Assembleia Geral e/ou Especial, aprovar modificações no Regulamento.
+(iv) Risco de Derivativos – consiste no risco de distorção de preço entre o derivativo e seu ativo objeto, o
+que pode ocasionar aumento da volatilidade da Classe, limitar as possibilidades de retornos adicionais nas
+operações, não produzir os efeitos pretendidos, bem como provocar perdas aos Cotistas. Mesmo para a
+Classe, que utiliza derivativos exclusivamente para proteção das posições detidas à vista, existe o risco da
+posição não representar um “hedge” perfeito ou suficiente para evitar perdas à Classe. A Classe poderá auferir
+patrimônio líquido negativo, havendo a necessidade de aportes adicionais de recursos.
+(v) Risco de Disseminação de Doenças Transmissíveis - A disseminação de doenças transmissíveis pelo
+mundo pode levar a uma maior volatilidade no mercado de capitais global e uma pressão recessiva na
+economia global e brasileira. O surto de doenças transmissíveis, como o da COVID-19, em uma escala
+BTG Pactual
+37
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 38]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+internacional, pode afetar a confiança do investidor e resultar em uma volatilidade esporádica no mercado de
+capitais global, o que pode ter um efeito recessivo na economia global e brasileira e afetar adversamente o
+interesse de investidores na aquisição ou manutenção de Cotas. Adicionalmente, referidos surtos podem
+resultar em restrições a viagens, utilização de transportes públicos e dispensas prolongadas das áreas de
+trabalho, o que pode ter um efeito adverso na economia global e, mais especificamente, na economia brasileira.
+Qualquer mudança material nos mercados financeiros ou na economia brasileira resultante desses eventos,
+ou dos seus desdobramentos, podem afetar adversamente os negócios e os resultados operacionais dos
+Cedentes dos FIDCs, bem como a condição financeira dos Devedores dos FIDCs. Com relação aos Cedentes
+dos FIDCs, a disseminação de doenças transmissíveis, como o surto de COVID-19, pode afetar diretamente
+suas operações. Por exemplo, a necessidade de realização de quarentena pode restringir as atividades
+econômicas das regiões afetadas no Brasil, implicando na redução do volume de negócios dos Cedentes dos
+FIDCs, dispensas temporárias de colaboradores, além de interrupções nos seus negócios, o que pode afetar
+adversamente a originação de novos Direitos Creditórios para os FIDCs. Eventos que impactem negativamente
+a originação de novos direitos creditórios para os FIDCs, tais como os descritos acima, podem prejudicar a
+continuidade da Classe. No que diz respeito aos Devedores dos FIDCs, o efeito adverso na economia global
+e brasileira ocasionado pelo surto de doenças transmissíveis, como o da COVID-19, pode afetar sua
+capacidade financeira e solvência. Como consequência, é possível que haja o aumento da inadimplência dos
+direitos creditórios integrantes das carteiras dos FIDCs, afetando negativamente os resultados da Classe e/ou
+provocando perdas patrimoniais. Por fim, com o objetivo de combater os efeitos negativos na economia trazidos
+pelo surto de doenças transmissíveis, tais como a COVID-19, é possível que o Governo Brasileiro e o mercado
+implementem medidas de estímulo, tais como prorrogação no pagamento dos direitos creditórios integrantes
+das carteiras dos FIDCs, podendo ocasionar adversamente o pagamento de tais direitos creditórios e, portanto,
+a rentabilidade da Classe.
+(vi) Risco Sistêmico. A Classe pode estar sujeito ao risco sistêmico que pode ser definido como o risco de
+investimento em títulos que não pode ser eliminado pela diversificação dos investimentos. O risco sistêmico
+pode ser entendido também como uma situação do mercado financeiro segundo a qual a possibilidade de
+fracasso de uma instituição financeira em acertar suas contas com os demais possa provocar uma reação em
+cadeia, impedindo que outras na sequência, acertem suas contas e assim por diante. Tal situação pode
+provocar uma crise no sistema financeiro como um todo, consistindo na possibilidade de quebra em cadeia de
+instituições financeiras.
+(vii) Limitação do gerenciamento de riscos. A realização de investimentos na Classe expõe o investidor aos
+riscos a que a Classe está sujeita, os quais poderão acarretar perdas para os Cotistas. Embora a
+ADMINISTRADORA e a GESTORA mantenham sistema de gerenciamento de riscos das aplicações da
+Classe, não há qualquer garantia de completa eliminação da possibilidade de perdas para a Classe e para os
+Cotistas. Em condições adversas de mercado, esse sistema de gerenciamento de riscos poderá ter sua
+eficiência reduzida.
+BTG Pactual
+38
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 39]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+(viii) Risco de Desenquadramento Tributário da Carteira: A GESTORA envidará seus melhores esforços
+para manter a composição da carteira da Classe, adequada ao tratamento tributário aplicável aos fundos de
+investimento considerados de “longo prazo” para fins tributários, procurando assim, evitar modificações que
+impliquem em alteração do tratamento tributário da Classe e dos Cotistas. No entanto, não há garantia de que
+este tratamento tributário será sempre aplicável à Classe devido a possibilidade de ser reduzido o prazo médio
+de sua carteira, em razão, entre outros motivos, da adoção de estratégias de curto prazo pela GESTORA para
+fins de cumprimento da política de investimentos da Classe e/ou proteção da carteira da Classe, bem como de
+alterações nos critérios de cálculo do prazo médio da carteira dos fundos de investimentos em direitos
+creditórios ou fundos de investimentos em cotas de fundos de investimentos creditórios pelas autoridades
+competentes. O desenquadramento tributário da carteira da Classe pode trazer prejuízo aos Cotistas.
+(ix) Inexistência de garantia de rentabilidade. As rentabilidades alvo adotadas pela Classe e por algumas
+classes ou séries de cotas são apenas uma meta estabelecida pela Classe e têm por objetivo funcionar como
+indicadores de desempenho. Dados de rentabilidade verificados no passado com relação a qualquer FIDC, ou
+à própria Classe, não representam garantia de rentabilidade futura.
+(x) Demais Riscos: O FUNDO também poderá estar sujeito a outros riscos advindos de motivos alheios
+ou exógenos ao controle da ADMINISTRADORA, tais como moratória, inadimplemento de pagamentos
+mudança nas regras aplicáveis aos ativos financeiros, mudanças impostas aos ativos financeiros integrantes
+da carteira, alteração na política monetária, aplicações ou resgates significativos.
+14.1 A Classe também poderá estar sujeito a outros riscos advindos de motivos alheios ou exógenos ao
+controle do ADMINISTRADOR, tais como moratória, inadimplemento de pagamentos, mudança nas regras
+aplicáveis aos Direitos Creditórios e Ativos Financeiros de Liquidez, alteração na política monetária, alteração
+da política fiscal aplicável à Classe, os quais poderão causar prejuízos para a Classe e para os Cotistas.
+Rio de Janeiro, 19 de julho de 2024.
+BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DISTRIBUIDORA DE TÍTULOS E VALORES
+MOBILIÁRIOS
+* * *
+BTG Pactual
+39
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 40]
+COMPLEMENTO 1
+(Ao Anexo I)
+DEFINIÇÕES APLICÁVEIS À CLASSE DE COTAS
+“ADMINISTRADOR”: BTG Pactual Serviços Financeiros S.A. Distribuidora de Títulos e Valores
+Mobiliários, instituição com sede no Município do Rio de Janeiro, Estado do Rio de Janeiro, à Praia de
+Botafogo, nº 501, 5º andar – parte, inscrita no CNPJ sob o nº 59.281.253/0001-23, autorizada a funcionar pelo
+BACEN e autorizada pela CVM para a atividade de administração de carteiras de valores mobiliários, de acordo
+com o Ato Declaratório nº 8.695, de 20 de março de 2006, ou seu sucessor a qualquer título;
+“Agência Classificadora de Risco”: é cada agência classificadora de risco contratada pela Classe para a
+classificação de risco das Cotas de cada Subclasse, conforme o caso;
+“Agente Escriturador”: O ADMINISTRADOR, o qual se encontra devidamente habilitado pela CVM para
+prestar os serviços de escrituração das Cotas, ou seu sucessor a qualquer título;
+“Anexos”: tem o significado atribuído no Art. 3, inciso IV, da Resolução CVM 175, Parte Geral;
+“Apêndice”: cada um dos apêndices que integram este Anexo, descritivos de cada Subclasse de Cotas ou de
+aspectos aplicáveis ao FUNDO;
+“Assembleia de Cotistas”: significa a Assembleia Geral de Cotistas ou a Assembleia Especial de Cotistas,
+realizadas nos termos do CAPÍTULO 4 da Parte Geral ou do CAPÍTULO 9 do Anexo I, ambos deste
+Regulamento;
+“Assembleia Especial de Cotistas”: significa a assembleia de Cotistas para a qual serão convocados apenas
+cotistas de uma Classe ou Subclasse, conforme aplicável;
+“Assembleia Geral de Cotistas”: significa a assembleia de Cotistas para a qual serão convocados todos os
+Cotistas;
+“Ativos Financeiros de Liquidez”: significam (a) moeda corrente nacional; (b) títulos públicos federais; (c)
+ativos financeiros de renda fixa de emissão ou coobrigação de instituições financeiras; (d) operações
+compromissadas, desde que lastreadas nos títulos mencionados nas alíneas (b) e (c) acima; e (e) cotas de
+classes que invistam exclusivamente nos ativos das alíneas (b) e (c) acima, incluindo fundos geridos e/ou
+administrados pelo ADMINISTRADOR, pelo CUSTODIANTE e/ou pelo GESTOR;
+“Ativos Recuperados”: termo definido no item 0 deste Anexo I;
+“Auditor Independente”: É a empresa de auditoria independente contratada pelo ADMINISTRADOR, nos
+termos deste Regulamento, ou seu sucessor a qualquer título, encarregada da revisão das demonstrações
+financeiras, das contas do FUNDO ou da Classe, conforme aplicável, e da análise de sua situação e da atuação
+do ADMINISTRADOR;
+BTG Pactual
+1
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 41]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+“B3”: é a B3 S.A. – Brasil, Bolsa, Balcão, sociedade com sede na cidade de São Paulo, Estado de São Paulo,
+na Praça Antônio Prado, nº 48, 7º andar, inscrita no CNPJ sob o nº 09.346.601/0001-25;
+“BACEN”: o Banco Central do Brasil;
+“Carteira”: a carteira de investimentos da Classe, formada por Cotas de FIDCs e Ativos Financeiros de
+Liquidez;
+“Cedente(s)”: as pessoas, físicas, jurídicas e/ou fundos de investimento que alienarem Cotas de FIDCs à
+Classe;
+“Classe”: é a classe única de cotas do FUNDO, denominada CLASSE DE INVESTIMENTO EM COTAS SOLIS
+051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS;
+“CNPJ”: Cadastro Nacional da Pessoa Jurídica;
+“Código Civil”: a Lei nº 10.406, de 10 de janeiro de 2002, conforme alterada;
+"Conta da Classe": a conta corrente de titularidade da Classe utilizada para todas as movimentações de
+recursos pela Classe, inclusive para pagamento das Obrigações da Classe;
+“Conta do FUNDO”: a conta corrente de titularidade do FUNDO, utilizada para todas as movimentações de
+recursos pelo FUNDO, inclusive para pagamento das Obrigações do FUNDO;
+“Contratos de Cessão”: os contratos de cessão de Cotas de FIDCs que serão celebrados entre a Classe cada
+um dos Cedentes, nas hipóteses em que as Cotas de FIDCs forem adquiridos por meio da cessão de créditos;
+“Cota Base”: significa, para fins de cálculo da Taxa de Performance eventualmente devida nos termos deste
+Regulamento: (i) o Valor Unitário da Cota logo após a última cobrança de Taxa de Performance efetuada; ou
+(ii) o Valor Patrimonial Unitário da Cota quando de sua integralização, nas seguintes hipóteses: (a) caso a
+Classe não tenha efetuado nenhuma cobrança de Taxa de Performance desde sua constituição; (b) para as
+Cotas integralizadas após à última cobrança de Taxa de Performance; e (c) na hipótese de o Valor Patrimonial
+Unitário da Cota quando das apurações anteriores da Taxa de Performance, ser inferior ao Valor Patrimonial
+Unitário da Cota quando de sua integralização;
+“Cotas”: as cotas de emissão da Classe, as quais possuem as mesmas características e conferem a seus
+titulares iguais direitos e obrigações, nos termos deste Regulamento;
+BTG Pactual
+2
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 42]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+“Cotas de FIDCs”: são as Cotas de FIDCs representados por cotas de emissão de Fundos Alvo, que poderão
+ser adquiridas pela Classe;
+“Cotas de FIDCs Inadimplidas”: as Cotas de FIDCs não pagas em suas respectivas datas de amortização ou
+resgate;
+“Cotistas Dissidentes”: os Cotistas dissidentes da decisão assemblear pela interrupção dos procedimentos
+de liquidação antecipada do FUNDO ou da Classe, conforme aplicável, que solicitem o resgate de suas
+respectivas Cotas, nos termos do item 10.3.1 deste Anexo;
+“Cotistas”: os titulares das Cotas, sendo que a condição de Cotista caracteriza-se pela abertura, pelo Agente
+Escriturador, de conta de depósito em nome do Cotista;
+“Critérios de Elegibilidade”: os critérios de elegibilidade descritos no item 4.7 deste Anexo;
+“CUSTODIANTE”: o o Banco BTG Pactual S.A., instituição financeira, com sede na Cidade e Estado do Rio de
+Janeiro, localizada à Praia de Botafogo, nº 501, 5º andar (parte), Torre Corcovado, Botafogo, CEP 22250-040,
+Brasil, e inscrita no CNPJ sob o nº 30.306.294/0001-45, o qual se encontra devidamente habilitado pela CVM
+para prestar os serviços de custódia qualificada dos Direitos Creditórios e demais ativos do Fundo, por meio
+do Ato Declaratório nº 7.204, de 25 de abril de 2003 ;
+“CVM”: a Comissão de Valores Mobiliários;
+“Data de Emissão”: significa cada data em que os recursos ou ativos decorrentes da integralização de Cotas
+são efetivamente colocados à disposição da Classe pelos Cotistas, a qual deverá ser, necessariamente, um
+Dia Útil;
+“Data de Aquisição”: é cada uma das datas em que a Classe adquirir Cotas de FIDCs;
+“Data de Solicitação de Resgate”: significa qualquer Dia útil em que um Cotista solicite o resgate de suas
+cotas, desde que observados os horários estabelecidos, periodicamente, pelo ADMINISTRADOR;
+“Dia Útil”: é qualquer dia exceto: (i) sábados, domingos ou feriados nacionais, no Estado ou na Cidade de São
+Paulo; e (ii) aqueles sem expediente na B3;
+“Documentos Comprobatórios”: os boletim(ns) de subscrição de Cotas de FIDCs ou qualquer outro
+documento necessário para a aquisição de Cotas de FIDCs;
+“Encargos”: os encargos do FUNDO ou da Classe, conforme aplicável, previstos no CAPÍTULO 3 da Parte
+Geral e no CAPÍTULO 3 do Anexo I, ambos deste Regulamento;
+BTG Pactual
+3
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 43]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+“Eventos de Avaliação”: os eventos de avaliação descritos no item 10.1 deste Anexo;
+“Eventos de Liquidação”: os eventos de liquidação descritos no item 10.2 deste Anexo;
+“FIDCs”: fundos de investimento em direitos creditórios, constituídos nos termos da Instrução CVM 356, de 17
+de dezembro de 2001, conforme alterada, durante o prazo de que trata o Art. 134 da Parte Geral da Resolução
+CVM 175, ou classes de fundos de investimento em direitos creditórios, constituídos nos termos da Resolução
+CVM 175, conforme aplicável;
+“FUNDO”: significa o SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+EM DIREITOS CREDITÓRIOS, inscrito no CNPJ sob o nº 44.479.980/0001-22;
+“Fundos Alvo”: são os FIDCs;
+“GESTOR”: a SOLIS INVESTIMENTOS LTDA., com sede na cidade e Estado de São Paulo, na Av. Pedroso
+de Morais, 1553 - Conj 42, Pinheiros, CEP 05.419-001, inscrita no CNPJ sob n.º 17.254.708/0001-71,
+autorizada a prestar serviço de administração de carteiras de valores mobiliários pela CVM de acordo com o
+Ato Declaratório n.º 13.427, expedido em 6 de dezembro de 2013;
+“IGP-M”: o Índice Geral de Preços – Mercado, divulgado pela Fundação Getúlio Vargas;
+“Instrução CVM 489”: Instrução nº 489 da CVM, de 14 de janeiro de 2011, conforme alterada;
+“Investidores Profissionais”: os investidores considerados profissionais, nos termos do Art. 11 da Resolução
+CVM 30;
+“Investidores Qualificados”: os investidores considerados qualificados, nos termos do Art. 12 da Resolução
+CVM 30;
+“Obrigações”: são todas as obrigações do FUNDO ou da Classe previstas neste Regulamento, na legislação
+e na regulamentação aplicáveis, incluindo, mas não se limitando a, o pagamento dos Encargos e do resgate
+das Cotas e as obrigações decorrentes das operações do FUNDO ou da Classe e de condenações judiciais,
+se houver;
+“Oferta Privada”: é toda e qualquer distribuição pública de Cotas durante o Prazo de Duração do FUNDO não
+sujeita a regulamentação ofertas de valores mobiliários, nos termos da Resolução CVM 160 e demais
+regulações aplicáveis;
+BTG Pactual
+4
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 44]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+“Oferta Pública”: é toda e qualquer distribuição pública de Cotas, não dispensada de registro, que venha a ser
+realizada durante o Prazo de Duração do FUNDO, nos termos da Resolução CVM 160, de forma direta e/ou
+por meio do mecanismo de distribuição por conta e ordem, conforme previstos na regulamentação em vigor,
+intermediadas por instituições integrantes do sistema de distribuição de valores mobiliários;
+“Patrimônio Líquido”: a soma algébrica do caixa disponível com o valor dos Direitos Creditórios e Ativos
+Financeiros de Liquidez de titularidade da Classe e eventuais valores a receber, subtraídas as exigibilidades
+referentes aos Encargos e as provisões realizadas pelo ADMINISTRADOR, nos termos deste Regulamento e
+da regulamentação aplicável;
+“Política de Investimentos”: as regras de aplicação dos recursos da Classe em Cotas de FIDCs, conforme
+previstas no CAPÍTULO 4 deste Anexo, as quais foram incialmente estabelecidas pelo GESTOR, nos termos
+do Art. 33, §1º, da Resolução CVM 175, Anexo Normativo II, não obstante as eventuais alterações do
+Regulamento por deliberação da Assembleia Geral e/ou por ato do ADMINISTRADOR, nos termos do Art. 52,
+inciso I, da Resolução CVM 175;
+“Prazo de Duração do FUNDO”: é o prazo de duração do FUNDO que, para fins de esclarecimento, é
+indeterminado;
+“Prestadores de Serviços Essenciais”: Significa o ADMINISTRADOR e o GESTOR;
+“Regulamento”: significa este regulamento do FUNDO, incluindo sua Parte Geral, eventuais Anexos,
+Apêndices e demais documentos que o integrem;
+“Resolução CVM 160”: Resolução CVM nº 160, de 13 de julho de 2022, conforme alterada;
+“Resolução CVM 175”: Resolução CVM nº 175, de 23 de dezembro de 2022, conforme alterada;
+“Resolução CVM 30”: Resolução CVM nº 30, de 11 de maio de 2021, conforme alterada;
+“Resolução CMN 5.111”: Resolução do Conselho Monetário Nacional nº 5.111, de 21 de dezembro de 2023,
+conforme alterada;
+“SELIC”: Sistema Especial de Liquidação e Custódia;
+“Semestre Civil”: os períodos compreendidos entre: (a) o 1º (primeiro) Dia Útil do mês de janeiro, inclusive, e
+o último Dia Útil do mês de junho, inclusive; e (b) o 1º (primeiro) Dia Útil do mês de julho, inclusive, e o último
+Dia Útil do mês de dezembro, inclusive;
+“Subclasse”: significa a subclasse única de Cotas;
+BTG Pactual
+5
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 45]
+Regulamento
+SOLIS 051 FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS
+CNPJ nº 44.479.980/0001-22
+“Taxa de Administração”: a taxa mensal que é devida ao ADMINISTRADOR, nos termos do item 12.1 deste
+Anexo;
+“Taxa de Gestão”: a taxa mensal que é devida ao GESTOR, nos termos do item 12.4 deste Anexo;
+“Taxa de Performance”: a taxa de performance descrita no item 12.7 deste Anexo;
+“Taxa DI”: as taxas médias diárias dos DI - Depósitos Interfinanceiros de um dia, over extra grupo, expressas
+na forma percentual ao ano, base 252 (duzentos e cinquenta e dois) Dias Úteis, calculadas e divulgadas pela
+B3, no informativo diário disponível em sua página na internet (www.b3.com.br);
+“Taxa Máxima de Custódia”: a remuneração paga pela Classe ao CUSTODIANTE pela prestação dos serviços
+de custódia;
+“Taxa Máxima de Distribuição”: taxa cobrada da Classe, representativa do montante total para remuneração
+dos distribuidores que atuem de forma contínua, cuja remuneração não seja relacionada ao valor captado em
+determinada oferta de Cotas, mas sim ao Patrimônio Líquido, expressa em percentual anual do Patrimônio
+Líquido, nos termos do item 12.10 acima deste Anexo;
+“Termo de Adesão”: documento elaborado nos termos do Art. 29 da Resolução CVM 175, por meio do qual o
+Cotista adere a este Regulamento e que deve ser firmado quando de seu ingresso no FUNDO, declarando,
+inclusive, sem se limitar a, ter pleno conhecimento dos riscos envolvidos na operação, inclusive da
+possibilidade de perda total do capital investido, e da ausência de classificação de risco das Cotas subscritas;
+“Valor Unitário”: o valor individual das Cotas, equivalente a R$ 1,00 (um real), na primeira Data de Emissão,
+calculado todo Dia Útil para efeito da definição de seu valor de integralização e resgate, observados os
+procedimentos deste Anexo.
+* * *
+BTG Pactual
+6
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+

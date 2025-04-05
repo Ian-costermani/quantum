@@ -1,0 +1,1752 @@
+[PAGINA 1]
+REGULAMENTO
+DO
+ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+_____________________
+Datado de
+24 de novembro de 2023
+_____________________
+
+[PAGINA 2]
+ÍNDICE
+DEFINIÇÕES ................................................................................................................ 4
+CONDIÇÕES GERAIS APLICÁVEIS AO FUNDO ..................................................... 13
+CAPÍTULO I - DO FUNDO ......................................................................................... 13
+CAPÍTULO II - DOS PRESTADORES DE SERVIÇO ESSENCIAIS, SUAS
+RESPONSABILIDADES, OBRIGAÇÕES E VEDAÇÕES .......................................... 13
+CAPÍTULO III - DA REMUNERAÇÃO DOS PRESTADORES DE SERVIÇOS
+ESSENCIAIS .............................................................................................................. 20
+CAPÍTULO IV - DOS ENCARGOS DO FUNDO ......................................................... 20
+CAPÍTULO V - ASSEMBLEIA GERAL DE COTISTAS .............................................. 23
+CAPÍTULO VI - DEMONSTRAÇÕES CONTÁBEIS ................................................... 26
+CAPÍTULO VII - DAS COMUNICAÇÕES ................................................................... 26
+CAPÍTULO VIII - DOS FATOS RELEVANTES ........................................................... 27
+CAPÍTULO IX - DAS INFORMAÇÕES PERIÓDICAS E EVENTUAIS........................ 29
+CAPÍTULO X - DAS DISPOSIÇÕES GERAIS ............................................................ 29
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE
+INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE ILIMITADA E
+DA CLASSE ÚNICA [RESPONSABILIDADE LIMITADA] ......................................... 31
+CAPÍTULO I - DA CLASSE ........................................................................................ 31
+CAPÍTULO II - DO OBJETIVO DA CLASSE E DA POLÍTICA DE INVESTIMENTO .. 31
+CAPÍTULO III - DOS CRITÉRIOS DE ELEGIBILIDADE[E DAS CONDIÇÕES DE
+CESSÃO] ................................................................................................................... 33
+CAPÍTULO IV - DAS SUBCLASSES DE COTAS E DA SUBORDINAÇÃO............... 35
+CAPÍTULO V - DA EMISSÃO, SUBSCRIÇÃO, INTEGRALIZAÇÃO E VALOR DAS
+COTAS ....................................................................................................................... 35
+CAPÍTULO VI - AMORTIZAÇÃO E RESGATE DAS COTAS .................................... 36
+CAPÍTULO VII - NEGOCIAÇÃO DAS COTAS ........................................................... 37
+CAPÍTULO VIII - DA RESPONSABILIDADE DOS COTISTAS E REGIME DE
+INSOLVÊNCIA ........................................................................................................... 37
+CAPÍTULO IX - DOS DEMAIS PRESTADORES DE SERVIÇO ................................. 38
+CAPÍTULO X - REMUNERAÇÃO DOS PRESTADORES DE SERVIÇO ................... 40
+CAPÍTULO XI - DOS ENCARGOS DA CLASSE ....................................................... 41
+CAPÍTULO XII - DA ORDEM DE ALOCAÇÃO DE RECURSOS ................................ 42
+CAPÍTULO XIII - PATRIMÔNIO LÍQUIDO E METODOLOGIA DE AVALIAÇÃO DOS
+ATIVOS ...................................................................................................................... 42
+
+[PAGINA 3]
+CAPÍTULO XIV - ASSEMBLEIA ESPECIAL DE COTISTAS ..................................... 43
+CAPÍTULO XV - DOS EVENTOS DE AVALIAÇÃO ................................................... 44
+CAPÍTULO XVI - DOS EVENTOS DE LIQUIDAÇÃO E DA LIQUIDAÇÃO
+ANTECIPADA DA CLASSE ....................................................................................... 45
+CAPÍTULO XVII - FATORES DE RISCO .................................................................... 47
+ANEXO II - MODELOS DE SUPLEMENTO ............................................................... 55
+ANEXO III - PARÂMETROS PARA A VERIFICAÇÃO DO LASTRO POR
+AMOSTRAGEM ......................................................................................................... 57
+
+[PAGINA 4]
+DEFINIÇÕES
+Os termos e expressões utilizados no Regulamento e nos Anexos, quando iniciados por
+letra maiúscula, têm o significado a eles atribuídos no glossário abaixo. Além disso, (i)
+sempre que exigido pelo contexto, as definições contidas neste Regulamento e em seus
+Anexos aplicar-se-ão tanto no singular quanto no plural e o gênero masculino incluirá o
+feminino e vice-versa; (ii) referências a qualquer documento ou outros instrumentos
+incluem todas as suas alterações, substituições, consolidações e respectivas
+complementações, salvo se expressamente disposto de forma diferente; (iii) referências
+a disposições legais serão interpretadas como referências às respectivas disposições
+conforme alteradas, estendidas, consolidadas ou reformuladas; (iv) salvo se de outra
+forma expressamente estabelecido neste Regulamento ou em seus Anexos, referências
+a cláusulas ou anexos aplicam-se a cláusulas e anexos deste Regulamento; e (v) todas
+as referências a quaisquer partes incluem seus sucessores, representantes e
+cessionários autorizados.
+“Administradora” significa a TRUSTEE DISTRIBUIDORA DE
+TÍTULOS E VALORES MOBILIÁRIOS LTDA.,
+instituição financeira com sede na cidade de São
+Paulo, Estado de São Paulo, na Avenida Brigadeiro
+Faria Lima, 3.477, 11º andar, Torre Norte, Itaim Bibi,
+inscrita no CNPJ sob o nº 67.030.395/0001-46,
+autorizada pela CVM para o exercício profissional
+de administração de carteira por meio do Ato
+Declaratório nº. 12.691, de 16 de novembro de
+2012, ou quem venha a substituí-la.
+“Agência Classificadora de significa cada agência classificadora de risco de
+Risco” primeira linha, devidamente qualificada para a
+prestação de tais serviços e registrada perante a
+CVM, que venha a ser contratada pela Classe,
+mediante indicação do GESTOR, para realizar a
+classificação de risco das Cotas e prestar os demais
+serviços indicados no Regulamento.
+“Agente de Cobrança” significa a sociedade que venha a ser contratada
+pela Classe para prestar os serviços de cobrança
+descritos no Regulamento.
+
+[PAGINA 5]
+“Amortização” significa a amortização das Cotas a ser realizada em
+cada Data de Pagamento, observado o cronograma
+constante dos Suplementos, bem como eventual
+carência neles descrita, ou mediante autorizado
+pelos Cotistas reunidos em Assembleia Geral.
+“Anexos Normativo II” significa o Anexo Normativo II à Resolução CVM
+175 (conforme abaixo definido).
+“Anexos” significa, conjuntamente, todos os anexos do
+Regulamento, incluindo, sem limitação, aqueles
+relativos ao anexo descritivo das características da
+Classe, aos modelos de suplemento e aos
+Parâmetros de Amostragem.
+"Assembleia de Cotistas" Significa a Assembleia Especial de Cotistas ou a
+Assembleia Geral de Cotistas, sem distinção.
+"Assembleia Especial de Significa a Assembleia para a qual são convocados
+Cotistas" somente os Cotistas de determinada Classe ou
+Subclasse de Cotas, se houver.
+“Assembleia Geral” significa a Assembleia para a qual são convocados
+todos os Cotistas do FUNDO;
+“Ativos Financeiros” tem o significado que lhe atribuído na Cláusula 2.13
+do Anexo I deste Regulamento;
+“Auditor Independente” significa a empresa de auditoria independente a ser
+contratada pela Classe, devidamente habilitada pela
+CVM, para realizar a auditoria das demonstrações
+contábeis e prestar os demais serviços indicados no
+Regulamento;
+“BACEN” significa o Banco Central do Brasil.
+“B3” significa a B3 S.A. – Brasil, Bolsa, Balcão.
+
+[PAGINA 6]
+“Cedentes” significa os cedentes e/ou endossantes que
+realizam a transferência de Direitos de Crédito à
+Classe por meio de celebração de Contrato de
+Cessão.
+“Chamada de Capital” significa cada chamada de capital aos Cotistas para
+aportar recursos na Classe, mediante integralização
+parcial ou total das Cotas subscritas pelos
+respectivos Cotistas, nos termos dos respectivos
+boletins de subscrição.
+“Classe” É a Classe Única de Cotas de Emissão do FUNDO.
+“CNPJ” significa o Cadastro Nacional da Pessoa Jurídica do
+Ministério da Fazenda.
+“Código Civil” significa a Lei nº 10.406, de 10 de janeiro de 2002,
+conforme alterada.
+“Condições de Aquisição” significa as condições que deverão ser
+integralmente atendidas para que a Classe possa
+adquirir Direitos de Crédito, conforme descritas no
+Regulamento.
+“Consultora Especializada” significa a sociedade que venha ser contratada pela
+Classe para prestar os serviços de consultoria
+especializada descritos no Regulamento
+“Conta da Classe” significa a conta corrente de titularidade da Classe
+junto ao Custodiante, a qual será utilizada para
+depósito dos recursos decorrentes da liquidação dos
+Direitos de Crédito pelas suas respectivas
+Devedoras, para a realização da liquidação referente
+às Cotas, para o pagamento dos encargos da Classe
+e para a aplicação em Direitos de Crédito e Ativos
+Financeiros, dentre outros termos e condições
+estabelecidos no Regulamento.
+[“Contrato de Cobrança”] significa o contrato que venha a ser celebrado entre
+a Classe e o Agente de Cobrança, a fim de
+formalizar a contratação do Agente de Cobrança e
+
+[PAGINA 7]
+disciplinar os termos e condições aplicáveis às suas
+atividades
+“Contratos de Distribuição” significa os contratos de colocação de Cotas a ser
+celebrado entre a Classe, representada pelo
+GESTOR, e um ou mais Distribuidores, a fim de
+formalizar a contratação de tais Distribuidores e
+disciplinar os termos e condições aplicáveis a cada
+distribuição de Cotas.
+“Contratos de Cessão” significa os contratos de cessão civil, termos de
+promessa de endosso, termos de endosso e/ou
+termos de cessão a serem celebrados entre a
+Classe, representada pelo GESTOR, e respectivos
+Cedentes, com objetivo de formalizar e regular os
+termos e condições aplicáveis à transferência de
+determinados Direitos de Crédito à Classe.
+“Cotas” significa a conta corrente de titularidade da Classe
+junto ao Custodiante, a qual será utilizada para
+depósito dos recursos decorrentes da liquidação
+dos Direitos de Crédito pelas suas respectivas
+Devedoras, para a realização da liquidação
+referente às Cotas, para o pagamento, da
+Amortização e do Resgate das Cotas, para o
+pagamento dos encargos da Classe e para a
+aplicação em Direitos de Crédito e Ativos
+Financeiros, dentre outros termos e condições
+estabelecidos no Regulamento.
+“Cotista” significa um titular de Cotas, indistintamente.
+“Critérios de Elegibilidade” significa os critérios a serem verificados pelo
+GESTOR no momento de cada aquisição de
+Direitos de Crédito pela Classe, conforme
+especificados no Regulamento.
+“Custodiante” Significa a TRUSTEE DISTRIBUIDORA DE
+TÍTULOS E VALORES MOBILIÁRIOS LTDA., já
+
+[PAGINA 8]
+qualificada, ou quem venha a substituí-la, a qual
+prestará serviços de custódia, tesouraria e
+escrituração ao FUNDO e à Classe, na forma
+prevista no Regulamento e nas disposições legais e
+regulatórias aplicáveis.
+“CVM” significa a Comissão de Valores Mobiliários.
+“Data da 1ª Integralização de significa a data em que ocorrer a primeira
+Cotas” integralização de Cotas e, consequentemente, o
+efetivo ingresso de recursos no Patrimônio Líquido
+da Classe.
+“Data de Pagamento” significa cada data fixada nos Suplementos para
+que sejam efetuados os pagamentos da
+Amortização, da Remuneração das Cotas,
+conforme estabelecido no Regulamento.
+“Dia Útil” significa qualquer dia, de segunda a sexta-feira,
+exceto (i) feriados ou dias em que, por qualquer
+motivo, não houver expediente comercial ou
+bancário no Estado ou na sede social da
+ADMINISTRADORA, bem como (ii) feriados de
+âmbito nacional.
+“Distribuidores” Significa as instituições intermediárias que venham
+a ser contratadas pela Classe, representada pelo
+GESTOR, para realizar a colocação das Cotas junto
+a investidores, nos termos previstos nos respectivos
+Contratos de Distribuição.
+“Devedoras” significa, conjuntamente, as pessoas jurídicas
+devedoras (sacados, p. ex.) ou coobrigadas ao
+pagamento dos Direitos de Crédito.
+
+[PAGINA 9]
+“Direitos de Crédito” significa todo e qualquer direito de crédito passível
+de ser adquirido por classes de cotas de emissão
+de fundos de investimento em direitos creditórios
+com as características da Classe, nos termos da
+Resolução CVM 175, os quais serão adquiridos dos
+Cedentes, por meio da celebração de Contratos de
+Cessão, ou diretamente das Devedoras, por meio
+da aquisição de Títulos.
+“Direitos Creditórios Não Direitos creditórios definidos no art. 2º, XIII c/c
+Padronizados” §1º, I, do Anexo Normativo II da Resolução
+CVM 175, também passíveis de aquisição pelo
+Fundo e/ou pela Classe.
+“Documentos significa os documentos comprobatórios dos
+Comprobatórios” Direitos de Crédito adquiridos pela Classe,
+envolvendo todos os instrumentos jurídicos,
+contratos, inclusive relativos a garantias, ou outros
+documentos representativos dos Direitos de Crédito
+adquiridos, bem como todos os demais documentos
+suficientes à comprovação da existência, da
+validade e da cobrança dos Direitos de Crédito,
+inclusive pela via judicial ou arbitral, conforme
+aplicável.
+“Entidade Registradora” Entidades criadas pela Resolução nº 264 do
+BACEN, de 25 de novembro de 2022, junto às quais
+os Direitos de Crédito poderão ser registrados,
+conforme disposto no Regulamento, e que não
+podem ser parte relacionada ao GESTOR ou da
+Consultora Especializada.
+“Eventos de Avaliação” significa os eventos definidos no Capítulo XV do
+Anexo I do Regulamento, cuja ocorrência enseja a
+imediata convocação da Assembleia Geral para
+deliberar se os respectivos eventos deverão ser
+considerados – ou não – Eventos de Liquidação.
+
+[PAGINA 10]
+“Eventos de Liquidação” significa os definidos no Capítulo XVI do Anexo I do
+Regulamento, cuja ocorrência enseja a imediata
+convocação da Assembleia Geral para deliberar
+sobre a liquidação da Classe, bem como os
+procedimentos a ela relativos.
+“Fundo” significa o ALPE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS RESPONSABILIDADE
+ILIMITADA E DA CLASSE ÚNICA, devidamente
+registrado junto à CVM.
+“Gestora” significa a CCF INVESTIMENTOS LTTDA, com
+sede na cidade de Itu e Estado de São Paulo, na
+Avenida Antônio Gazzola nº 1001, 3º andar – Bairro
+Itu Noco Centro, inscrita no CNPJ nº
+199.408.687/001-27, autorizada pela CVM para o
+exercício profissional de gestão de carteira de
+fundos de investimento, por meio do Ato
+Declaratório nº 13.540, de 24 de fevereiro de 2014,
+ou quem venha a substituí-la, a qual realizará a
+gestão da carteira da Classe na qualidade de
+Prestador de Serviço Essencial.
+“Grupo Econômico” significa, com relação a uma pessoa, seus
+respectivos controladores e empresas controladas,
+sob controle comum e coligadas.
+“IGP-M” significa o Índice Geral de Preços do Mercado,
+divulgado pela Fundação Getúlio Vargas, ou outro
+índice que venha a substituí-lo.
+“Índices Referenciais” significa, conjuntamente, o Índice Referencial das
+Cotas.
+“Instituições Autorizadas” significa qualquer das seguintes instituições
+financeiras: (i) Banco Bradesco S.A.; (ii) Banco
+Santander (Brasil) S.A.; (iii) Banco do Brasil S.A.;
+(iv) Caixa Econômica Federal; ou (v) Banco Itaú
+Unibanco S.A., desde que possua classificação de
+risco de crédito de longo prazo, atribuída pela
+
+[PAGINA 11]
+Agência Classificadora de Risco, igual ou superior
+ao maior entre (a) a mais elevada classificação de
+risco atribuída às Cotas Seniores; e (b) “br.A” (ou
+equivalente).
+“Investidores Qualificados” significa todos os investidores profissionais listados
+no Art. 12 da Resolução CVM nº 30.
+“Investidores Profissionais” significa todos os investidores profissionais listados
+no Art. 11 da Resolução CVM 30.
+“IPCA” Significa o Índice Nacional de Preços ao
+Consumidor Amplo, calculado pelo Instituto
+Brasileiro de Geografia e Estatística.
+“Parâmetros de Amostragem” significa o modelo estatístico consistente e passível
+de verificação e os demais parâmetros a serem
+observados pelo prestador de serviço responsável
+pela verificação do lastro dos Direitos Creditórios,
+conforme previstos no Anexo III deste Regulamento.
+“Patrimônio Líquido” significa o patrimônio líquido da Classe, apurado na
+forma do Regulamento.
+“Política de Investimentos” significa a política de investimento da Classe,
+conforme descrita no Regulamento.
+“Prestadores de Serviço significa, conjuntamente, a ADMINISTRADORA e o
+Essenciais” GESTOR.
+“Preço de Aquisição” significa o preço a ser efetivamente pago pela
+Classe ao respectivo Cedente ou à respectiva
+Devedora para fins da aquisição de Direitos de
+Crédito.
+“Regulamento” significa o Regulamento do FUNDO, incluindo, para
+todos os fins e feitos, todos os seus Anexos e
+respectivos Suplementos.
+
+[PAGINA 12]
+“Resolução CVM 30” significa a Resolução da CVM n° 30, de 11 de maio
+de 2021, conforme alterada.
+“Resolução CVM 160” significa a Resolução da CVM nº 160, de 13 de julho
+de 2022.
+“Resolução CVM 175” significa a Resolução da CVM nº 175, de 23 de
+dezembro de 2022, conforme alterada.
+“Resgate” significa o último pagamento de amortização de
+Cotas ou seu resgate por ocasião da liquidação
+antecipada da Classe, conforme disciplinado no
+Regulamento.
+“SCR” Sistema de Informações de Créditos do BACEN
+“Suplementos” significa, em conjunto, o Suplemento das Cotas.
+“Taxa de Administração” significa a remuneração devida pela Classe à
+ADMINISTRADORA, conforme especificada no
+Regulamento.
+“Taxa de Gestão” significa a remuneração devida pela Classe ao
+GESTOR, conforme especificada no Regulamento.
+“Títulos” significa os títulos de crédito ou títulos de dívida
+emitidos pelas Devedoras e representativos de
+Direitos de Crédito a serem adquiridos pela Classe.
+
+[PAGINA 13]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+REGULAMENTO DO
+ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE
+ILIMITADA E DA CLASSE ÚNICA
+CONDIÇÕES GERAIS APLICÁVEIS AO FUNDO
+CAPÍTULO I - DO FUNDO
+1.1. ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+RESPONSABILIDADE ILIMITADA E DA CLASSE ÚNICA (“FUNDO”), é um FUNDO de
+investimento em direitos creditórios, constituído sob a forma de condomínio de natureza
+especial, com prazo indeterminado de duração, regido pelo presente Regulamento, seus
+Anexos, seus respectivos Suplementos, disciplinado pela Resolução nº 175 e seu Anexo
+Normativo II, e pelas demais disposições legais e regulamentares que lhe forem aplicáveis.
+1.2. O FUNDO contará com uma única classe de Cotas cujas características encontram-
+se descritas no Anexo I ao presente Regulamento (a "Classe").
+1.3. O FUNDO é constituído por deliberação conjunta dos Prestadores de Serviços
+Essenciais, os quais foram os responsáveis pela aprovação, no mesmo ato, do Regulamento.
+1.4. Nos termos das Regras e Procedimentos ANBIMA para Classificação do FIDC nº 08,
+de 23 de maio de 2019, da ANBIMA, o FUNDO classifica-se como Financeiro.
+1.5. Os termos e expressões constantes deste Regulamento, de seus Anexos e de seus
+Suplementos, indicados em letra maiúscula, no singular ou no plural, terão os significados
+atribuídos nas "Definições", conforme descritas neste Regulamento.
+CAPÍTULO II - DOS PRESTADORES DE SERVIÇO ESSENCIAIS, SUAS
+RESPONSABILIDADES, OBRIGAÇÕES E VEDAÇÕES
+2.1. As atividades de administração fiduciária, [custódia dos ativos integrantes da carteira
+do FUNDO], controladoria, escrituração [e distribuição] de Cotas do FUNDO serão exercidas
+pela ADMINISTRADORA. A ADMINISTRADORA tem poderes para praticar os atos
+necessários à administração do FUNDO, na sua respectiva esfera de atuação.
+2.2. Incluem-se entre as obrigações da ADMINISTRADORA, sem prejuízo de outras
+obrigações legais e regulamentares:
+
+[PAGINA 14]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+(i) contratar, em nome do FUNDO, com terceiros devidamente habilitados e
+autorizados, os seguintes serviços, se, conforme o caso, tais serviços não sejam
+prestados diretamente pela ADMINISTRADORA:
+a. tesouraria, controle e processamento dos ativos;
+b. escrituração das cotas; e
+c. auditoria independente, nos termos do art. 69 da Resolução CVM nº 175;
+d. registro de Direitos de Crédito em Entidade Registradora;
+e. custódia para os Direitos de Crédito que não sejam passíveis de registro em
+Entidade Registradora;
+f. custódia de valores mobiliários, se for o caso;
+g. guarda da documentação que constitui o lastro dos Direitos de Crédito, a qual
+pode se dar por meio físico ou eletrônico; e
+h. liquidação física ou eletrônica e financeira dos Direitos de Crédito.
+(ii) diligenciar para que sejam mantidos, às suas expensas, atualizados e em
+perfeita ordem:
+a. o registro de Cotistas;
+b. o livro de atas das Assembleias de Cotistas;
+c. o livro ou lista de presença de Cotistas;
+d. os pareceres do Auditor Independente; e
+e. os registros contábeis referentes às operações e ao patrimônio do FUNDO.
+(iii) solicitar, se for o caso, a admissão à negociação das Cotas em mercado
+organizado;
+(iv) pagar a multa cominatória às suas expensas, nos termos da legislação vigente,
+por cada dia de atraso no cumprimento dos prazos previstos na regulamentação
+aplicável;
+(v) elaborar e divulgar as informações periódicas e eventuais da Classe;
+(vi) manter atualizada junto à CVM a lista de todos os prestadores de serviços
+contratados pelo FUNDO, inclusive os prestadores de serviços essenciais, bem como
+as demais informações cadastrais do FUNDO e suas classes de cotas;
+
+[PAGINA 15]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+(vii) manter serviço de atendimento ao cotista, responsável pelo esclarecimento de
+dúvidas e pelo recebimento de reclamações, conforme definido no regulamento;
+(viii) manter serviço de atendimento ao Cotista, responsável pelo esclarecimento de
+dúvidas e pelo recebimento de reclamações, conforme definido neste Regulamento;
+(ix) monitorar as hipóteses de liquidação antecipada;
+(x) observar as disposições constantes deste Regulamento;
+(xi) cumprir as deliberações da Assembleia de Cotistas;
+(xii) monitorar o cumprimento integral pelo FUNDO dos limites, índices e critérios
+referidos neste Regulamento.
+2.3. Além das obrigações acima previstas, cabe à ADMINISTRADORA:
+(i) sem prejuízo da observância dos procedimentos relativos às demonstrações
+contábeis, manter, separadamente, registros com informações completas sobre toda
+e qualquer modalidade de negociação realizada entre a ADMINISTRADORA, o
+GESTOR, o Custodiante, a Entidade Registradora, a Consultora Especializada e suas
+respectivas partes relacionadas, de um lado; e a Classe, de outro;
+(ii) encaminhar ao Sistema de Informações de Créditos do Banco Central do Brasil
+- SCR documento composto pelos dados individualizados de risco de crédito
+referentes a cada operação de crédito, conforme modelos disponíveis na página do
+BACEN na rede mundial de computadores;
+(iii) obter autorização específica da Devedora, passível de comprovação, para fins
+de consulta às informações constantes do SCR; e
+(iv) caso a Classes adquira precatórios federais, conforme previstos no inciso II do
+§1º do Artigo 2º do Anexo Normativo II, monitorar e informar, imediatamente, via
+comunicado ao mercado ou fato relevante, a depender da relevância, sobre quaisquer
+eventos de reavaliação de tais ativo.
+2.3.1. O documento referido no item (ii) acima deve ser encaminhado mensalmente, em até
+10 (dez) Dias Úteis após o encerramento do mês a que se referirem.
+
+[PAGINA 16]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+2.4. Os prestadores de serviço eventualmente subcontratados pela Administradora
+para realização dos serviços de custódia não podem ser, em relação à Classe,
+originador, Cedente, Gestora, Consultora Especializada ou respectivas partes
+relacionadas.
+2.5. Nos termos do artigo 32, §2º do Anexo Normativo II da RCVM 175, o cedente
+dos direitos creditórios pode ser contratado pelo gestor, em nome do fundo, para
+realizar a cobrança de créditos vencidos e não pagos.
+2.6. A atividade de gestão da carteira de Direitos de Crédito e Ativos Financeiros será
+realizada pelo GESTOR. Observadas as limitações legais e as previstas na regulamentação
+aplicável, o GESTOR tem poderes para praticar os atos necessários à gestão da carteira de
+Direitos de Crédito e Ativos Financeiros, na sua respectiva esfera de atuação.
+2.7. Incluem-se entre as obrigações do GESTOR, sem prejuízo de outras obrigações
+legais e regulamentares:
+(i) contratar, em nome do FUNDO, com terceiros devidamente habilitados e
+autorizados, os seguintes serviços, se, conforme o caso, tais serviços não sejam
+prestados diretamente pelo GESTOR:
+a. intermediação de operações para a carteira de Direitos de Crédito e Ativos
+Financeiros;
+b. distribuição de Cotas;
+c. consultoria de investimentos;
+d. classificação de risco por Agência Classificadora de Risco;
+e. formador de mercado de classe fechada; e
+f. cogestão da carteira de Direitos de Crédito e Ativos Financeiros.
+(ii) estruturar o FUNDO e/ou a Classe, considerando, no mínimo, o conjunto das
+seguintes atividades:
+a. estabelecer a Política de Investimento;
+b. estimar a inadimplência da carteira de Direitos de Crédito e, se for o caso,
+estabelecer o Índice de Subordinação;
+c. estimar o prazo médio ponderado da carteira de Direitos de Crédito;
+d. estabelecer como se darão os fluxos financeiros derivados dos Direitos de
+Crédito; e
+
+[PAGINA 17]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+e. estabelecer hipóteses de liquidação antecipada que devem constar do
+Regulamento.
+(iii) executar a Política de Investimentos, devendo analisar e selecionar os Direitos
+de Crédito e Ativos Financeiros para a carteira da Classe;
+(iv) verificar o enquadramento dos Direitos de Crédito à Política de Investimento,
+compreendendo, no mínimo, a validação dos Direitos de Crédito aos Critérios de
+Elegibilidade e a observância dos requisitos de composição e diversificação da
+carteira, de forma individualizada ou por amostragem, utilizando modelo estatístico
+consistente e passível de verificação;
+(v) caso aplicável, avaliar a aderência do risco de performance dos Direitos de
+Crédito à Política de Investimentos;
+(vi) registrar os Direitos de Crédito na Entidade Registradora da Classe ou entregá-
+los ao Custodiante ou à ADMINISTRADORA, conforme o caso;
+(vii) na hipótese de ocorrer substituição de Direitos de Crédito, por qualquer motivo,
+diligenciar para que a relação entre risco e retorno da carteira de Direitos de Crédito
+não seja alterada, nos termos da Política de Investimentos;
+(viii) efetuar a correta formalização dos documentos relativos à cessão dos Direitos
+de Crédito; e
+(ix) sem prejuízo de outros parâmetros estabelecidos no Regulamento, monitorar:
+a. os Índices de Subordinação;
+b. a adimplência da carteira de Direitos de Crédito e, em relação aos Direitos de
+Crédito vencidos e não pagos, diligenciando para que sejam adotados os
+procedimentos de cobrança, observado que essa última obrigação inexiste no
+caso de hipóteses de dispensa previstas no Regulamento; e
+c. a taxa de retorno dos Direitos de Crédito, considerando, no mínimo,
+pagamentos, pré-pagamentos e inadimplência.
+(x) na gestão de Classes destinadas ao público em geral ou a investidores
+qualificados que aplicam recursos em precatórios federais:
+
+[PAGINA 18]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+a. se certificar acerca da inexistência de impugnações, podendo contratar
+serviços de advocacia em nome do FUNDO e às expensas da classe, para
+atuar na defesa dos interesses referentes aos precatórios, incluindo
+representação judicial e monitoramento de tais direitos creditórios; e
+b. previamente a cada aquisição de precatórios, possuir o ofício requisitório e a
+certidão de remessa do precatório ao Tribunal Regional Federal, ou o
+comprovante de consulta do precatório na página eletrônica do tribunal.
+(xi) informar à ADMINISTRADORA de imediato, caso ocorra qualquer alteração
+em prestador de serviço por ele contratado.
+2.7.1. As atividades descritas nos itens "a" e "b" do inciso (i) da Cláusula 2.7 acima podem
+ser prestados pelo GESTOR e/ou pela ADMINISTRADORA, observada a regulamentação
+aplicável às referidas atividades.
+2.7.2. Os serviços que tratam os itens "c" a "f" do inciso (i) da Cláusula 2.7 acima somente
+são de contratação obrigatória pelo GESTOR caso assim disposto no Regulamento ou
+deliberado pela Assembleia de Cotistas da Classe.
+2.7.3. Nos casos de contratação de cogestor, o contrato deve definir claramente as
+atribuições de cada gestor, o que inclui, no mínimo, o mercado específico de atuação de cada
+gestor e a classe ou classes de cotas objeto da cogestão.
+2.7.4. O GESTOR pode contratar outros serviços em benefício da Classe, que não estejam
+listados nos itens do inciso (i) da Cláusula 2.7 acima, observado que, nesse caso, (i) a
+contratação não ocorre em nome do FUNDO, salvo previsão no Regulamento ou aprovação
+em Assembleia de Cotistas; e (ii) caso o prestador de serviço contratado não seja um
+participante de mercado regulado pela CVM ou o serviço prestado ao FUNDO não se
+encontre dentro da esfera de atuação da referida autarquia, o GESTOR deve fiscalizar as
+atividades do terceiro contratado relacionadas ao FUNDO.
+2.8. Compete ao GESTOR negociar os Direitos de Crédito e/ou Ativos Financeiros da
+carteira, bem como firmar, quando for o caso, todo e qualquer contrato ou documento relativo
+à negociação de tais ativos, qualquer que seja a sua natureza, representando a Classe para
+essa finalidade.
+2.9. O GESTOR deve encaminhar à ADMINISTRADORA, nos 5 (cinco) Dias Úteis
+subsequentes à sua assinatura, uma cópia de cada documento que firmar em nome da
+Classe.
+
+[PAGINA 19]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+2.10. As ordens de compra e venda de Direitos de Crédito ou Ativos Financeiros devem
+sempre ser expedidas pelo GESTOR com a identificação precisa do FUNDO e, se for o caso,
+da Classe em nome da qual devem ser executadas.
+2.11. É vedado aos Prestadores de Serviços Essenciais, conforme aplicável, em suas
+respectivas esferas de atuação, praticar os seguintes atos em nome do FUNDO, em relação
+a qualquer Classe:
+(i) receber depósito em conta corrente que não seja a conta da Classe ou conta
+vinculada;
+(ii) contrair ou efetuar empréstimos, salvo nas hipóteses previstas nos arts. 113,
+inciso V, e 122, inciso II, alínea “a”, item 3 da Resolução CVM 175;
+(iii) vender Cotas à prestação, sem prejuízo da possibilidade de integralização a
+prazo de Cotas subscritas;
+(iv) garantir rendimento predeterminado aos Cotistas;
+(v) utilizar recursos da Classe para pagamento de seguro contra perdas
+financeiras de Cotistas;
+(vi) praticar qualquer ato de liberalidade;
+(vii) aceitar que as garantias em favor da Classe sejam formalizadas em nome de
+terceiros que não representem o FUNDO, ressalvada a possibilidade de formalização
+de garantias em favor da ADMINISTRADORA, do GESTOR ou terceiros que
+representem o FUNDO como titular da garantia, que devem diligenciar para segregá-
+las adequadamente dos seus próprios patrimônios.
+2.12. A vedação de que trata o item (vii) da Cláusula 2.11 acima é inaplicável no âmbito de
+emissões de valores mobiliários, nas quais a garantia é constituída em prol da comunhão de
+investidores, que são representados por um agente de garantia.
+2.13. Os Prestadores de Serviços Essenciais, o Custodiante e os demais prestadores de
+serviço contratados respondem perante a CVM (conforme definidos no Anexo da Classe), os
+Cotistas e quaisquer terceiros, na esfera de suas respectivas competências, sem
+solidariedade entre si ou com o FUNDO, por seus próprios atos e omissões contrários à lei,
+
+[PAGINA 20]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+ao presente Regulamento ou às disposições regulamentares aplicáveis, sem prejuízo do
+exercício do dever de fiscalizar, nas hipóteses expressamente previstas na Resolução CVM
+175, bem como naquelas eventualmente previstas neste Regulamento.
+2.14. A aferição de responsabilidades dos prestadores de serviços tem como parâmetros
+as obrigações previstas na Resolução CVM 175 e em regulamentações específicas, assim
+como aquelas previstas neste Regulamento e no respectivo contrato de prestação de
+serviços, sendo vedada a utilização das regras contidas no Código de Defesa do Consumidor.
+CAPÍTULO III - DA REMUNERAÇÃO DOS PRESTADORES DE SERVIÇOS ESSENCIAIS
+3.1. Pelos serviços de administração fiduciária, controladoria e escrituração das Cotas, é
+devida pela Classe à ADMINISTRADORA a remuneração prevista no Anexo I deste
+Regulamento.
+3.2. Pelo serviço de gestão da carteira dos ativos que compõem a sua carteira, a Classe
+pagará ao GESTOR a remuneração prevista no Anexo I deste Regulamento.
+3.3. A Taxa de Administração e a Taxa de Gestão não incluem os valores correspondentes
+às taxas, remuneração dos prestadores de serviços e demais encargos incidentes sobre os
+fundos investidos que (i) tenham suas cotas admitidas à negociação em mercado organizado;
+e (ii) sejam geridos por partes não relacionadas ao GESTOR e/ou administrados por partes
+não relacionadas à ADMINISTRADORA, os quais também podem cobrar taxa de ingresso,
+saída e/ou performance, conforme seus respectivos regulamentos. Os demais fundos terão
+suas taxas de administração e taxa de gestão incorporadas nas taxas máximas da Classe ou
+de cada Subclasse indicadas no Anexo I deste Regulamento.
+3.4. Observado o disposto na Cláusula 4.2 abaixo, a ADMINISTRADORA e o GESTOR
+podem estabelecer que parcelas de Taxa de Administração ou da Taxa de Gestão,
+respectivamente, sejam pagas diretamente aos prestadores de serviços contratados,
+observado que o somatório dessas parcelas não pode exceder o montante total da Taxa de
+Administração ou da Taxa de Gestão, conforme o caso.
+CAPÍTULO IV - DOS ENCARGOS DO FUNDO
+4.1. Constituem encargos do FUNDO as seguintes despesas, que lhe podem ser
+debitadas diretamente ou da Classe, sem prejuízo de outras despesas previstas na
+regulamentação vigente:
+
+[PAGINA 21]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+(i) taxas, impostos ou contribuições federais, estaduais, municipais ou
+autárquicas, que recaiam ou venham a recair sobre os bens, direitos e obrigações do
+FUNDO e/ou da Classe;
+(ii) despesas com o registro de documentos, impressão, expedição e publicação
+de relatórios e informações periódicas previstas neste Regulamento e na Resolução
+CVM 175;
+(iii) despesas com correspondências de interesse do FUNDO e/ou da Classe,
+inclusive comunicações aos Cotistas, ressalvadas as correspondências por meio
+físico quando permitidas por este Regulamento e solicitadas pelo próprio Cotista;
+(iv) honorários e despesas relativas à contratação do Auditor Independente e da
+Agência de Classificação de Risco;
+(v) emolumentos e comissões pagas sobre as operações da carteira de Direitos
+de Crédito e Ativos Financeiros;
+(vi) despesas com a manutenção dos Direitos de Crédito e Ativos Financeiros cuja
+propriedade decorra de execução de garantia ou de acordo com Devedora;
+(vii) honorários de advogado, custas e despesas processuais correlatas, incorridas
+em razão de defesa dos interesses do FUNDO e/ou da Classe, em juízo ou fora dele,
+inclusive o valor da condenação imputada, se for o caso;
+(viii) gastos derivados da celebração de contratos de seguro sobre os Direitos de
+Crédito e Ativos Financeiros da carteira, assim como a parcela de prejuízos da carteira
+não coberta por apólices de seguro, salvo se decorrente diretamente de culpa ou dolo
+dos prestadores dos serviços no exercício de suas respectivas funções;
+(ix) despesas relacionadas ao exercício de direito de voto decorrente de Direitos
+de Crédito e Ativos Financeiros da carteira;
+(x) despesas com a realização de Assembleias de Cotistas;
+(xi) despesas inerentes à constituição, fusão, incorporação, cisão, transformação
+ou liquidação da Classe;
+
+[PAGINA 22]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+(xii) despesas com liquidação, registro e custódia de operações com Direitos de
+Crédito e Ativos Financeiros da carteira;
+(xiii) despesas com fechamento de câmbio, vinculadas às operações da carteira de
+Direitos de Crédito e Ativos Financeiros;
+(xiv) distribuição primária das Cotas;
+(xv) admissão das Cotas à negociação em mercado organizado;
+(xvi) royalties devidos pelo licenciamento de índices de referência, desde que
+cobrados de acordo com contrato estabelecido entre a ADMINISTRADORA e a
+instituição que detém os direitos sobre o respectivo índice;
+(xvii) Taxa de Administração e Taxa de Gestão;
+(xviii) montantes devidos a Fundos investidores na hipótese de acordo de
+remuneração com base na Taxa de Administração, Taxa de Gestão ou taxa de
+performance, observado o disposto no art. 99 da parte geral da Resolução CVM 175;
+(xix) taxa máxima de distribuição das Cotas;
+(xx) despesas relacionadas ao serviço de formação de mercado das Cotas;
+(xxi) despesas decorrentes de empréstimos contraídos em nome da Classe, desde
+que acordo com as disposições regulatórias aplicáveis;
+(xxii) taxa de performance;
+(xxiii) taxa máxima de custódia;
+(xxiv) despesas com o registro de direitos creditórios, incluindo as relativas à
+contratação da Entidade Registradora; e
+(xxv) caso a Classe seja destinada a Investidores Profissionais e/ou Investidores
+Qualificados, despesas relacionadas à contratação da Consultora Especializada e do
+Agente de Cobrança, bem como outros aprovados em Assembleia Geral de Cotistas.
+
+[PAGINA 23]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+4.2. Quaisquer despesas não previstas como encargos da Classe correm por conta do
+Prestador de Serviço Essencial que a tiver contratado.
+CAPÍTULO V - ASSEMBLEIA GERAL DE COTISTAS
+5.1. As matérias que sejam comuns a todas as Classes serão deliberadas pela Assembleia
+Geral de Cotistas, enquanto as matérias específicas de cada Classe ou Subclasse de Cotas
+serão deliberadas pela Assembleia Especial de Cotistas.
+5.2. Compete privativamente à Assembleia de Cotistas, seja em Assembleia Geral ou em
+Assembleia Especial, conforme o caso deliberar sobre:
+(i) as demonstrações contábeis do FUNDO e/ou da Classe em, no mínimo, 15
+(quinze) dias após estarem disponíveis aos Cotistas, contendo parecer do Auditor
+Independente;
+(ii) a substituição de qualquer Prestador de Serviço Essencial;
+(iii) a alteração deste Regulamento, incluindo seus Anexos, ressalvado o disposto
+no art. 52 da Resolução CVM 175 e o disposto na Cláusula 5.1.2 abaixo;
+(iv) o plano de resolução de patrimônio líquido negativo e/ou o respectivo pedido
+de declaração judicial de insolvência da Classe, caso a Classe possua limitação de
+responsabilidade dos Cotistas; e
+(v) a prorrogação do prazo de duração do FUNDO ou da Classe.
+5.2.1. Anualmente, a Assembleia de Cotistas deve deliberar sobre as demonstrações
+contábeis do FUNDO e/ou da Classe no prazo de até 90 (noventa dias) contados do
+encerramento do exercício social.
+5.2.2. Este Regulamento poderá ser alterado, independentemente de Assembleia de
+Cotistas, sempre que tal alteração:
+(i) decorrer exclusivamente da necessidade de atendimento a normas legais ou
+regulamentares, exigências expressas da CVM, de entidade ADMINISTRADORA de
+mercados organizado em que as Cotas sejam admitidas à negociação ou de entidade
+autorreguladora, nos termos da legislação aplicável e de convênio com a CVM;
+
+[PAGINA 24]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+(ii) for necessária em virtude da atualização dos dados cadastrais de prestadores
+de serviços da Classe, tais como a alteração na razão social, endereço, página na
+rede mundial de computadores e telefone; ou
+(iii) envolver redução de taxa devida a prestador de serviços.
+5.2.3. As alterações do Regulamento relativas a matérias de interesse comum a todos os
+Cotistas será deliberada em Assembleia Geral de Cotistas.
+5.2.4. Sem prejuízo das competências privativas acima descritas, os Cotistas poderão, a
+qualquer tempo, reunir-se em Assembleia de Cotistas a fim de deliberar sobre matéria de seu
+interesse, observados os procedimentos de convocação e deliberação previstos neste
+Regulamento.
+5.3. A convocação da Assembleia de Cotistas deve ser feita com 10 (dez) dias de
+antecedência, no mínimo, da data de sua realização. Nos casos em que houver contratação
+de Distribuidor e subscrição de Cotas por conta e ordem, tal prazo mínimo será de 15 (quinze)
+dias, nos termos previstos nas disposições regulatórias aplicáveis.
+5.3.1. A convocação da Assembleia de Cotistas será encaminhada a cada Cotista por meio
+de seu correio eletrônico cadastrado junto à ADMINISTRADORA ou ao Distribuidor
+contratado pela Classe, se aplicável, e disponibilizada na página da ADMINISTRADORA e
+do GESTOR na rede mundial de computadores. Das convocações constarão,
+obrigatoriamente, dia, hora e local em que será realizada a Assembleia de Cotistas e, ainda,
+todas as matérias a serem deliberadas, bem como o endereço eletrônico na rede mundial de
+computadores em que os Cotistas podem acessar os documentos pertinentes à proposta a
+ser submetida à apreciação da Assembleia de Cotistas.
+5.3.2. As Assembleias de Cotistas poderão ser convocadas pelos Prestadores de Serviços
+Essenciais, pelo Custodiante e por Cotista ou grupo de Cotistas que detenha, no mínimo, 5%
+(cinco por cento) do total das Cotas emitidas pela Classe.
+5.3.3. Os Prestadores de Serviços Essenciais e/ou os Cotistas que detenham, no mínimo,
+5% (cinco por cento) das Cotas em circulação poderão convocar representantes do
+Custodiante, do Auditor Independente ou quaisquer terceiros que prestem serviços ao
+FUNDO ou à Classe para participar das Assembleias Gerais, sempre que, a critério dos
+Cotistas, a presença de qualquer dessas pessoas for relevante para qualquer deliberação
+constante da ordem do dia.
+
+[PAGINA 25]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+5.3.4. Independentemente de quem a tenha convocado, os representantes dos Prestadores
+de Serviços Essenciais deverão comparecer a todas as Assembleias Gerais e prestar aos
+Cotistas as informações que lhe forem solicitadas.
+5.3.5. A presença da totalidade dos Cotistas da Classe na Assembleia de Cotistas supre a
+falta de convocação.
+5.4. As Assembleias de Cotistas poderão ser realizadas por meio eletrônico, por meio
+parcialmente eletrônico ou por meio de consulta formal, conforme orientações constantes da
+convocação, observado que, no caso de consulta formal, estará dispensada a reunião dos
+Cotistas.
+5.5. A Assembleia de Cotistas se instala com a presença de qualquer número de Cotistas.
+5.5.1. As deliberações da Assembleia de Cotistas são tomadas por maioria de votos dos
+presentes, salvo pelos quóruns específicos previstos no Anexo I deste Regulamento,
+cabendo a cada Cota 1 (um) voto.
+5.5.2. Os Cotistas poderão votar por meio de envio de comunicação eletrônica, mediante
+meio eletrônico a ser disponibilizado pela ADMINISTRADORA, desde que os votos sejam
+recebidos até o Dia Útil imediatamente anterior à data de realização da Assembleia de
+Cotistas, para fins de cômputo.
+5.5.3. As deliberações privativas da Assembleia de Cotistas podem ser adotadas por meio
+do processo de consulta formalizada via e-mail, dirigida pela ADMINISTRADORA aos
+Cotistas, cujo prazo de resposta será de até 10 (dez) Dias Úteis contados do envio da
+consulta, devendo constar da consulta todos os elementos informativos necessários ao
+exercício do direito de voto. A ausência de resposta por parte de qualquer Cotistas será
+considerada abstenção.
+5.5.4. Somente podem votar nas Assembleias de Cotistas os Cotistas inscritos no registro
+de Cotistas na data da convocação, seus representantes legais e/ou procuradores legalmente
+constituídos.
+5.5.5. Considerando que a Classe é destinada exclusivamente a investidores profissionais,
+será permitido o voto: (i) de prestador de serviço, essencial ou não; (ii) dos sócios, diretores
+e empregados do prestador de serviço; (iii) de partes relacionadas ao prestador de serviço,
+seus sócios, diretores e empregados; (iv) de Cotista que tenha interesse conflitante com o
+
+[PAGINA 26]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+FUNDO ou à Classe; e (v) de Cotista, na hipótese de deliberação relativa a laudos de
+avaliação de bens de sua propriedade.
+CAPÍTULO VI - DEMONSTRAÇÕES CONTÁBEIS
+6.1. As demonstrações contábeis do FUNDO e/ou da Classe terão escrituração contábil
+própria e estarão sujeitas às normas de escrituração, elaboração, remessa e publicação
+previstas no Plano Contábil e na regulamentação aplicável.
+6.2. As demonstrações contábeis do FUNDO e/ou da Classe serão auditadas anualmente
+pelo Auditor Independente. Observadas as disposições legais e regulatórias aplicáveis,
+deverão necessariamente constar de cada relatório elaborado pelo Auditor Independente
+acerca das respectivas demonstrações contábeis:
+(i) opinião se as demonstrações financeiras examinadas refletem
+adequadamente a posição financeira do FUNDO e/ou da Classe, de acordo com as
+regras do Plano Contábil;
+(ii) as demonstrações contábeis do FUNDO e/ou da Classe, contendo as
+informações exigidas pelas disposições legais e regulatórias em vigor; e
+(iii) notas explicativas contendo informações julgadas pelo Auditor Independente
+como necessárias à interpretação das referidas demonstrações contábeis.
+6.2.1. A auditoria das demonstrações contábeis não é obrigatória para o FUNDO e a Classe
+caso estes estejam em atividade há menos de 90 (noventa) dias.
+6.3. O exercício social do FUNDO e da Classe terá duração de 1 (um) ano, encerrando-se
+no dia 31 de dezembro de cada ano, e será auditado ao final desse prazo, devendo as
+demonstrações contábeis relativas ao respectivo exercício social serem disponibilizadas à
+CVM e aprovadas pelos Cotistas em Assembleia Geral de Cotistas.
+CAPÍTULO VII - DAS COMUNICAÇÕES
+7.1. O correio eletrônico é admitido como forma de correspondência válida entre a
+ADMINISTRADORA e os Cotistas, inclusive para fins de envio de convocação de Assembleia
+de Cotistas, recebimento de votos em Assembleia de Cotistas, divulgação de fato relevante
+e de informações da classe de Cotas. Nas hipóteses em que este Regulamento exija
+“atestado”, “ciência”, “manifestação” ou “concordância” dos Cotistas, admite-se que a
+
+[PAGINA 27]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+manifestação em questão seja realizada por meio eletrônico, observadas as disposições do
+art. 12 da parte geral da Resolução CVM 175.
+7.2. Caso não seja comunicada à ADMINISTRADORA a atualização do endereço físico
+ou eletrônico do Cotista, a ADMINISTRADORA fica exonerado do dever de envio das
+informações e comunicações previstas neste Regulamento e na Resolução CVM 175 a partir
+da primeira correspondência que houver sido devolvida por incorreção do seu endereço
+declarado.
+7.3. O Cotista que optar por continuar recebendo correspondências por meio físico deverá
+encaminhar solicitação expressa neste sentido à ADMINISTRADORA, no endereço de sua
+sede, observado que o Cotista solicitante deverá arcar com os custos incorridos para o envio
+de tais correspondências por meio físico.
+7.4. Os Cotistas poderão obter na sede da ADMINISTRADORA os resultados do FUNDO
+e/ou da Classe em exercícios anteriores, bem como outras informações referentes a
+exercícios anteriores, tais como demonstrações contábeis, relatórios da ADMINISTRADORA
+e demais documentos pertinentes que tenham sido divulgados ou elaborados por força de
+disposições regulamentares aplicáveis.
+7.5. As informações periódicas e eventuais da classe de Cotas serão disponibilizadas no
+site da ADMINISTRADORA, no endereço: https://www.trusteedtvm.com.br/.
+7.6. A ADMINISTRADORA preservará a correspondência devolvida ou seu registro
+eletrônico enquanto o Cotista não efetuar o resgate ou amortização total das Cotas de sua
+titularidade, sem prejuízo do disposto no art. 130 da Resolução CVM 175.
+CAPÍTULO VIII - DOS FATOS RELEVANTES
+8.1. A ADMINISTRADORA é obrigada a divulgar qualquer fato relevante ocorrido ou
+relacionado ao funcionamento do FUNDO, da Classe ou aos ativos integrantes da carteira,
+assim que dele tiver conhecimento, observado que é responsabilidade dos demais
+prestadores de serviços informar imediatamente à ADMINISTRADORA sobre os fatos
+relevantes de que venham a ter conhecimento.
+8.2. Considera-se relevante qualquer fato que possa influir de modo ponderável no valor
+das Cotas ou na decisão dos investidores de adquirir, resgatar, alienar ou manter Cotas. O
+fato relevante é considerado publicado na primeira hora da data de sua disponibilização no
+website da CVM.
+
+[PAGINA 28]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+8.3. Qualquer fato relevante ocorrido ou relacionado ao funcionamento do FUNDO, da
+Classe ou aos ativos da carteira deve ser:
+(i) comunicado a todos os Cotistas da Classe afetada;
+(ii) informado às entidades administradoras de mercados organizados onde as
+Cotas estejam admitidas à negociação, se for o caso;
+(iii) divulgado por meio da página da CVM na rede mundial de computadores; e
+(iv) mantido nas páginas dos Prestadores de Serviços Essenciais e, ao menos
+enquanto houver distribuição de Cotas em curso, do distribuidor de Cotas na rede
+mundial de computadores.
+8.4. São considerados exemplos de fatos potencialmente relevantes:
+(i) alteração no tratamento tributário conferido ao FUNDO, à Classe ou aos
+Cotistas;
+(ii) contratação de formador de mercado e/ou o término da prestação desse
+serviço;
+(iii) contratação de Agência Classificadora de Risco, caso não estabelecida no
+Regulamento;
+(iv) mudança na classificação de risco atribuída à Classe ou qualquer Subclasse;
+(v) alteração de qualquer dos Prestadores de Serviços Essenciais;
+(vi) fusão, incorporação, cisão ou transformação da Classe;
+(vii) alteração do mercado organizado em que seja admitida a negociação de cotas;
+(viii) cancelamento da admissão das cotas à negociação em mercado organizado;
+e
+(ix) emissão de Cotas;
+
+[PAGINA 29]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+8.5. Ressalvado o disposto no parágrafo único, os fatos relevantes podem,
+excepcionalmente, deixar de ser divulgados se o GESTOR e a ADMINISTRADORA, em
+conjunto, entenderem que sua revelação porá em risco interesse legítimo do FUNDO, da
+classe de cotas ou dos cotistas. A ADMINISTRADORA fica obrigada a divulgar
+imediatamente fato relevante na hipótese de a informação escapar ao controle ou se ocorrer
+oscilação atípica na cotação, preço ou quantidade negociada de Cotas.
+CAPÍTULO IX - DAS INFORMAÇÕES PERIÓDICAS E EVENTUAIS
+9.1. A ADMINISTRADORA e o GESTOR, conforme aplicável, são obrigados a prestar e
+divulgar as informações obrigatórias, periódicas e eventuais, estabelecidas na Resolução
+CVM 175, notadamente as aquelas constantes do art. 27 do Anexo Normativo II, e nas demais
+disposições legais e regulatórias aplicáveis, dentro dos prazos estabelecidos.
+9.2. As informações periódicas e eventuais do fundo devem ser divulgadas na página do
+fundo, do administrador ou do gestor, conforme previsto no regulamento, na rede mundial de
+computadores, em lugar de destaque e disponível para acesso gratuito do público em geral,
+assim como mantidas disponíveis para os cotistas.
+9.3. Caso sejam divulgadas a terceiros informações referentes à composição da carteira,
+a mesma informação deve ser colocada à disposição dos cotistas na mesma periodicidade,
+ressalvadas as hipóteses de divulgação de informações aos prestadores de serviços,
+necessárias para a execução de suas atividades, bem como aos órgãos reguladores,
+entidades autorreguladoras e entidades de classe, quanto aos seus associados, no
+atendimento a solicitações legais, regulamentares e estatutárias por eles formulada
+CAPÍTULO X - DAS DISPOSIÇÕES GERAIS
+10.1. Os Anexos e Suplementos, se existentes, constituirão parte integrante e inseparável
+deste Regulamento e obrigarão integralmente todos os prestadores de serviço (essenciais ou
+não) e os Cotistas da Classe e/ou respectiva Subclasse.
+10.1.1. Em caso de qualquer conflito ou controvérsia entre o Regulamento e o seu Anexo e/ou
+seus respectivos Suplementos, se existentes, prevalecerão as disposições do Regulamento.
+Em caso de qualquer conflito ou controvérsia entre qualquer Anexo e seus respectivos
+Suplementos, se existentes, prevalecerão as disposições do Anexo em questão.
+10.2. Os Cotistas poderão entrar em contato com a ADMINISTRADORA pelo telefone (11)
+2197 – 4400, para que suas solicitações sejam direcionadas às áreas responsáveis. Caso o
+
+[PAGINA 30]
+CONDIÇÕES GERAIS APLICÁVEIS AO ALPE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+Cotista não fique satisfeito com a solução apresentada, poderá entrar em contato pelo
+telefone 0800 930 0930, de segunda a sexta-feira, das 09h às 18h, exceto feriados locais e
+nacionais. O Cotista pode, ainda, encaminhar correspondência para o seguinte endereço:
+Avenida Brigadeiro Faria Lima, nº 3.477, 11º Andar – Torre A.
+10.3. O GESTOR adota política de exercício de direito de voto em assembleias gerais ou
+especiais referentes aos ativos integrantes da carteira do FUNDO que confiram aos seus
+titulares direito de voto, a qual disciplina e define os princípios gerais, o processo decisório e
+as matérias relevantes obrigatórias para o exercício do direito de voto. A política de voto de
+que trata este item ficará disponível para consulta pública na rede mundial de computadores,
+no endereço http://ccfinvestimentos.com.br/.
+10.4. Fica eleito o foro da comarca da cidade de São Paulo, Estado de São Paulo, com
+expressa renúncia a qualquer outro, por mais privilegiado que possa ser, para propositura de
+quaisquer ações judiciais relativas ao FUNDO ou a questões decorrentes da aplicação deste
+Regulamento.
+(o restante da página foi intencionalmente deixado em branco)
+
+[PAGINA 31]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE
+INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE ILIMITADA E DA
+CLASSE ÚNICA [RESPONSABILIDADE LIMITADA]
+Este anexo é parte integrante do Regulamento do ALPE FUNDO DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS RESPONSABILIDADE ILIMITADA E DA CLASSE ÚNICA
+CAPÍTULO I - DA CLASSE
+1.1. A Classe é uma classe de Cotas, constituída sob o regime fechado, com prazo
+indeterminado de duração, regida pelo Regulamento do FUNDO, pelo presente e os demais
+Anexos ao Regulamento, seus respectivos Suplementos, disciplinada pela Resolução nº 175
+e seu Anexo Normativo II, e pelas demais disposições legais e regulamentares que lhe forem
+aplicáveis.
+1.2. Nos termos das Regras e Procedimentos ANBIMA para Classificação do FIDC nº 08,
+de 23 de maio de 2019, da ANBIMA, o FUNDO classifica-se como tipo “Fomento Mercantil”,
+com foco de atuação “Fomento Mercantil”.
+1.3. O público-alvo da Classe são investidores profissionais, conforme definidos no art. 11
+da Resolução CVM 30.
+CAPÍTULO II - DO OBJETIVO DA CLASSE E DA POLÍTICA DE INVESTIMENTO
+2.1. O objetivo da Classe é proporcionar aos Cotistas a valorização das Cotas por meio da
+aplicação de seu Patrimônio Líquido na aquisição de: (i) Direitos de Crédito que atendam aos
+Critérios de Elegibilidade; e (ii) Ativos Financeiros, observados todos os critérios de
+composição da carteira da Classe estabelecidos neste Regulamento e na regulamentação
+vigente.
+2.2. Considerando que a Classe é destinada exclusivamente a investidores profissionais,
+a carteira da Classe não está sujeita a qualquer limite de concentração por Devedora, emissor
+e tipo de Direito de Crédito, conforme facultado pelo art. 52, I, do Anexo Normativo II.
+2.3. A Classe adquirirá Direitos de Crédito relativos a diferentes segmentos econômicos,
+em observância às regras e procedimentos estabelecidos por meio deste Regulamento, sem
+obrigação de investimento ou concentração em nenhum segmento específico.
+
+[PAGINA 32]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+2.4. A Classe receberá os Direitos de Crédito por meio da celebração de Contratos de
+Cessão ou da aquisição/subscrição de Títulos.
+2.5. Os Direitos de Crédito serão adquiridos pela Classe juntamente com todos os direitos,
+garantias, privilégios, preferências, prerrogativas e ações assegurados aos seus titulares, nos
+termos dos Contratos de Cessão e dos Títulos, conforme o caso.
+2.6. A aquisição dos Direitos de Crédito, pela Classe, deverá ser realizada de acordo com
+as regras de seleção e de originação de créditos previstas na política de crédito do Cedente.
+2.7. Será permitida a aquisição de novos Direitos de Crédito com a utilização de recursos
+financeiros originados na carteira da Classe (“revolvência”)
+2.8. A Classe não poderá efetuar cessão de Direitos Creditórios em favor dos Cedentes
+ou de suas partes relacionadas, sendo permitida a recompra, nos termos do contrato de
+cessão
+2.9. É vedada a aquisição de Direitos de Crédito, direta ou indiretamente originados ou
+cedidos pela ADMINISTRADORA, pelo GESTOR, pela Consultora Especializada ou partes
+a eles relacionadas, exceto se a Entidade Registradora e o Custodiante não forem partes
+relacionadas ao originador ou ao Cedente.
+2.10. A Classe não realizará investimentos no exterior.
+2.11. É facultado à Classe realizar operações em mercado de derivativos, desde que exista
+contraparte central e com o único e exclusivo objetivo de proteger posições da Classe detidas
+à vista, até o limite dessas. Todos os recursos devidos à Classe por conta da liquidação de
+operações com instrumentos derivativos deverão ser creditados na Conta da Classe.
+2.12. Decorridos 180 (cento e oitenta) dias do início das suas atividades, a Classe deverá
+ter alocado, no mínimo, 50% (cinquenta por cento) do seu Patrimônio Líquido em Direitos de
+Crédito.
+2.13. A parcela do Patrimônio Líquido da Classe que não estiver alocada em Direitos de
+Crédito será necessariamente alocada nos seguintes ("Ativos Financeiros"):
+(i) moeda corrente nacional;
+
+[PAGINA 33]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+(ii) títulos de emissão do Tesouro Nacional;
+(iii) operações compromissadas em títulos de emissão do Tesouro Nacional,
+desde que contratadas com Instituições Autorizadas;
+(iv) ativos financeiros de renda fixa de emissão ou coobrigação de instituições
+financeiras, incluindo certificados de depósito bancário de Instituições financeiras
+Autorizadas; e
+(v) cotas de emissão de fundos de investimento de renda fixa ou cotas de emissão de
+fundo de investimento em cotas de fundos de investimento de renda fixa, com liquidez
+diária, desde que considerados de baixo risco de crédito a critério do GESTOR,
+inclusive aqueles geridos ou administrados pela ADMINISTRADORA ou pelo
+GESTOR, e desde que possuam como política de investimento a alocação exclusiva
+nos títulos a que se referem os subitens “(i)”, “(ii)” e “(iii)” acima.
+2.14. A Classe não poderá investir em Ativos Financeiros de emissão ou que envolvam
+retenção de risco por parte da ADMINISTRADORA, do GESTOR e/ou de suas respectivas
+partes relacionadas.
+2.15. A Classe poderá realizar operações nas quais a ADMINISTRADORA, seus
+controladores, sociedades por eles direta ou indiretamente controladas e deles coligadas ou
+outras sociedades sob seu controle comum atuem na condição de contraparte, desde que
+com a finalidade exclusiva de realizar a gestão de caixa e liquidez da Classe, mediante prévia
+aprovação do GESTOR.
+2.16. O GESTOR será o responsável por observar diariamente os limites de composição e
+diversificação da carteira da Classe estabelecidos neste Capítulo, com base no Patrimônio
+Líquido da Classe do Dia Útil imediatamente anterior, sem prejuízo da obrigação da
+ADMINISTRADORA de verificar a atuação do GESTOR no tocante a tal atribuição, nos
+termos das disposições regulatórias aplicáveis.
+2.17. As aplicações da Classe não contam com garantia: (i) da ADMINISTRADORA; (ii) do
+Custodiante; (iii) do GESTOR; (iv) do Agente de Cobrança; (v) da Consultora Especializada;
+ou (vi) do Fundo Garantidor de Créditos - FGC.
+CAPÍTULO III - DOS CRITÉRIOS DE ELEGIBILIDADE[E DAS CONDIÇÕES DE CESSÃO]
+
+[PAGINA 34]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+3.1. Todos e quaisquer Direitos de Crédito a serem adquiridos pela Classe deverão
+atender aos seguintes Critérios de Elegibilidade:
+(i) os Direitos de Crédito deverão ser representados em moeda corrente nacional;
+(ii) tenham sido legalmente constituídos, sejam certos, válidos, exigíveis e líquidos no
+vencimento;
+(iii) devem ser de legítima e exclusiva titularidade de cada Cedente, bem
+como devem estar livres e desembaraçados de quaisquer ônus, gravames ou
+restrições de qualquer natureza;
+(iv) não estejam vencidos e/ou pendentes de pagamento na respectiva data de
+aquisição, salvo pelos Direitos Creditórios Não-Padronizados;
+(v) não sejam devidos por Devedoras que estejam inadimplentes perante a Classe;
+(vi) estejam amparados pelos respectivos Documentos Comprobatórios;
+(vii) deverão ser aprovados pela Gestora; e
+(viii) tenham prazo de vencimento igual ou inferior ao vencimento das Cotas
+Seniores.
+3.2. O GESTOR será a instituição responsável por verificar e validar o atendimento dos
+Direitos de Crédito aos Critérios de Elegibilidade nas operações de aquisição de Direitos de
+Crédito pela Classe, caracterizando a integral conformidade, de forma irrevogável e
+irretratável, com todas as condições deste Regulamento e da legislação e regulamentação
+aplicáveis.
+3.3. A ADMINISTRADORA fará constar dos Contratos de Cessão ou dos Títulos,
+conforme o caso, cláusula pela qual os Cedentes e/ou Devedoras, conforme o caso,
+responderão pela existência, certeza, exigibilidade e correta formalização dos respectivos
+Direitos de Crédito.
+
+[PAGINA 35]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+3.4. [A Cedente / O Agente de Cobrança / A Consultora Especializada] será responsável
+por dar ciência às respectivas Devedoras acerca da cessão dos Direitos de Crédito ao Fundo,
+nos termos do artigo 290 do Código Civil, ficando [a Consultora Especializada / o Agente de
+Cobrança / o GESTOR] responsável por verificar o cumprimento de tal obrigação.
+CAPÍTULO IV - DAS SUBCLASSES DE COTAS E DA SUBORDINAÇÃO
+Características Gerais
+4.1. As Cotas correspondem a frações ideais do patrimônio da Classe e somente serão
+resgatadas em virtude da Amortização integral ou da liquidação da Classe, conforme previsto
+neste Regulamento.
+4.2. As Cotas serão nominativas e escriturais e serão mantidas em contas de depósito em
+nome dos respectivos Cotistas. A qualidade de Cotista caracteriza-se pela abertura da conta
+de depósito em seu nome.
+4.3. As características, os direitos e as condições de emissão, distribuição, subscrição,
+integralização e Amortização das Cotas estão descritos neste item e nos seguintes, bem
+como nos respectivos Suplementos, conforme aplicável.
+4.4. As Cotas são de classe única, sem divisão por subclasses.:
+CAPÍTULO V - DA EMISSÃO, SUBSCRIÇÃO, INTEGRALIZAÇÃO E VALOR DAS COTAS
+Emissão e Valor das Cotas
+5.1. As Cotas poderão ser colocadas publicamente pelos Distribuidores, nos termos dos
+respectivos Contrato de Distribuição, observando o regime de distribuição estabelecido no
+respectivo Suplemento.
+5.2. Será admitida a colocação parcial das Cotas distribuídas publicamente. As Cotas que
+não forem colocadas no prazo estabelecido para a respectiva Oferta poderão ser canceladas
+pela ADMINISTRADORA.
+Subscrição e Integralização das Cotas
+
+[PAGINA 36]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+5.3. Por ocasião da subscrição de Cotas, o Cotista deverá (i) assinar boletim de subscrição
+e o respectivo termo de ciência de risco e adesão ao presente Regulamento e (ii) indicar
+representante responsável pelo recebimento das comunicações a serem enviadas pelos
+prestadores de serviço da Classe, nos termos deste Regulamento, fornecendo os
+competentes dados cadastrais, incluindo endereço completo e, caso disponível, endereço
+eletrônico. Caberá a cada Cotista informar à ADMINISTRADOR a alteração de seus dados
+cadastrais.
+5.4. As Cotas serão integralizadas à vista, no ato da respectiva subscrição, ou a prazo, em
+atendimento às respectivas Chamadas de Capital, conforme indicado no respectivo
+Suplemento, em moeda corrente nacional, por um dos seguintes meios: (i) MDA – Módulo de
+Distribuição de Ativos, administrado e operacionalizado pela B3; (ii) transferência eletrônica
+disponível - TED do respectivo valor para a conta corrente da Classe a ser indicada pela
+ADMINISTRADORA; ou (iii) outro mecanismo de transferência de recursos autorizado pelo
+BACEN e aprovado pela ADMINISTRADORA.
+5.5. A ADMINISTRADORA, mediante Chamada de Capital, poderá solicitar aos Cotistas
+aporte de capital na Classe no prazo a ser estabelecido nos respectivos boletins de
+subscrição, o qual será contado da data da comunicação a ser encaminhada por correio
+eletrônico.
+5.6. O procedimento descrito acima poderá ser repetido para cada Chamada de Capital
+até que a totalidade das Cotas subscritas pelos respectivos Cotistas seja integralizada, nos
+termos dos competentes boletins de subscrição.
+5.7. Em caso de integralização via Chamada de Capital, o Cotista que deixar de cumprir,
+total ou parcialmente, sua obrigação de integralizar as Cotas subscritas observará as
+penalidades descritas no respectivo boletim de subscrição.
+CAPÍTULO VI - AMORTIZAÇÃO E RESGATE DAS COTAS
+6.1. Respeitada a ordem de alocação dos recursos prevista neste Regulamento, os
+pagamentos das Amortizações ordinárias, serão realizados de acordo com o disposto neste
+Regulamento. Qualquer outra forma de pagamento de Cotas diferente das estipuladas neste
+Regulamento deverá ser objeto de Assembleia Geral.
+
+[PAGINA 37]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+6.1.1. Ressalvado o disposto neste Regulamento, as Cotas poderão ser amortizadas (a) de
+acordo com cronograma previsto nos respectivos Suplementos, se houver, ou (ii) por meio
+de deliberação dos Cotistas reunidos em Assembleia Geral.
+6.1.2. As Cotas serão amortizadas em moeda corrente nacional, (a) por qualquer
+mecanismo de transferência de recursos admitido pelo BACEN; ou (b) por meio de sistema
+operacionalizado pela B3, quando aplicável.
+6.1.2.1. As Cotas serão amortizadas pelo valor atualizado da Cota da respectiva
+Subclasse na data da Amortização.
+6.1.3. A Classe é constituída sob o regime fechado, de modo que as Cotas somente serão
+resgatadas em caso (a) de sua Amortização integral; ou (b) de liquidação da Classe.
+CAPÍTULO VII - NEGOCIAÇÃO DAS COTAS
+7.1. As Cotas podem ser transferidas mediante termo de cessão e transferência
+devidamente assinado pelo cedente e cessionário.
+7.2. A transferência de titularidade das Cotas fica condicionada à verificação, pela
+ADMINISTRADORA ou por instituição intermediária, em caso de distribuição por conta e
+ordem, do atendimento das formalidades estabelecidas neste Regulamento, na Resolução
+CVM 175 e nas demais disposições legais e regulatórias aplicáveis, incluindo, sem limitação,
+a adequação do investidor à condição de investidor profissional.
+7.2.1. A distribuição de Cotas deve observar a regulamentação específica sobre ofertas
+públicas de distribuição de valores mobiliários, bem como as características indicadas nos
+respectivos Suplementos. Não é admitida nova distribuição de Cotas antes de encerrada a
+distribuição anterior de Cotas da mesma Subclasse.
+7.2.2. As importâncias recebidas na integralização de Cotas durante o processo de
+distribuição devem ser temporariamente depositadas em instituição integrante do Sistema de
+Pagamentos Brasileiro (SPB) ou aplicadas em valores mobiliários ou outros Ativos
+Financeiros compatíveis com as características da Classe.
+CAPÍTULO VIII - DA RESPONSABILIDADE DOS COTISTAS E REGIME DE
+INSOLVÊNCIA
+
+[PAGINA 38]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+8.1. A Classe de Cotas não limita a responsabilidade dos Cotistas ao valor das Cotas
+subscritas. Os investidores poderão ser chamados a cobrirem eventual Patrimônio Líquido
+negativo da Classe, nos termos das disposições legais e regulatórias vigentes. O investimento
+na Classe somente será admitido mediante assinatura, pelo investidor, de “Termo de Ciência
+e Assunção de Responsabilidade Ilimitada” a ser enviado por ocasião da subscrição das
+Cotas.
+CAPÍTULO IX - DOS DEMAIS PRESTADORES DE SERVIÇO
+Gestor
+9.1. Além das obrigações previstas neste Regulamento e, sem prejuízo das demais
+disposições da regulamentação aplicável, incluem-se, entre as obrigações do GESTOR:
+(i) providenciar a elaboração do material de divulgação da classe para utilização pelos
+distribuidores, às suas expensas;
+(ii) diligenciar para manter atualizada e em perfeita ordem, às suas expensas, a
+documentação relativa às operações da Classe;
+(iii) no âmbito das diligências relacionadas à aquisição de Direitos Creditórios,
+verificar a possibilidade de ineficácia da cessão à Classe em virtude de riscos de
+natureza fiscal, alcançando Direitos de Crédito que tenham representatividade no
+patrimônio da classe, assim como dar ciência do risco, caso existente, no Termo de
+Adesão e no material de divulgação; e
+(iv) no âmbito das diligências relacionadas à aquisição de Direitos de Crédito e
+Títulos, verificar a existência, integridade e titularidade do lastro, de forma
+individualizada ou por amostragem, utilizando modelo estatístico consistente e
+passível de verificação, bem como os parâmetros constantes dos Parâmetros de
+Amostragem;
+Custodiante
+9.2. Considerando que os recursos da Classe estão aplicados em Direitos de Crédito que
+não são passíveis de registro na Entidade Registradora, a ADMINISTRADORA contratou o
+Custodiante para a realizar a custódia da carteira da Classe.
+
+[PAGINA 39]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+9.2.1. Considerando a totalidade do lastro, passível ou não de registro, trimestralmente ou
+em periodicidade compatível com o prazo médio ponderado dos Direitos de Crédito da
+carteira da Classe, o que for maior, o Custodiante dos Direitos de Crédito deve verificar a
+existência, integridade e titularidade do lastro dos Direitos de Crédito que ingressaram na
+carteira no período a título de substituição, assim como o lastro dos Direitos de Crédito
+vencidos e não pagos no mesmo período.
+9.2.2. O Custodiante ou a ADMINISTRADORA, conforme o caso, pode utilizar informações
+oriundas da Entidade Registradora, observado que deve verificar se tais informações são
+consistentes e adequadas à verificação.
+9.3. São atribuições do Custodiante:
+(i) realizar a liquidação física ou eletrônica e financeira dos Direitos de Crédito;
+(ii) cobrar e receber, em nome da Classe, pagamentos, resgate de títulos ou qualquer
+outro rendimento relativo aos ativos da carteira da Classe, depositando os valores
+recebidos diretamente em conta de titularidade da Classe ou, se for o caso, em conta
+vinculada;
+(iii) realizar a guarda da documentação relativa ao lastro dos Direitos de Crédito; e
+(iv) verificar a existência, integridade e titularidade do lastro, de forma individualizada ou
+por amostragem, utilizando modelo estatístico consistente e passível de verificação,
+bem como os parâmetros constantes dos Parâmetros de Amostragem.
+9.3.1. O Custodiante poderá subcontratar prestadores de serviços para a prestação de
+determinados serviços ao Fundo, na forma da regulamentação aplicável.
+9.3.2. Os prestadores de serviço eventualmente subcontratados pelo Custodiante não
+podem ser, em relação à Classe, originador, cedente, GESTOR, Consultora Especializada
+ou partes a eles relacionadas.
+Agente de Cobrança
+
+[PAGINA 40]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+9.4. A cobrança de Direitos de Crédito inadimplidos poderá ser realizada pelo Agente de
+Cobrança que poderá ser contratado.
+9.5. O Agente de Cobrança será responsável por:
+(i) adotar todos os procedimentos de cobrança dos Direitos Creditórios inadimplidos de
+titularidade da Classe; e
+(ii) dar ciência às respectivas Devedoras acerca da cessão dos Direitos de Crédito ao
+Fundo, nos termos do artigo 290 do Código Civil.
+Consultora Especializada
+9.6. A Consultora Especializada poderá ser contratada para prestação dos serviços de
+consultoria especializada, nos termos do art. 32, inciso I do Anexo Normativo II, que ficará
+responsável por:
+(i) buscar oportunidades de investimentos pela Classe junto à potenciais Cedentes,
+observando a Política de Investimento da Classe; e
+(ii) validar as Condições de Cessão; e
+(iii) dar ciência às respectivas Devedoras acerca da cessão dos Direitos de Crédito ao
+Fundo, nos termos do artigo 290 do Código Civil.
+CAPÍTULO X - REMUNERAÇÃO DOS PRESTADORES DE SERVIÇO
+Taxa de Administração
+10.1. Pelos serviços de administração fiduciária, custódia dos ativos integrantes da carteira
+do FUNDO, controladoria, escrituração e distribuição das Cotas, é devida pela Classe à
+ADMINISTRADORA uma Taxa de Administração equivalente a R$ 3.726,12 (Três mil,
+setecentos e vinte e seis reais e doze centavos), a ser pago mensalmente, por período
+vencido da data em que ocorrer a primeira integralização de Cotas da Classe, até o 5º dia útil
+do mês subsequente ao da prestação do serviço, sendo este valor atualizado pela variação
+do IGP-M a cada intervalo de 12 (doze) meses.
+
+[PAGINA 41]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+10.1.1. A Taxa de Administração será calculada e provisionada diariamente, à base de 1/252
+(um duzentos e cinquenta e dois avos) por Dia Útil, sobre o Patrimônio Líquido da Classe do
+Dia Útil imediatamente anterior.
+Taxa de Gestão
+10.2. Pelos serviços de gestão da carteira de Direitos de Crédito e Ativos Financeiros, é
+devida pela Classe ao GESTOR uma Taxa de Gestão equivalente a R$ 500,00 (Quinhentos
+reais) a ser pago mensalmente, por período vencido da data em que ocorrer a primeira
+integralização de Cotas da Classe, até o 5º dia útil do mês subsequente ao da prestação do
+serviço, sendo este valor atualizado pela variação do IGP-M a cada intervalo de 12 (doze)
+meses.
+10.2.1. A Taxa de Gestão será calculada e provisionada diariamente, à base de 1/252 (um
+duzentos e cinquenta e dois avos) por Dia Útil, sobre o Patrimônio Líquido da Classe do Dia
+Útil imediatamente anterior.
+10.3. Não serão cobradas da Classe ou dos Cotistas taxas de performance, de ingresso ou
+de saída.
+Taxa Máxima de Custódia
+10.4. Pelos serviços de custódia qualificada dos Direitos de Crédito e Ativos Financeiros, é
+devida pela Classe ao Custodiante a Taxa Máxima de Custódia equivalente a 0,01% (zero,
+zero um por cento) ao ano sobre o Patrimônio Líquido do Fundo, a ser pago mensalmente,
+por período vencido da data em que ocorrer a primeira integralização de Cotas da Classe, até
+o 5º dia útil do mês subsequente ao da prestação do serviço.
+10.4.1. A Taxa Máxima de Custódia será calculada e provisionada diariamente, à base de
+1/252 (um duzentos e cinquenta e dois avos) por Dia Útil, sobre o Patrimônio Líquido da
+Classe do Dia Útil imediatamente anterior.
+CAPÍTULO XI - DOS ENCARGOS DA CLASSE
+
+[PAGINA 42]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+11.1. Em acréscimo aos encargos dispostos na parte geral do presente Regulamento
+constituem encargos da Classe as seguintes despesas, que lhe podem ser debitadas
+diretamente:
+(i) Taxa de Performance;
+(ii) Taxa Máxima de Custódia;
+(iii) taxa de registro de direitos creditórios;
+(iv) despesas com a Consultora Especializada; e
+(v) despesas com o Agente de Cobrança.
+CAPÍTULO XII - DA ORDEM DE ALOCAÇÃO DE RECURSOS
+12.1. Diariamente, a partir da Data da 1ª Integralização de Cotas até a liquidação integral
+das obrigações da Classe, os recursos disponíveis serão utilizados para atender às
+exigibilidades da Classe, obrigatoriamente, na seguinte ordem de preferência, observado o
+disposto na Cláusula 16.2.3 abaixo:
+(i) encargos da Classe incorridos e não pagos;
+(ii) conforme cronograma constante do respectivo Suplemento, se houver, ou deliberado
+pelos cotistas reunidos em Assembleia Geral;
+(iii) aquisição de novos Direitos de Crédito e/ou Ativos Financeiros em observância à
+Política de Investimento da Classe; e
+CAPÍTULO XIII - PATRIMÔNIO LÍQUIDO E METODOLOGIA DE AVALIAÇÃO DOS
+ATIVOS
+13.1. Os Direitos de Crédito integrantes da carteira da Classe terão seu valor calculado,
+todo Dia Útil, pelos respectivos custos de aquisição, ajustado pro rata temporis pela
+respectiva taxa de desconto e/ou de juros remuneratórios prevista em cada Documento
+Comprobatório por ocasião de sua aquisição, computando-se a valorização em contrapartida
+à adequada conta de receita ou despesa no resultado do período, observados os
+procedimentos definidos na Instrução CVM 489.
+
+[PAGINA 43]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+13.2. Os Ativos Financeiros terão seu valor calculado todo Dia Útil a valor de mercado,
+apurado conforme a metodologia de avaliação descrita no manual de marcação a mercado
+da ADMINISTRADORA, cujo teor está disponível na sede da ADMINISTRADORA.
+13.3. Será constituída provisão para créditos de liquidação duvidosa referente aos Direitos
+de Crédito e aos Ativos Financeiros a partir do cálculo realizado pela ADMINISTRADORA.
+As perdas e provisões relacionadas aos Direitos de Crédito inadimplidos serão suportadas
+única e exclusivamente pela Classe e serão reconhecidas no resultado do período, conforme
+as regras e procedimentos do Manual de Provisionamento da ADMINISTRADORA.
+CAPÍTULO XIV - ASSEMBLEIA ESPECIAL DE COTISTAS
+14.1. Aplicam-se à Assembleia Especial de Cotistas os mesmos procedimentos previstos
+na parte geral deste Regulamento para a Assembleia Geral de Cotistas.
+14.2. Compete privativamente à Assembleia Especial de Cotistas deliberar sobre:
+(i) as demonstrações contábeis da Classe em, no mínimo, 15 (quinze) dias após
+estarem disponíveis aos Cotistas, contendo parecer do Auditor Independente;
+(ii) a substituição dos Prestadores de Serviços Essenciais;
+(iii) elevação da Taxa de Administração, da Taxa de Gestão e/ou da Taxa de
+Performance, inclusive nas hipóteses de reestabelecimento de tais taxas que tenham
+sido objeto de redução;
+(iv) a fusão, a incorporação, a cisão (total ou parcial), a transformação ou a
+liquidação da Classe;
+(v) a emissão de novas cotas observado o disposto na Cláusula Error! Reference
+source not found. deste Anexo;
+(vi) alteração das características, vantagens e direitos das Cotas;
+(vii) o plano de resolução de patrimônio líquido negativo e/ou o respectivo pedido
+de declaração judicial de insolvência da Classe, caso a Classe possua limitação de
+responsabilidade dos Cotistas;
+
+[PAGINA 44]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+(viii) alteração na Política de Investimento;
+(ix) a prorrogação do prazo de duração da Classe;
+(x) alteração dos Critérios de Elegibilidade;
+(xi) alteração dos Eventos de Avaliação, dos Eventos de Liquidação e das
+consequências deles decorrentes.
+14.2.1. As matérias previstas nos itens (iii), (iv), (v), (viii) e (ix) acima deverão ser aprovadas,
+em primeira ou segunda convocação, por Cotistas que representem, no mínimo, 75% (setenta
+e cinco por cento) das Cotas em circulação.
+14.2.2. A matéria prevista no item (vi) acima deverá ser aprovada por, no mínimo, a maioria
+dos Cotistas titulares das Cotas que estejam sendo objeto de alteração.
+CAPÍTULO XV - DOS EVENTOS DE AVALIAÇÃO
+15.1. Será considerado Evento de Avaliação da Classe qualquer dos seguintes eventos:
+(i) cessação ou renúncia pelos Prestadores de Serviços Essenciais ou pelos
+demais prestadores de serviço da Classe, a qualquer tempo e por qualquer motivo,
+da prestação dos serviços à Classe previstos neste Regulamento, sem que tenha
+havido sua substituição por outra instituição, de acordo com os procedimentos
+estabelecidos neste Regulamento;
+(ii) descumprimento, pelos Prestadores de Serviços Essenciais e/ou pelos demais
+prestadores de serviços da Classe, de seus deveres e obrigações estabelecidos neste
+Regulamento e nos demais documentos do FUNDO ou da Classe; e
+(iii) em caso de pedido de declaração judicial de insolvência.
+15.2. Na ocorrência de qualquer Evento de Avaliação, a ADMINISTRADORA deverá
+(i) imediatamente, suspender os procedimentos de aquisição de novos Direitos de Crédito e,
+se aplicável, de amortização extraordinária de Cotas; (ii) em até 5 (cinco) dias contados da
+ocorrência ou da identificação da ocorrência do referido Evento de Avaliação, convocar
+Assembleia de Cotistas, nos termos deste Regulamento para avaliar o grau de
+
+[PAGINA 45]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+comprometimento das atividades da Classe em razão do Evento de Avaliação, podendo a
+Assembleia de Cotistas deliberar (a) pela continuidade de Classe, hipótese em que a
+ADMINISTRADORA deverá adotar as medidas aprovadas pelos Cotistas na referida
+Assembleia de Cotistas para manutenção das atividades regulares da Classe, bem como
+para o saneamento do Evento de Avaliação, ou (b) que o Evento de Avaliação que deu causa
+à Assembleia de Cotistas constitui um Evento de Liquidação, hipótese em que serão
+observados as regras e os procedimentos descritos no Capítulo XVI abaixo.
+CAPÍTULO XVI - DOS EVENTOS DE LIQUIDAÇÃO E DA LIQUIDAÇÃO ANTECIPADA
+DA CLASSE
+16.1. Ocorrendo quaisquer dos Eventos de Liquidação, a ADMINISTRADORA deverá dar
+início aos procedimentos de liquidação antecipada da Classe, definidos nas Cláusulas a
+seguir.
+16.2. Será considerado Evento de Liquidação da Classe qualquer dos seguintes eventos:
+(i) por determinação da CVM, em caso de descumprimento de disposição legal ou
+regulamentar;
+(ii) por deliberação de Assembleia Geral de Cotistas, inclusive, sem limitação, mediante
+conversão de um Evento de Avaliação em um Evento de Liquidação, nos termos
+dispostos no Capítulo XV acima;
+(iii) caso seja verificado, pelo período de 90 (noventa) dias consecutivos,
+patrimônio líquido médio diário da classe de Cotas inferior a R$ 1.000.000,00 (um
+milhão de reais);
+16.2.1. Na hipótese prevista na Cláusula 16.1 acima, a Classe interromperá imediatamente a
+aquisição de Direitos de Crédito, caso ainda não tenham sido interrompidos anteriormente, e
+a ADMINISTRADORA deverá convocar imediatamente uma Assembleia de Cotistas, a fim
+de que os Cotistas deliberem sobre os procedimentos que serão adotados para preservar
+seus direitos, interesses e prerrogativas.
+16.2.2. Caso a Classe não detenha recursos em moeda corrente nacional suficientes para
+efetuar o pagamento do Resgate devido aos Cotistas em virtude da liquidação, o GESTOR
+tomará providências para obter propostas e identificar o melhor preço para os Direitos de
+Crédito e/ou Ativos Financeiros em carteira no mercado e as apresentará para a apreciação
+
+[PAGINA 46]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+dos Cotistas na Assembleia de Cotistas. Nessa hipótese, os Cotistas deverão deliberar (i)
+pela alienação dos Direitos de Crédito e Ativos Financeiros nos termos das propostas
+apresentadas pela ADMINISTRADORA ou (ii) pela possibilidade do Resgate dessas Cotas
+em Direitos de Crédito e/ou Ativos Financeiros, nos termos e condições constantes da
+legislação em vigor.
+16.2.3. Caso a deliberação tomada na Assembleia de Cotistas seja o Resgate de Cotas da
+Classe em moeda corrente nacional, serão observados os seguintes procedimentos:
+(i) a ADMINISTRADORA (a) liquidará todos os investimentos e aplicações detidas pela
+Classe e (b) transferirá todos os recursos recebidos à Conta da Classe;
+(ii) todos os recursos decorrentes do recebimento, pela Classe, dos valores dos Direitos
+de Crédito serão imediatamente destinados à Conta da Classe; e
+(iii) nesse caso, a ADMINISTRADORA debitará a Conta da Classe e procederá ao
+Resgate das Cotas até o limite dos recursos disponíveis, utilizando a totalidade dos
+recursos na seguinte ordem: (a) pagamento de despesas e encargos;
+16.2.4. Caso a deliberação tomada na Assembleia de Cotistas seja o Resgate de Cotas
+mediante a entrega dos Direitos de Crédito e/ou dos Ativos Financeiros integrantes da carteira
+em pagamento aos Cotistas, tal Assembleia de Cotistas deverá deliberar sobre os
+procedimentos de entrega dos Direitos de Crédito e Ativos Financeiros integrantes da carteira
+como pagamento pelo Resgate das Cotas, observada a regulamentação aplicável. Nesse
+caso, os Direitos de Crédito e os Ativos Financeiros serão entregues em pagamento aos
+Cotistas mediante a constituição de um condomínio civil e a correspondente fração ideal de
+cada Cotista e a ordem de prioridade estabelecida entre as classes, observadas as
+disposições do Código Civil.
+16.2.5. A ADMINISTRADORA notificará os Cotistas por meio de (i) carta endereçada a cada
+Cotista; e (ii) correio eletrônico endereçado a cada Cotista para que estes elejam um
+administrador para o referido condomínio de Direitos de Crédito e dos Ativos Financeiros, na
+forma do artigo 1.323 do Código Civil, informando a proporção de Direitos de Crédito e Ativos
+Financeiros a que cada Cotista faz jus, sem que isso represente qualquer responsabilidade
+da ADMINISTRADORA perante os Cotistas após a constituição do condomínio. Caso os
+Cotistas, no prazo de 30 (trinta) dias contados do recebimento da notificação mencionada
+acima, não indiquem à ADMINISTRADORA quem será o administrador do condomínio, o
+
+[PAGINA 47]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+Cotista que seja o titular do maior número de Cotas será o administrador do condomínio para
+os fins do artigo 1.323 do Código Civil.
+Liquidação por Deliberação da Assembleia de Cotistas
+16.3. Na hipótese de liquidação da Classe por deliberação da Assembleia de Cotistas, a
+ADMINISTRADORA deve promover a divisão de seu patrimônio entre os Cotistas, na
+proporção de suas Cotas, no prazo eventualmente definido na Assembleia de Cotistas. A
+Assembleia de Cotistas deverá deliberar sobre: (i) o plano de liquidação elaborado pelos
+Prestadores de Serviços Essenciais, no qual deve constar uma estimativa acerca da forma e
+cronograma de pagamento dos valores devidos aos Cotistas; e (ii) o tratamento a ser
+conferido aos direitos e obrigações dos Cotistas que não puderam ser contatados quando da
+convocação da Assembleia de Cotistas.
+Encerramento
+16.4. Após pagamento aos Cotistas do valor total das Cotas de suas titularidades, por meio
+de amortização ou resgate, conforme o caso, a ADMINISTRADORA deve efetuar o
+cancelamento do registro de funcionamento da Classe, por meio do encaminhamento à CVM,
+no prazo de 15 (quinze) dias, da ata da Assembleia de Cotistas que tenha deliberado a
+liquidação, se for o caso, e do termo de encerramento firmado pela ADMINISTRADORA,
+decorrente do resgate ou amortização total de Cotas.
+CAPÍTULO XVII - FATORES DE RISCO
+17.1. Sem prejuízo da verificação de eventuais responsabilidades atribuídas aos
+prestadores de serviços, a carteira da Classe e, por consequência, seu patrimônio estão
+submetidos a diversos riscos, dentre os quais se destacam, de forma não taxativa, os abaixo
+relacionados. Antes de adquirir Cotas, o investidor deve ler cuidadosamente este Capítulo.
+Riscos de Mercado
+17.1.1. Efeitos da política econômica do Governo Federal. A Classe, seus ativos, os Cedentes
+e as Devedoras estão sujeitos aos efeitos da política econômica praticada pelo Governo
+Federal. O Governo Federal intervém frequentemente na política monetária, fiscal e cambial
+e, consequentemente, também na economia do País. As medidas que podem vir a ser
+adotadas pelo Governo Federal para estabilizar a economia e controlar a inflação
+compreendem controle de salários e preços, aumento ou diminuição da taxa de juros,
+
+[PAGINA 48]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+desvalorização cambial, controle de capitais e limitações no comércio exterior, entre outras.
+O negócio, a condição financeira e os resultados das Devedoras, os setores econômicos
+específicos em que atuam, os Ativos Financeiros integrantes da carteira da Classe, bem como
+a originação e pagamento dos Direitos de Crédito podem ser adversamente afetados por
+mudanças nas políticas governamentais, bem como por: (i) flutuações das taxas de câmbio;
+(ii) alterações na inflação; (iii) alterações nas taxas de juros; (iv) alterações na política fiscal;
+e (v) outros eventos políticos, diplomáticos, sociais e econômicos que possam afetar o Brasil
+ou os mercados internacionais. Medidas do Governo Federal para manter a estabilidade
+econômica, bem como a especulação sobre eventuais atos futuros do governo podem gerar
+incertezas sobre a economia brasileira e uma maior volatilidade no mercado de capitais
+nacional, afetando adversamente os negócios, a condição financeira e os resultados da
+Classe.
+17.1.2. Flutuação dos Direitos de Crédito. O valor dos Direitos de Crédito que integram a
+carteira da Classe pode aumentar ou diminuir de acordo com a capacidade da Classe de
+receber os valores devidos pelas respectivas Devedoras. Caso a Classe não tenha êxito na
+recuperação dos Direitos de Crédito, a Classe poderá sofrer perdas, sendo que a
+ADMINISTRADORA, o GESTOR e o Custodiante não se responsabilizam por quaisquer
+perdas sofridas pelos Cotistas, inclusive, sem limitação, quando ocorridas em razão de não
+recebimento dos valores dos Direitos de Crédito pelas respectivas Devedoras.
+17.1.3. Flutuação dos Ativos Financeiros. O valor dos Ativos Financeiros que integram a
+carteira da Classe pode aumentar ou diminuir de acordo com as flutuações de preços e
+cotações de mercado. Em caso de queda do valor dos Ativos Financeiros, o patrimônio da
+Classe pode ser afetado. A queda nos preços dos ativos integrantes da carteira da Classe
+pode ser temporária, não existindo, no entanto, garantia de que não se estenda por períodos
+longos e/ou indeterminados.
+Riscos de Crédito
+17.1.4. Risco de Crédito relativo aos Direitos de Crédito. Decorre da capacidade das
+Devedoras de honrarem seus compromissos integralmente, conforme contratados. A Classe
+somente procederá à Amortização das Cotas em moeda corrente nacional à medida que os
+Direitos de Crédito sejam pagos pelas Devedoras, não havendo garantia de que a
+Amortização das Cotas ocorrerá integralmente nos cronogramas constantes dos respectivos
+Suplementos, se houver, ou nas datas aprovadas pela Assembleia Geral, nos termos deste
+Regulamento. Nessas hipóteses, não será devido, pela Classe, pela ADMINISTRADORA,
+pelo GESTOR ou pelo Custodiante, qualquer multa ou penalidade, de qualquer natureza.
+
+[PAGINA 49]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+17.1.5. Risco de Crédito relativo aos Ativos Financeiros. Decorre da capacidade das
+Devedoras e/ou emissores dos Ativos Financeiros e/ou das contrapartes da Classe de
+honrarem seus compromissos integralmente, conforme contratados no âmbito das operações
+com tais ativos. Alterações no cenário macroeconômico que possam comprometer a
+capacidade de pagamento, bem como alterações nas condições financeiras dos emissores
+e/ou das contrapartes dos referidos ativos e/ou na percepção do mercado acerca de tais
+emissores e/ou contrapartes ou da qualidade dos créditos podem trazer impactos
+significativos aos preços e liquidez dos Ativos Financeiros desses emissores ou contrapartes,
+provocando perdas para a Classe e para os Cotistas.
+17.1.6. Risco de formalização dos Direitos de Crédito. A carteira da Classe poderá conter
+Direitos de Crédito com irregularidades no que se refere à sua constituição, podendo, assim,
+obstar o pleno exercício, pela Classe, das prerrogativas decorrentes da titularidade dos
+Direitos de Crédito por ela adquiridos.
+17.1.7. Risco decorrente da falta de registro dos Contratos de Cessão. As vias originais de
+cada Contrato de Cessão não serão necessariamente registradas no Cartório de Registro de
+Títulos e Documentos na sede da Classe e dos Cedentes. O registro de operações de cessão
+de créditos tem por objetivo tornar pública a realização da cessão, de modo que: (i) a
+operação registrada prevaleça caso os Cedentes celebrem nova operação de cessão dos
+mesmos Direitos de Crédito com terceiros; e (ii) se afastem dúvidas quanto à data e às
+condições em que a cessão foi contratada em caso de ingresso dos Cedentes em processos
+de recuperação judicial, falência ou de plano de recuperação extrajudicial. A ausência de
+registro poderá representar risco à Classe (i) em relação a Direitos de Crédito reclamados por
+terceiros que tenham sido ofertados ou cedidos pelos Cedentes a mais de um cessionário; e
+(ii) em caso de ingresso dos Cedentes em processos de recuperação judicial, falência ou de
+plano de recuperação extrajudicial no âmbito dos quais a validade da cessão dos Direitos de
+Crédito venha a ser questionada, podendo dificultar, respectivamente, (a) a comprovação de
+que a cessão contratada com a Classe é anterior à cessão contratada com o outro cessionário
+e (b) a comprovação da validade da cessão perante terceiros, prejudicando assim o processo
+de recebimento e de cobrança dos Direitos de Crédito em questão e afetando adversamente
+o resultado da Classe.
+Risco de Liquidez
+17.1.8. Liquidez relativa aos Ativos Financeiros. Diversos motivos podem ocasionar a falta de
+liquidez dos mercados nos quais os Ativos Financeiros integrantes da carteira são negociados
+
+[PAGINA 50]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+e/ou outras condições atípicas de mercado. Caso isso ocorra, a Classe está sujeita a riscos
+de liquidez dos Ativos Financeiros detidos em carteira, situação em que a Classe pode não
+estar apta a efetuar pagamentos relativos à Amortização de suas Cotas.
+17.1.9. Liquidez relativa aos Direitos de Crédito. O investimento da Classe em Direitos de
+Crédito apresenta peculiaridades em relação às aplicações usuais da maioria dos fundos de
+investimento brasileiros, haja vista que não existe, no Brasil, mercado secundário com
+liquidez para tais Direitos de Crédito. Caso a Classe precise vender os Direitos de Crédito
+detidos em carteira, poderá não haver mercado comprador ou o preço de alienação de tais
+Direitos de Crédito poderá refletir essa falta de liquidez, causando perdas ao patrimônio da
+Classe.
+17.1.10. Classe Fechada – Risco de Liquidez. A Classe é constituída na forma de
+condomínio fechado, ou seja, sem admitir a possibilidade de resgate de suas Cotas a
+qualquer momento, de modo que as únicas formas que os Cotistas têm para se retirar
+antecipadamente da Classe são: (i) aprovação da liquidação do Classe em Assembleia de
+Cotistas, observado os quóruns de deliberação estabelecido neste Regulamento, e/ou (ii)
+negociação de suas cotas com terceiros, caso assim permitido por este Regulamento.
+Ademais, as classes de fundos de investimento em direitos creditórios, tais como a Classe,
+são um investimento de baixa liquidez no mercado brasileiro. Os Cotistas podem ter
+dificuldade em vender as Cotas de suas respectivas titularidades, bem como, caso os Cotistas
+precisem vender suas Cotas, poderá não haver comprador ou o preço de alienação das Cotas
+poderá refletir essa falta de liquidez, causando perda de patrimônio ao Cotista.
+17.1.11. Liquidez para negociação das Cotas em mercado secundário. A baixa liquidez
+do investimento nas Cotas pode implicar impossibilidade de venda das Cotas ou venda a
+preço inferior ao seu valor patrimonial, causando prejuízo aos Cotistas.
+17.1.12. Liquidação antecipada da Classe. Ocorrendo qualquer uma das hipóteses de
+liquidação antecipada previstas no Regulamento, a Classe poderá não ter recursos
+disponíveis em moeda corrente nacional para realizar o pagamento aos Cotistas, hipótese
+em que poderá ter que pagá-los com os Direitos de Crédito e Ativos Financeiros detidos em
+carteira, na forma disciplinada neste Regulamento.
+17.1.13. Amortização e Resgate condicionado das Cotas. As únicas fontes de recursos
+da Classe para efetuar o pagamento da Amortização e/ou Resgate das Cotas é a liquidação
+ou o pagamento, conforme o caso, dos: (i) Direitos de Crédito pelas respectivas Devedoras;
+e (ii) Ativos Financeiros pelos respectivos emissores e/ou contrapartes. Após o recebimento
+
+[PAGINA 51]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+desses recursos e, se for o caso, depois de esgotados todos os meios cabíveis para a
+cobrança dos referidos ativos, a Classe não disporá de quaisquer outras verbas para efetuar
+a Amortização e/ou o Resgate, total ou parcial, das Cotas. Considerando-se a sujeição da
+Amortização e/ou Resgate das Cotas à liquidação dos Direitos de Crédito e/ou dos Ativos
+Financeiros, conforme descrito no item acima, tanto a ADMINISTRADORA quanto o
+Custodiante estão impossibilitados de assegurar que as Amortizações e/ou Resgates das
+Cotas ocorrerão nas datas originalmente previstas, não sendo devido, pela Classe ou
+qualquer outra pessoa, incluindo a ADMINISTRADORA e o Custodiante, qualquer multa ou
+penalidade, de qualquer natureza, na hipótese de atraso ou falta de pagamento de
+Amortizações ou Resgates em virtude de inexistência de recursos suficientes na Classe.
+Risco Operacional
+17.1.14. Falhas de Procedimentos. Falhas nos procedimentos de cadastro, cobrança e
+controles internos adotados pela ADMINISTRADORA e/ou pela Cedente podem afetar
+negativamente a qualidade dos Direitos de Crédito e sua respectiva cobrança.
+17.1.15. Risco de enquadramento dos Direitos de Crédito aos Critérios de Elegibilidade
+e das formalidades de transferência de Direitos de Crédito. Falhas (i) na verificação do
+atendimento aos Critérios de Elegibilidade quando da aquisição Direitos de Crédito ou (ii) na
+verificação do atendimento das condições e exigências legais no âmbito da transferência dos
+Direitos de Crédito, dentre outros, podem afetar negativamente a qualidade dos Direitos de
+Crédito e sua respectiva cobrança.
+17.1.16. Risco de Sistemas. Dada a complexidade operacional própria dos fundos de
+investimento em direitos creditórios, não há garantia de que as trocas de informações entre
+os sistemas eletrônicos do Agente de Cobrança, da Consultora Especializada, do
+Custodiante, do GESTOR, da ADMINISTRADORA e da Classe se darão livres de erros. Caso
+qualquer desses riscos venha a se materializar, a aquisição, a cobrança ou a realização dos
+Direitos de Crédito poderá ser adversamente afetada, prejudicando o desempenho da Classe.
+17.1.17. Risco de Cobrança Extrajudicial e Judicial – No caso de os Devedores
+não cumprirem suas obrigações de pagamento dos Direitos Creditórios cedidos,
+poderá ser iniciada a cobrança extrajudicial ou judicial dos valores devidos. Nada
+garante, contudo, que referida cobrança atingirá os resultados almejados,
+recuperando para a Classe o total dos Direitos Creditórios cedidos que venham a ser
+inadimplidos pelos respectivos Devedores, o que poderá implicar perdas patrimoniais
+para a Classe e aos Cotistas. Ainda, os custos incorridos com os procedimentos
+
+[PAGINA 52]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+extrajudiciais ou judiciais necessários à cobrança dos Direitos Creditórios cedidos e
+à salvaguarda dos direitos, das garantias e das prerrogativas dos Cotistas são de
+inteira e exclusiva responsabilidade da Classe e, consequentemente, dos Cotistas. A
+Administradora e a Gestora não serão responsáveis, em conjunto ou isoladamente,
+por qualquer dano ou prejuízo sofrido pela Classe ou pelo Fundo ou por qualquer dos
+Cotistas em decorrência da não propositura (ou do não prosseguimento), pela Classe,
+pelo Fundo ou pelos Cotistas, de medidas judiciais ou extrajudiciais necessárias à
+preservação de seus direitos e prerrogativas.
+17.1.18. [Risco referente à verificação do lastro por amostragem. O GESTOR realizará
+auditoria periódica, podendo ocorrer por amostragem, nos Direitos de Crédito, de forma a
+verificar a regularidade dos Documentos Comprobatórios e da transferência realizada,
+conforme procedimentos de verificação definidos neste Regulamento. No âmbito dessas
+diligências, poderão ser constatadas falhas na formalização da transferência e na
+documentação, ainda que a documentação seja eletrônica, as quais podem acarretar
+prejuízos para a Classe, tais como a falta de assinaturas certificadas ou informações
+incorretas relativas aos Direitos de Crédito transferidos.
+Riscos dos Cedentes
+17.1.19. Invalidade ou Ineficácia da Transferência de Direitos de Crédito. A
+transferência onerosa dos Direitos de Crédito pode ser nula, anulável ou tornada ineficaz,
+impactando negativamente o patrimônio da Classe, na ocorrência dos seguintes eventos: (i)
+fraude contra credores, inclusive da massa, se no momento da transferência os Cedentes
+estiverem insolventes ou em decorrência do referido ato ilícito passasse ao estado de
+insolvência; (ii) fraude à execução, caso: (a) quando da transferência os Cedentes forem
+sujeitos passivos de demanda judicial capaz de reduzi-los à insolvência; ou (b) sobre os
+Direitos de Crédito adquiridos pender demanda judicial fundada em direito real; e (iii) fraude
+à execução fiscal, se os Cedentes, quando da formalização da transferência de créditos,
+sendo sujeitos passivos por débito para com a Fazenda Pública, por crédito tributário
+regularmente inscrito como dívida ativa, não dispuserem de bens para total pagamento da
+dívida fiscal.
+Outros Riscos
+17.1.20. Riscos e custos de cobrança. Os custos incorridos com os procedimentos
+judiciais ou extrajudiciais necessários à cobrança e à salvaguarda dos direitos da Classe
+sobre os Direitos de Crédito e dos Ativos Financeiros integrantes da carteira da Classe são
+
+[PAGINA 53]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+de inteira e exclusiva responsabilidade da Classe, devendo ser suportados até o limite total
+de seu Patrimônio Líquido. A ADMINISTRADORA, o GESTOR e o Custodiante, bem como
+quaisquer de suas respectivas controladas e coligadas ou outras sociedades sob controle
+comum não são responsáveis, em conjunto ou isoladamente, pela adoção ou manutenção
+dos referidos procedimentos, caso os Cotistas deixem de aportar os recursos necessários
+para tanto. O ingresso em juízo submete a Classe, ainda, à discricionariedade e ao
+convencimento dos julgadores das respectivas ações judiciais.
+17.1.21. Limitação do gerenciamento de riscos. A realização de investimentos na
+Classe expõe o investidor aos riscos a que a Classe está sujeita, os quais poderão acarretar
+perdas para os Cotistas. Ainda que a ADMINISTRADORA e/ou o GESTOR mantenham
+sistema de gerenciamento de riscos das aplicações da Classe, não há qualquer garantia de
+eliminação da possibilidade de perdas para a Classe e para os Cotistas. Em condições
+adversas de mercado, esse sistema de gerenciamento de riscos poderá ter sua eficiência
+reduzida.
+17.1.22. Risco decorrente da precificação dos ativos. Os ativos integrantes da carteira
+da Classe serão avaliados de acordo com critérios e procedimentos estabelecidos para
+registro e avaliação, conforme regulamentação em vigor. Referidos critérios, tais como os de
+marcação a mercado dos Ativos Financeiros (mark-to-market), poderão causar variações nos
+valores dos ativos integrantes da carteira da Classe, resultando em aumento ou redução do
+valor das Cotas.
+17.1.23. Inexistência de garantia de rentabilidade. As aplicações na Classe não contam
+com garantia: (i) da ADMINISTRADORA; (ii) do Custodiante; (iii) do GESTOR; (iv) do Agente
+de Cobrança; (v) da Consultora Especializada; ou (vi) do Fundo Garantidor de Créditos –
+FGC, ou mesmo qualquer outra garantia. Caso a Classe não obtenha êxito na recuperação
+dos Direitos de Crédito, o Cotista pode ter rentabilidade inferior à esperada ou mesmo
+prejuízo em razão do seu investimento na Classe.
+17.1.24. Riscos Provenientes do Uso de Derivativos. Com a única finalidade de proteger
+as posições detidas à vista pela Classe (hedge), a ADMINISTRADORA, em nome da Classe,
+poderá contratar operações no mercado de derivativos. Tais operações, entretanto, poderão
+afetar negativamente a rentabilidade da Classe de tal forma que os Cotistas poderão suportar
+prejuízos em decorrência da utilização destes instrumentos.
+17.1.25. Ausência de classificação de risco das Cotas. A Classe não está obrigada a
+obter classificação de risco emitida por Agência Classificadora de Risco para suas Cotas, o
+
+[PAGINA 54]
+ANEXO I - DESCRITIVO DA CLASSE ÚNICA DE COTAS DO ALPE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS
+que pode dificultar a avaliação, por parte do Cotista, da qualidade do crédito representado
+pelas Cotas e da capacidade da Classe em honrar com os pagamentos das Cotas da Classe,
+depreciação dos ativos financeiros integrantes da carteira ou por eventuais prejuízos em caso
+de liquidação da Classe ou resgate de Cotas, sendo responsáveis tão somente por perdas
+ou prejuízos resultantes de comprovado erro ou má-fé de sua parte.
+
+[PAGINA 55]
+ANEXO II - MODELOS DE SUPLEMENTO
+ANEXO II - MODELO DE SUPLEMENTO
+MODELO DE SUPLEMENTO DAS COTAS
+SUPLEMENTO COTAS
+1. O presente documento constitui o suplemento nº 03 (“Suplemento Cotas”) da Série
+Única de Cotas da [●]ª ([●]) Emissão do [●], inscrito no CNPJ sob o n [●], devidamente
+registrada junto à CVM, constituída sob a forma de condomínio fechado, regida pela
+Resolução do Conselho Monetário Nacional n° 2.907, de 29 de novembro de 2001, conforme
+alterada, pela Resolução da CVM nº 175, de 23 de dezembro de 2022, conforme em vigor, e
+por seu regulamento, conforme alterado de tempos em tempos (“Regulamento”), neste ato
+representada por sua instituição administradora, a TRUSTEE DISTRIBUIDORA DE TÍTULOS
+E VALORES MOBILIÁRIOS LTDA., instituição financeira com sede na cidade de São Paulo,
+Estado de São Paulo, na Avenida Brigadeiro Faria Lima, 3.477, 11º andar, Torre Norte, Itaim
+Bibi, inscrita no CNPJ sob o nº 67.030.395/0001-46, autorizada pela CVM para o exercício
+profissional de administração de carteira, por meio do Ato Declaratório nº. 12.691, de 16 de
+novembro de 2012 (“ADMINISTRADORA”).
+2. Serão emitidas, nos termos deste Suplemento Cotas e do Regulamento, no máximo [●]
+Cotas, no valor de R$ [●] ([●]) cada, na 1ª Data de Integralização, para oferta pública nos
+termos da Resolução CVM nº 160, de 13 de julho de 2022, conforme alterada.
+3. Características:
+I. Valor total de emissão: Até R$ [●];
+II. Data de emissão: [●];
+III. Início da amortização: [●];
+IV. Cronograma de amortização: [●]
+IV. Vencimento final: [●];
+V. Remuneração das Cotas: [●]; e
+VI. Cronograma de pagamento da Remuneração das Cotas: [●].
+4. Regime de Colocação: [●].
+5. Forma de integralização: [●].
+
+[PAGINA 56]
+ANEXO II - MODELOS DE SUPLEMENTO
+6. Quando não expressamente definidos, os termos definidos utilizados neste Suplemento
+terão os mesmos significado a eles atribuído no Regulamento.
+7. O presente Suplemento, uma vez assinado pela ADMINISTRADORA, constituirá parte
+integrante do Regulamento e de seus Anexos e por eles será regido. As Cotas terão as
+características, poderes, direitos, prerrogativas, privilégios, deveres e obrigações previstas
+no Regulamento e em seus Anexos.
+São Paulo, [DATA].
+TRUSTEE DISTRIBUIDORA DE TÍTULOS E
+VALORES MOBILIÁRIOS LTDA.
+Administrador
+
+[PAGINA 57]
+ANEXO III - PARÂMETROS PARA A VERIFICAÇÃO DO LASTRO POR AMOSTRAGEM
+ANEXO III - PARÂMETROS PARA A VERIFICAÇÃO DO LASTRO POR AMOSTRAGEM
+A verificação de lastro dos Direitos de Crédito será realizada pelo Custodiante, por
+amostragem, conforme facultado pelo art. 20, VII, do Anexo Normativo II e pelo
+Regulamento.
+Para a verificação do lastro dos Direitos Creditórios, o Custodiante contratará uma empresa
+de auditoria que deverá utilizar os seguintes procedimentos e parâmetros em relação à
+quantidade de Direitos Creditórios transferidos à carteira da Classe:
+Procedimentos realizados
+(a) obtenção de base de dados analítica por recebível, junto ao Gestor, para seleção de
+uma amostra de itens para fins de verificação dos Documentos Comprobatórios.
+(b) seleção de uma amostra aleatória de itens a serem verificados. A seleção dos
+Direitos Creditórios será obtida de forma aleatória: (1) dividindo-se o tamanho da
+população (N) pelo tamanho da amostra (n), obtendo um intervalo de retirada (K); (2) sorteia-
+se o ponto de partida; e (3) a cada K elementos, será retirada uma amostra.
+Será selecionada uma amostra utilizando as bases de dados (1) e (2) unificadas,
+obedecendo aos seguintes critérios:
+Tamanho da amostra:
+O tamanho da amostra será definido por meio da aplicação da seguinte fórmula matemática
+e seguintes parâmetros estatísticos:
+n = _N * z² * p * (1 – p)_
+ME² * (N – 1) + z² * p * (1-p)
+Onde:
+n = tamanho da amostra
+N = totalidade de direitos creditórios adquiridos
+z = Critical score = 1,96
+p = proporção a ser estimada = 50%
+ME = erro médio = 5,8%
+
+[PAGINA 58]
+ANEXO III - PARÂMETROS PARA A VERIFICAÇÃO DO LASTRO POR AMOSTRAGEM
+Base de seleção e critério de seleção
+(c) Sem prejuízo ao disposto no parágrafo abaixo, a população base para a seleção da
+amostra compreenderá os Direitos Creditórios em aberto (a vencer) e Direitos de Crédito
+recomprados no trimestre de referência.
+Além da verificação por amostragem, serão verificados, ainda, 100% (cem por cento) dos
+créditos inadimplidos e os substituídos da carteira da Classe no referido trimestre.
+A seleção dos Direitos Creditórios será obtida da seguinte forma: (1) Para os 5 (cinco)
+Cedentes mais representativos em aberto na carteira e para os 5 (cinco) Cedentes mais
+representativos que tiveram títulos recomprados serão selecionados os 3 (três) Direitos
+Creditórios de maior valor; (2) adicionalmente serão selecionados os demais itens para
+completar a quantidade total de itens da amostra.
+Será utilizado o software ACL para a extração da amostra.
+

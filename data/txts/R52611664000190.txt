@@ -1,0 +1,706 @@
+[PAGINA 1]
+REGULAMENTO DO RWM JS
+FUNDO DE INVESTIMENTO
+FINANCEIRO MULTIMERCADO
+CRÉDITO PRIVADO
+CNPJ: 52.611.664/0001-90
+Data de entrada em vigor: 06/02/2024
+Página 1 de 20
+
+[PAGINA 2]
+PARTE GERAL DO REGULAMENTO
+DO RWM JS FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO CRÉDITO PRIVADO
+Capítulo I. Do FUNDO
+Artigo 1º. O RWM JS FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO CRÉDITO PRIVADO (doravante
+designado FUNDO) é uma comunhão de recursos, constituído sob a forma de condomínio aberto de natureza
+especial, e tem como público-alvo investidores profissionais.
+Parágrafo Primeiro – O FUNDO é regido por este regulamento (“Regulamento”) e pelas disposições legais e
+regulamentares que lhe forem aplicáveis, em especial a Resolução editada pela Comissão de Valores Mobiliários
+(“CVM”) nº 175, de 23 de dezembro de 2023 (“Resolução CVM 175”).
+Parágrafo Segundo – Para permitir uma total compreensão das características, objetivos e riscos relacionados ao
+FUNDO, é recomendada a leitura deste Regulamento em conjunto com os Anexos, Apêndices (se houver), e demais
+materiais do FUNDO.
+Parágrafo Terceiro – Este Regulamento, a Lâmina de Informações Essenciais (quando houver) e os demais materiais
+relacionados ao FUNDO estão disponíveis no website do ADMINISTRADOR (https://www.reag.com.br/) da GESTORA
+(https://www.reag.com.br/), do distribuidor (https://reag.com.br/) e no website da Comissão de Valores Mobiliários - CVM
+(www.cvm.gov.br).
+Capítulo II. Dos Prestadores de Serviços
+Artigo 2º. São prestadores de serviços do FUNDO:
+I. ADMINISTRADOR: REAG DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., sociedade anônima,
+inscrita no CNPJ/ME sob o nº 34.829.992/0001-86, com sede na cidade de São Paulo, Estado de São Paulo, na
+Avenida Brigadeiro Faria Lima, nº 2.277, 17º andar, conjunto 1.702, Jardim Paulistano, CEP 01452-000,
+devidamente autorizada à prestação dos serviços de administração de carteira de títulos e valores mobiliários por
+meio do Ato Declaratório nº 18.703, expedido pela CVM em 2 de setembro de 2020.
+II. GESTORA: REAG WM GESTORA DE PATRIMONIO LTDA., sociedade limitada, inscrita no CNPJ/ME sob o nº
+05.119.639/0001-04, com sede na Cidade e Estado de São Paulo, na Avenida Brigadeiro Faria Lima, nº 2.277, 17º
+andar, conjunto 1.702, Jardim Paulistano, CEP 01452-000, devidamente autorizada à prestação dos serviços de
+administração de carteira de títulos e valores mobiliários por meio do Ato Declaratório nº 7.042, expedido em 02 de
+dezembro de 2002.
+III. III. CUSTODIANTE (custódia e tesouraria): REAG DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS
+S.A., sociedade anônima, inscrita no CNPJ/ME sob o nº 34.829.992/0001-86, com sede na cidade de São Paulo,
+Estado de São Paulo, na Avenida Brigadeiro Faria Lima, nº 2.277, 17º andar, conjunto 1.702, Jardim Paulistano,
+CEP 01452-000, devidamente autorizada à prestação dos serviços de administração de carteira de títulos e valores
+mobiliários por meio do Ato Declaratório nº 18.703, expedido pela CVM em 2 de setembro de 2020.
+Capítulo III. Da Responsabilidade dos Prestadores de Serviços
+Artigo 3º. Os serviços de administração e gestão são prestados ao FUNDO em regime de melhores esforços e como
+obrigação de meio, pelo que o ADMINISTRADOR e a GESTORA não garantem qualquer nível de resultado ou
+desempenho dos investimentos aos cotistas no FUNDO. Como prestadores de serviços do FUNDO, o
+ADMINISTRADOR, e a GESTORA não são, sob qualquer forma, responsáveis por qualquer erro de julgamento ou por
+Data de entrada em vigor: 06/02/2024
+Página 2 de 20
+
+[PAGINA 3]
+qualquer perda sofrida pelo FUNDO, com exceção das hipóteses de comprovada culpa, dolo ou má-fé da GESTORA
+e/ou do ADMINISTRADOR.
+Parágrafo Primeiro – O ADMINISTRADOR e a GESTORA, bem como os demais prestadores de serviços do FUNDO ou
+da Classe responsabilizam-se, perante o FUNDO e entre si, cada qual e individualmente, exclusivamente pelas suas
+respectivas atribuições previstas neste Regulamento e na regulamentação aplicável, bem como por quaisquer prejuízos
+ou perdas decorrentes do descumprimento, quer por seus representantes, empregados, administradores ou prepostos,
+de suas respectivas obrigações assumidas neste Regulamento, ou ainda de suas obrigações decorrentes de normas
+legais, desde que tal descumprimento seja decorrente de comprovado dolo, culpa, ou resultado de negligência ou fraude,
+devendo cada qual, individualmente, arcar com as perdas decorrentes de multas, juros ou outras penalidades impostas
+por disposição legal ou decisão expedida por autoridade judicial ou administrativa competente.
+Parágrafo Segundo - A aferição de responsabilidades dos prestadores de serviços tem como parâmetros as obrigações
+previstas na regulamentação vigente e em regulamentações específicas, assim como aquelas previstas neste
+Regulamento e no respectivo contrato de prestação de serviços e será aferida e apurada em processo judicial ou
+administrativo.
+Artigo 4º. Compete à GESTORA, observadas as limitações legais e as previstas na regulamentação aplicável, praticar
+os atos necessários à gestão da carteira de ativos, na sua respectiva esfera de atuação.
+Parágrafo Primeiro - Inclui-se entre as obrigações da GESTORA contratar, em nome do fundo, com terceiros
+devidamente habilitados e autorizados, os seguintes serviços:
+I – intermediação de operações para a carteira de ativos;
+II – distribuição de cotas;
+III – consultoria de investimentos;
+IV – classificação de risco por agência de classificação de risco de crédito;
+V – formador de mercado de classe fechada; e
+VI – cogestão da carteira de ativos.
+Parágrafo Segundo - A GESTORA e o ADMINISTRADOR podem prestar os serviços de que tratam os incisos I e II do
+parágrafo acima, observada a regulamentação aplicável às referidas atividades.
+Parágrafo Terceiro - Os serviços de que tratam as alíneas dos incisos III a VI do parágrafo acima somente são de
+contratação obrigatória pela GESTORA caso assim deliberado pela assembleia de cotistas da classe de cotas.
+Parágrafo Quarto - Compete à GESTORA exercer o direito de voto decorrente de ativos detidos pela classe, realizando
+todas as ações necessárias para tal exercício.
+Artigo 5º. Cabe ao ADMINISTRADOR além das demais previstas na Resolução CVM 175 e em regulamentação
+específica:
+I – diligenciar para que sejam mantidos, às suas expensas, atualizados e em perfeita ordem:
+a) o registro de cotistas;
+b) o livro de atas das assembleias gerais;
+c) o livro ou lista de presença de cotistas;
+d) os pareceres do auditor independente; e
+e) os registros contábeis referentes às operações e ao patrimônio do FUNDO; e
+II – pagar a multa cominatória às suas expensas, nos termos da legislação vigente, por cada dia de atraso no
+cumprimento dos prazos previstos na regulamentação aplicável;
+Data de entrada em vigor: 06/02/2024
+Página 3 de 20
+
+[PAGINA 4]
+III – elaborar e divulgar as informações periódicas e eventuais da classe de cotas;
+VI – manter atualizada junto à CVM a lista de todos os prestadores de serviços contratados pelo FUNDO, inclusive os
+prestadores de serviços essenciais, bem como as demais informações cadastrais do FUNDO e suas classes de cotas;
+V – manter serviço de atendimento ao cotista, responsável pelo esclarecimento de dúvidas e pelo recebimento de
+reclamações, conforme definido neste Regulamento;
+VI – nas classes abertas, receber e processar os pedidos de resgate;
+VII – monitorar as hipóteses de liquidação antecipada, se houver;
+VIII – observar as disposições constantes do regulamento; e
+XI – cumprir as deliberações da assembleia de cotistas.
+Artigo 6º. O CUSTODIANTE é responsável pela prestação de serviços de custódia dos valores mobiliários do FUNDO,
+devendo acatar somente as ordens emitidas pelo ADMINISTRADOR, GESTORA ou por seus representantes legais ou
+mandatários, devidamente autorizados, bem como executar somente as ordens que estejam diretamente vinculadas às
+operações da Classe.
+Capítulo IV - Substituição de Prestador de Serviço Essencial
+Artigo 7º. A GESTORA e o ADMINISTRADOR devem ser substituídos nas hipóteses de:
+I – descredenciamento para o exercício da atividade que constitui o serviço prestado ao FUNDO, por decisão da CVM;
+II – renúncia; ou
+III – destituição, por deliberação da assembleia geral de cotistas.
+Parágrafo Único. O pedido de declaração judicial de insolvência do FUNDO impede o ADMINISTRADOR de renunciar
+à administração fiduciária do FUNDO, mas não sua destituição por força de deliberação da assembleia de cotistas.
+Artigo 8º. Nas hipóteses de descredenciamento ou renúncia, fica o ADMINISTRADOR obrigado a convocar
+imediatamente assembleia geral de cotistas para eleger um substituto, a se realizar no prazo de até 15 (quinze) dias,
+sendo facultada a convocação da assembleia a cotistas que detenham cotas representativas de ao menos 5% (cinco
+por cento) do patrimônio líquido do FUNDO.
+Parágrafo Primeiro - No caso de renúncia, o prestador de serviço essencial deve permanecer no exercício de suas
+funções até sua efetiva substituição, que deve ocorrer no prazo máximo de 90 (noventa) dias, contados a partir da
+renúncia.
+Parágrafo Segundo - Caso o prestador de serviço essencial renuncie e não seja substituído dentro do prazo referido, o
+FUNDO deve ser liquidado, nos termos do Capítulo XV. Da Liquidação do Anexo – Classe de Cotas, devendo a
+GESTORA permanecer no exercício de suas funções até a conclusão da liquidação e o ADMINISTRADOR até o
+cancelamento do registro do FUNDO na CVM.
+Parágrafo Terceiro - No caso de descredenciamento de prestador de serviço essencial compete à CVM nomear
+administrador ou gestor temporário, conforme o caso, inclusive para viabilizar a convocação de assembleia de cotistas
+de que trata o caput.
+Parágrafo Quarto – Caso o prestador de serviço essencial seja descredenciado e não seja substituído pela assembleia
+geral de cotistas, o FUNDO deve ser liquidado, nos termos Capítulo XV. Da Liquidação do Anexo – Classe de Cotas,
+devendo a GESTORA permanecer no exercício de suas funções até a conclusão da liquidação e o ADMINISTRADOR
+até o cancelamento do registro do FUNDO na CVM.
+Data de entrada em vigor: 06/02/2024
+Página 4 de 20
+
+[PAGINA 5]
+Parágrafo Quinto - No caso de alteração de prestador de serviço essencial, o ADMINISTRADOR ou a GESTORA,
+conforme aplicável, deve encaminhar ao seu substituto cópia de toda a documentação prevista na regulamentação em
+vigor, em até 15 (quinze) dias contados da efetivação da alteração.
+Capítulo V. Da(s) Classe(s) e Despesas do FUNDO
+Artigo 9º. O FUNDO possui uma única classe de cotas.
+Parágrafo Primeiro – As seguintes despesas podem ser pagas diretamente pelo FUNDO:
+I – taxas, impostos ou contribuições federais, estaduais, municipais ou autárquicas, que recaiam ou venham a recair
+sobre os bens, direitos e obrigações do FUNDO;
+II – despesas com o registro de documentos, impressão, expedição e publicação de relatórios e informações periódicas;
+III – despesas com correspondências de interesse do FUNDO, inclusive comunicações aos cotistas;
+IV – honorários e despesas do auditor independente;
+V – emolumentos e comissões pagas por operações da carteira de ativos;
+VI – despesas com a manutenção de ativos cuja propriedade decorra de execução de garantia ou de acordo com
+devedor;
+VII – honorários de advogado, custas e despesas processuais correlatas, incorridas em razão de defesa dos interesses
+do FUNDO, em juízo ou fora dele, inclusive o valor da condenação imputada, se for o caso;
+VIII – gastos derivados da celebração de contratos de seguro sobre os ativos da carteira, assim como a parcela de
+prejuízos da carteira não coberta por apólices de seguro, salvo se decorrente diretamente de culpa ou dolo dos
+prestadores dos serviços no exercício de suas respectivas funções;
+XI – despesas relacionadas ao exercício de direito de voto decorrente de ativos da carteira;
+X – despesas com a realização de assembleia de cotistas;
+XI – despesas inerentes à constituição, fusão, incorporação, cisão, transformação ou liquidação da classe;
+XII – despesas com liquidação, registro e custódia de operações com ativos da carteira;
+XIII – despesas com fechamento de câmbio, vinculadas às operações da carteira de ativos;
+XIV – royalties devidos pelo licenciamento de índices de referência, desde que cobrados de acordo com contrato
+estabelecido entre o ADMINISTRADOR e a instituição que detém os direitos sobre o índice;
+XV – taxas de administração e de gestão;
+XVI – montantes devidos a fundos investidores na hipótese de acordo de remuneração com base na taxa de
+administração, performance ou gestão;
+XVII – taxa máxima de distribuição;
+XVIII – despesas relacionadas ao serviço de formação de mercado; e
+XIX taxas devidas aos prestadores de serviços, as quais devem ser provisionadas por dia útil e apropriadas conforme
+estabelecido neste Regulamento.
+Parágrafo Segundo – Quaisquer despesas não previstas como despesas e/ou contingências do FUNDO devem correr
+por conta do prestador de serviço essencial que a tiver contratado.
+Capítulo VI. Assembleia Geral de Cotistas
+Artigo 10. Compete privativamente à assembleia de cotistas deliberar sobre as seguintes matérias, conforme o caso:
+I – as demonstrações contábeis do FUNDO e de suas classes de cotas;
+II – a substituição do ADMINISTRADOR e/ou do GESTORA;
+III – na classe de cotas fechada, a emissão de novas cotas;
+IV – a fusão, a incorporação, a cisão, total ou parcial, a transformação ou a liquidação do FUNDO ou de suas classes
+de cotas;
+Data de entrada em vigor: 06/02/2024
+Página 5 de 20
+
+[PAGINA 6]
+V – a alteração deste Regulamento, incluindo seus anexos e apêndices, ressalvado o disposto no Artigo 52 da Resolução
+CVM 175;
+VI – o plano de resolução de patrimônio líquido negativo, nos termos do Artigo 122 da Resolução CVM 175; e
+VII – o pedido de declaração judicial de insolvência das classe de cotas, se houver.
+Parágrafo Único – As matérias comuns a todas as classes de cotas do FUNDO serão deliberadas na Assembleia Geral
+de Cotistas do FUNDO, ao passo que matérias de interesse apenas de determinada classe de cotas deve ser objeto de
+deliberação em Assembleia Especial de cotistas da respectiva classe de cotas.
+Artigo 11. A convocação da assembleia de cotistas deve ser encaminhada a cada cotista da classe convocada e
+disponibilizada nas páginas do ADMINISTRADOR, GESTORA e, caso a distribuição de cotas esteja em andamento, dos
+distribuidores na rede mundial de computadores
+Parágrafo Único - A convocação da assembleia de cotistas deve enumerar, expressamente, na ordem do dia, todas as
+matérias a serem deliberadas, bem como deve constar, obrigatoriamente, dia, hora e local em que será realizada a
+assembleia de cotistas, sem prejuízo da possibilidade de a assembleia ser parcial ou exclusivamente eletrônica.
+Artigo 12. Caso seja admitida a participação do cotista por meio de sistema eletrônico, a convocação deve conter, no
+mínimo, informações detalhando as regras e os procedimentos para viabilizar a participação e votação a distância, ou,
+deve conter a indicação dos endereços na rede mundial de computadores onde a informação completa deve estar
+disponível a todos os investidores.
+Artigo 13. A Assembleia Geral de cotistas pode ser realizada:
+I – de modo exclusivamente eletrônico, caso os cotistas somente possam participar e votar por meio de comunicação
+escrita ou sistema eletrônico; ou
+II – de modo parcialmente eletrônico, caso os cotistas possam participar e votar tanto presencialmente quanto a distância
+por meio de comunicação escrita ou sistema eletrônico.
+Parágrafo Primeiro -- Os cotistas também poderão votar por meio de comunicação escrita ou eletrônica, desde que (i)
+referida possibilidade conste expressamente da convocação da respectiva assembleia, e (ii) a manifestação de voto
+enviada pelo cotistas seja recebida pelo ADMINISTRADOR antes do início da assembleia.
+Parágrafo Segundo - A convocação da assembleia de cotistas deve ser feita com 10 (dez) dias de antecedência, no
+mínimo, da data de sua realização, sem prejuízo de regras específicas, dispostas na Resolução CVM 175.
+Parágrafo Terceiro - Independente das formalidades previstas neste artigo e na regulamentação em vigor, a presença
+da totalidade dos cotistas do FUNDO na Assembleia Geral de cotistas do FUNDO supre a falta de convocação.
+Artigo 14. As deliberações da Assembleia Geral de cotistas do FUNDO podem ser adotadas por meio do processo de
+consulta formal enviada pelo ADMINISTRADOR a cada cotista, o qual deverá responder ao ADMINISTRADOR por
+escrito no prazo de 10 (dez) dias contado da consulta por meio eletrônico, ou de 15 (quinze) dias, sem necessidade de
+reunião dos cotistas.
+Artigo 15. O ADMINISTRADOR e a GESTORA, assim como o cotista ou grupo de cotistas que detenha, no mínimo, 5%
+(cinco por cento) do total de cotas emitidas do FUNDO, podem convocar, a qualquer tempo, assembleia de cotistas para
+deliberar sobre ordem do dia de interesse do FUNDO.
+Data de entrada em vigor: 06/02/2024
+Página 6 de 20
+
+[PAGINA 7]
+Parágrafo Primeiro - O pedido de convocação pela GESTORA, pelo CUSTODIANTE ou por cotistas deve ser dirigido ao
+ADMINISTRADOR, que deve, no prazo máximo de 30 (trinta) dias contado do recebimento, convocar a assembleia de
+cotistas.
+Parágrafo Segundo - A convocação e a realização da assembleia devem ser custeadas pelos requerentes, salvo se a
+assembleia assim convocada deliberar em contrário.
+Artigo 16. A assembleia de cotistas se instala com a presença de qualquer número de cotistas.
+Artigo 17. As deliberações da Assembleia Geral de cotistas do FUNDO serão tomadas por maioria de votos dos
+presentes, observada a existência de quórum qualificado para determinadas matérias, dispostas na Resolução CVM
+175 ou neste Regulamento e seus anexos e apêndices, se houver.
+Artigo 18. Não podem votar nas assembleias de cotistas:
+I – o prestador de serviço, essencial ou não;
+II – os sócios, diretores e empregados do prestador de serviço;
+III – partes relacionadas ao prestador de serviço, seus sócios, diretores e empregados;
+IV – o cotista que tenha interesse conflitante com o fundo, classe ou subclasse no que se refere à matéria em votação;
+e
+V – o cotista, na hipótese de deliberação relativa a laudos de avaliação de bens de sua propriedade.
+Parágrafo Único. A vedação acima não se aplicada quando:
+I - os únicos cotistas forem, no momento de seu ingresso no FUNDO, nas classes de cotas ou subclasse, conforme o
+caso, as pessoas mencionadas nos incisos I a V acima;
+II - houver aquiescência expressa da maioria dos demais cotistas do FUNDO, da mesma classe ou subclasse, conforme
+o caso, que pode ser manifestada na própria assembleia ou constar de permissão previamente concedida pelo cotista,
+seja específica ou genérica, e arquivada pelo ADMINISTRADOR.
+Artigo 19. O resumo das deliberações deverá ser enviado a cada cotista no prazo de até 30 (trinta) dias após a data de
+realização da Assembleia, podendo tal resumo ser disponibilizado por meio do extrato de conta.
+Capítulo VII. Divulgação de Informações
+Artigo 20. Sem prejuízo das responsabilidades do ADMINISTRADOR dispostas no Capítulo III. Da Responsabilidade
+dos Prestadores de Serviços, o ADMINISTRADOR do FUNDO deve:
+I – calcular e divulgar o valor da cota e do patrimônio líquido das classes e subclasses de cotas abertas:
+a) diariamente; ou
+b) para classes e subclasses que não ofereçam liquidez diária a seus cotistas, em periodicidade compatível com a
+liquidez da respectiva classe ou subclasse, desde que a periodicidade esteja expressamente prevista no regulamento;
+II – disponibilizar a demonstração de desempenho aos cotistas das classes e subclasses de investimentos do público
+em geral, até o último dia útil de fevereiro de cada ano;
+III – divulgar, em lugar de destaque na sua página na rede mundial de computadores e disponível para acesso gratuito
+do público em geral, a demonstração de desempenho relativa:
+a) aos 12 (doze) meses findos em 31 de dezembro, até o último dia útil de fevereiro de cada ano; e
+b) aos 12 (doze) meses findos em 30 de junho, até o último dia útil de agosto de cada ano; e
+Data de entrada em vigor: 06/02/2024
+Página 7 de 20
+
+[PAGINA 8]
+IV – disponibilizar as informações da classe de forma equânime entre todos os cotistas da mesma classe e, se for o
+caso, subclasse, no mínimo conforme estabelecido na regulamentação vigente, no tocante à periodicidade, prazo e teor
+das informações.
+Capítulo VIII. Demonstrações Financeiras
+Artigo 21. O FUNDO deve ter escrituração contábil própria
+Parágrafo Primeiro - As demonstrações contábeis do FUNDO devem ser auditadas anualmente por auditor independente
+registrado na CVM, observadas as normas que disciplinam o exercício dessa atividade.
+Art. 22. Os exercícios sociais do FUNDO são de 01 (um) ano cada, encerrando-se no último dia útil do mês de 31 de
+junho de cada ano.
+Parágrafo Único - O FUNDO será auditado ao final da data estabelecida no caput, devendo as referidas demonstrações
+financeiras auditadas serem disponibilizadas à CVM e aprovadas pelos cotistas em assembleia de cotistas.
+Capítulo IX. Canais de atendimento do ADMINISTRADOR e da GESTORA
+Artigo 23. Abaixo, os canais de atendimento que o cotista pode utilizar para entrar em contato com o ADMINISTRADOR
+e/ou GESTORA.
+CANAIS DE ATENDIMENTO DO ADMINISTRADOR CANAIS DE ATENDIMENTO DA GESTORA
+SAC – Serviço de Atendimento ao Consumidor do
+ADMINISTRADOR Horário de Atendimento: 09h as 18h
+Horário de Atendimento: 09h as 18h Telefone: (11) 3504-6800
+Telefone: (11) 3504-6800 E-mail: fundos@reag.com.br
+E-mail: fundos@reag.com.br Endereço de correspondência: Av. Brigadeiro
+Faria Lima, 2.277, 17º andar | Ed. Plaza Iguatemi
+Endereço de correspondência: Av. Brigadeiro Faria Lima, CEP: 01452-000 - São Paulo/SP
+2.277, 17º andar | Ed. Plaza Iguatemi
+CEP: 01452-000 - São Paulo/SP
+Ouvidoria
+Se não ficar satisfeito com a solução apresentada, mande
+E-mail para: ouvidoria@reag.com.br
+Data de entrada em vigor: 06/02/2024
+Página 8 de 20
+
+[PAGINA 9]
+ANEXO – CLASSE DE COTAS
+RWM JS FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO CRÉDITO PRIVADO
+CLASSE ÚNICA
+Capítulo I. Do Público-alvo
+Artigo 1º. Esta classe de cotas tem como público-alvo investidores profissionais, nos termos da regulamentação vigente.
+Parágrafo Único – Antes de tomar decisão de investimento nesta classe, os investidores devem: (i) conhecer, aceitar e
+assumir os riscos aos quais o FUNDO e a classe estão sujeitos; (ii) verificar a adequação desta classe aos seus objetivos
+de investimento; e (iii) analisar todas as informações disponíveis neste Regulamento, na lâmina de informações básicas
+(se houver), no website do ADMINISTRADOR e nos demais materiais do FUNDO.
+Artigo 2º. As estratégias de investimento do FUNDO podem resultar em perdas superiores ao capital aplicado e na
+consequente obrigação do cotista de aportar recursos adicionais para cobrir o prejuízo do FUNDO.
+Parágrafo Único - Os cotistas respondem por eventual patrimônio líquido negativo desta classe de cotas, obrigando-se,
+caso necessário, por consequentes aportes adicionais de recursos. Deste modo, as estratégias de investimento desta
+classe podem resultar em perdas superiores ao capital aplicado e na consequente obrigação do cotista de aportar
+recursos adicionais para cobrir o prejuízo da classe.
+Capítulo II – Regime de Classe
+Artigo 3º. A classe é de condomínio aberto e com prazo indeterminado de duração.
+Parágrafo Primeiro– Essa classe de cotas não possui subclasse.
+Capítulo III - Categoria da Classe
+Artigo 4º. O FUNDO se classifica como um fundo de investimento financeiro na categoria Multimercado, estando sujeito
+a vários fatores de risco sem o compromisso de concentração em nenhum fator em especial. Esta classe poderá aplicar
+os recursos integrantes de sua carteira em quaisquer ativos financeiros permitidos pela legislação aplicável, devendo-
+se observar, contudo, os limites de concentração e os riscos previstos neste Regulamento.
+Parágrafo Único – Os limites de aplicação por emissor e por modalidade de ativo, bem como eventuais vedações ou
+disposições específicas aplicáveis ao FUNDO e à esta classe estão detalhados no Apenso - Política de Investimento,
+que é parte integrante deste Regulamento.
+Capítulo IV - Do Objetivo e da Política de Investimento
+Artigo 5º. A política de investimento desta classe consiste em proporcionar a valorização de suas cotas, obtendo a
+melhor relação entre risco e retorno para seus cotistas, por meio da aplicação dos recursos em uma carteira de ativos
+financeiros, valores mobiliários e demais modalidades operacionais disponíveis no âmbito do mercado financeiro de
+acordo com os critérios de composição e diversificação estabelecidos neste regulamento e na legislação em vigor.
+Parágrafo Primeiro – Esta classe poderá aplicar seu patrimônio de forma ilimitada em ativos de crédito privado.
+Parágrafo Segundo – É permitida a aquisição de cotas de outros fundos de investimento desde que estes possuam
+política de investimento compatível com a política de investimento desta classe.
+Data de entrada em vigor: 06/02/2024
+Página 9 de 20
+
+[PAGINA 10]
+Parágrafo Terceiro - Caso a classe venha a investir em fundos geridos por terceiros não ligados ao ADMINISTRADOR
+ou à GESTORA, cujas políticas de investimento permitam aplicações em ativos financeiros de crédito privado, o
+ADMINISTRADOR, a fim de mitigar risco de concentração pela classe, considerará, como regra, o percentual máximo
+de aplicação em tais ativos na consolidação de seus limites.
+Parágrafo Quarto – Fica estabelecido que os limites de aplicação previstos no presente Regulamento serão controlados
+por meio da consolidação das aplicações desta classe com as dos fundos investidos, salvo nas hipóteses de dispensa
+de consolidação previstas na regulamentação aplicável.
+Parágrafo Quinto - A CVM pode dispensar a liquidação ou incorporação da classe de cotas referidas parágrafo acima,
+desde que:
+I – a dispensa seja objeto de pedido circunstanciado do ADMINISTRADOR ou da GESTORA;
+II – a dispensa seja aprovada pela maioria simples dos cotistas presentes em assembleia;
+III – ocorra comprovação de situação excepcional que impeça a liquidação de todos os ativos remanescentes na carteira
+relativa à classe em questão; e
+IV – as cotas da classe não sejam mais ofertadas publicamente.
+Capitulo V. – Aplicação e Resgate
+Artigo 6. A aplicação será realizada por meio de transferência eletrônica de recursos pelo cotista para a conta corrente
+do FUNDO. O resgate de cotas e a amortização (quando houver) serão realizados por meio de meio do Sistema de
+Pagamentos Brasileiro – SPB, mediante transferência eletrônica de recursos da conta corrente do FUNDO para a
+conta corrente previamente cadastrada pelo cotista junto ao ADMINISTRADOR e/ou distribuidor. As movimentações
+aqui previstas também poderão ser efetuadas por meio de sistema de registro, caso as cotas do FUNDO estejam
+registradas no referido sistema.
+Parágrafo Primeiro – As referidas movimentações devem observar os horários e limites de movimentação
+estabelecidos na lâmina de informações básicas (se houver) ou no website do ADMINISTRADOR, observado que o
+FUNDO pode ter suas cotas comercializadas por vários distribuidores, que podem, por sua vez, estabelecer horários e
+limites de movimentação próprios.
+Parágrafo Segundo – Nas hipóteses em que aplicável, somente devem ser consideradas as aplicações como
+efetivadas, após a efetiva disponibilidade dos recursos na conta corrente do FUNDO e desde que o cadastro do
+investidor junto ao ADMINISTRADOR esteja atualizado.
+Parágrafo Terceiro – As aplicações realizadas pela B3 S.A – Brasil, Bolsa, Balcão - Segmento Cetip UTVM (“B3”),
+enquanto mantidas depositadas na B3, devem, necessariamente, ser resgatadas por meio da mesma entidade.
+Parágrafo Quarto – É facultado à GESTORA suspender, a qualquer momento, novas aplicações no FUNDO, sendo certo
+que em razão deste ser destinado exclusivamente a investidores profissionais, a GESTORA está autorizada a suspender
+novas aplicações apenas para novos investidores, caso necessário. A suspensão do recebimento de novas aplicações
+em um dia não impede a reabertura posterior do FUNDO para aplicações.
+Artigo 7. No caso de fechamento dos mercados ou em casos excepcionais de iliquidez dos ativos financeiros
+componentes da carteira desta classe, inclusive em decorrência de pedidos de resgates incompatíveis com a liquidez
+existente, ou que possam implicar alteração do tratamento tributário do FUNDO ou do conjunto dos cotistas, em
+prejuízo destes últimos, é permitido ao ADMINISTRADOR, à GESTORA, ou ambos, declarar o fechamento desta a
+classe de cotas para a realização de resgates. Caso esta classe de cotas permaneça fechado por período superior a 5
+Data de entrada em vigor: 06/02/2024
+Página 10 de 20
+
+[PAGINA 11]
+(cinco) dias consecutivos, o ADMINISTRADOR deve obrigatoriamente, além da divulgação de fato relevante por
+ocasião do fechamento ou da reabertura, bem como convocar no prazo máximo de 1 (um) dia útil, para realização em
+até 15 (quinze) dias contados da data da convocação, assembleia extraordinária para deliberar sobre as seguintes
+possibilidades:
+I. reabertura ou manutenção do fechamento da classe para resgate;
+II. cisão da classe; e
+III. liquidação;
+IV. desde que de comum acordo com os cotistas que terão as cotas resgatadas, manifestada na assembleia ou
+fora dela, resgate de cotas em ativos da classe;
+Artigo 8. Esta classe não recebe pedidos de aplicação e resgate nos dias considerados feriados nacionais, bem como
+não realiza conversão de cotas para fins de aplicação e resgate, e não realiza pagamento de resgate nos dias
+considerados feriados nacionais em que não haja funcionamento da bolsa de valores do Brasil, sendo certo que estas
+datas serão consideradas dias não úteis para fins de contagem de prazo de conversão de cotas e pagamento de
+resgates. Nos feriados estaduais e municipais no Brasil, as aplicações e resgates operarão normalmente.
+Parágrafo Único – O valor da cota é calculado no encerramento do dia, após o fechamento dos mercados em que esta
+classe atua (cota de fechamento).
+Artigo 9. Esta classe não cobra taxa de ingresso e saída.
+Artigo 10. Esta classe admite o resgate compulsório de suas cotas, desde que a assembleia de cotistas assim autorize,
+bem como determine claramente a forma e condições por meio do qual referido procedimento deve ser realizado. Para
+tanto, o resgate compulsório deverá ser realizado de forma equânime, simultânea e proporcional entre todos os cotistas
+da mesma classe e subclasse, bem como não cobrará taxa de saída.
+Artigo 11. Admite-se que os pedidos de resgate e aplicação de cotas sejam realizados nos seguintes moldes:
+Aplicação - Cotização D+0
+Aplicação – Pagamento D+0
+Resgate – Cotização D+3
+Resgate – Pagamento D+1
+Artigo 12. É permitida a utilização de ativos financeiros na integralização e resgate de cotas, desde que seguidos os
+moldes:
+Data de entrada em vigor: 06/02/2024
+Página 11 de 20
+
+[PAGINA 12]
+Artigo 13. As informações cadastrais são de responsabilidade única e exclusiva dos cotistas, os quais deverão manter
+seus dados cadastrais sempre atualizados.
+Parágrafo Único. A ausência de dados bancários válidos e/ou atualizados pode resultar no atraso ou na impossibilidade
+de pagamento de resgates e/ou amortizações aos cotistas, permanecendo os recursos à disposição destes até que o
+respectivo titular entre em contato com o ADMINISTRADOR e/ou distribuidor para fins de regularização dos referidos
+dados, entretanto, sob tais recursos não haverá qualquer remuneração.
+Capítulo VI. Taxas de Administração e Gestão
+Artigo 14. A taxa de administração é cobrada para remunerar o Administrador, Custodiante, Distribuidor e os prestadores
+dos serviços por ele contratados e equivale a R$ 2.100,00 (dois mil e cem reais) mensais, corrigidos anualmente pela
+variação positiva do Índice de Preços ao Consumidor que é medido mês a mês pelo IBGE-IPCA, no período, a contar
+do início das atividades do Fundo.
+Data de entrada em vigor: 06/02/2024
+Página 12 de 20
+
+[PAGINA 13]
+Parágrafo Primeiro – A taxa de administração não inclui os valores correspondentes aos demais encargos do
+FUNDO, os quais serão debitados do FUNDO de acordo com o disposto neste Regulamento e na regulamentação em
+vigor.
+Parágrafo Segundo – O FUNDO não cobra a parcela variável da taxa de desempenho (“Taxa de performance”).
+Parágrafo Terceiro – O FUNDO não cobra a parcela da taxa de gestão (“Taxa de Gestão”).
+Capítulo VII. Da Assembleia Especial
+Artigo 15. Será de competência privativa da Assembleia Especial de Cotistas da presente classe:
+I. deliberar sobre as demonstrações contábeis da Classe;
+II. deliberar sobre a elevação da Taxa de Administração e da Taxa de Gestão, inclusive na hipótese de
+restabelecimento de taxa que tenha sido objeto de redução;
+III. deliberar sobre a fusão, a incorporação, a cisão, total ou parcial, a transformação ou a liquidação da Classe;
+IV. deliberar sobre a alteração deste Anexo;
+V. deliberar sobre a instalação, funcionamento e composição de um Comitê de Investimentos;
+VI. deliberar e aprovar sobre a contratação de qualquer prestador de serviços para a classe;
+VII. resolver se, na ocorrência do Evento de Avaliação, conforme definido abaixo, tal Evento de Avaliação deve ser
+considerado como um Evento de Liquidação; e
+VIII. resolver se, na ocorrência do Evento de Liquidação, tal Evento de Liquidação deve acarretar na liquidação
+antecipada da classe.
+Artigo 16. A convocação da assembleia deve ser encaminhada a cada cotista com, no mínimo, 10 (dez) dias corridos de
+antecedência, da qual constará dia, hora e local quando realizada por meio físico, podendo ser realizada de forma parcial
+ou exclusivamente eletrônica. Na convocação constarão todas as matérias a serem deliberadas, não se admitindo que
+sob a rubrica de assuntos gerais haja matérias que dependam de deliberação da assembleia.
+Parágrafo Primeiro – O aviso de convocação deve indicar a página na rede mundial de computadores em que o cotista
+pode acessar os documentos pertinentes à proposta a ser submetida à apreciação da assembleia. Caso o referido aviso
+seja enviado por meio físico, os respectivos custos serão suportados pelo FUNDO.
+Parágrafo Segundo – A assembleia será instalada com qualquer número de cotistas e a participação destes, em sua
+totalidade, supre a falta de convocação.
+Parágrafo Terceiro - A assembleia poderá ser realizada de forma presencial, por meio de consolidação dos votos escritos
+e/ou por meio eletrônico, nestas últimas hipóteses sem a necessidade de reunião presencial.
+Artigo 17. Os prestadores de serviços essenciais, o cotista ou grupo de cotistas que detenha, no mínimo, 5% (cinco por
+cento) do total de cotas emitidas, podem convocar, a qualquer tempo, assembleia de cotistas para deliberar sobre ordem
+do dia de interesse do FUNDO, da classe ou da comunhão de cotistas.
+Data de entrada em vigor: 06/02/2024
+Página 13 de 20
+
+[PAGINA 14]
+Parágrafo Primeiro – O pedido de convocação pela GESTORA, CUSTODIANTE, ou por cotistas deve ser dirigida ao
+ADMINISTRADOR, que deve, no prazo máximo de 30 (trinta) dias contado do recebimento, convocar a assembleia de
+cotistas.
+Parágrafo Segundo – A convocação e a realização da assembleia devem ser custeadas pelos requerentes, salvo se a
+assembleia assim convocada deliberar em contrário.
+Artigo 18. As deliberações da assembleia de cotistas devem ser tomadas por maioria dos votos, cabendo a cada cota 1
+(um) voto.
+Parágrafo Único – Somente podem votar na assembleia os cotistas inscritos no registro de cotistas na data de
+convocação da assembleia, seus representantes legais ou procuradores legalmente constituídos com poderes
+específicos para a representação do cotista na assembleia, devendo entregar um exemplar do instrumento do mandato
+à mesa, para sua utilização e arquivamento pelo ADMINISTRADOR.
+Artigo 19. As alterações no Regulamento dependem da prévia aprovação da assembleia de cotistas, exceto nas
+hipóteses em que a alteração:
+I – decorrer exclusivamente da necessidade de atendimento a normas legais ou regulamentares, exigências expressas
+da CVM, de entidade administradora de mercados organizados em que as cotas do fundo sejam admitidas à negociação
+ou de entidade autorreguladora, nos termos da legislação aplicável e de convênio com a CVM;
+II – for necessária em virtude da atualização dos dados cadastrais de prestadores de serviços da classe, tais como
+alteração na razão social, endereço, página na rede mundial de computadores e telefone; ou
+III – envolver redução de taxa devida a prestador de serviços.
+Parágrafo Primeiro - As alterações referidas nos incisos I e II acima devem ser comunicadas aos cotistas, no prazo de
+até 30 (trinta) dias, contado da data em que tiverem sido implementadas. A alteração referida no inciso III deve ser
+imediatamente comunicada aos cotistas.
+Parágrafo Segundo – Caso a assembleia seja realizada nos últimos 10 (dez) dias do mês, a comunicação aos cotistas
+pode ser efetuada no extrato de conta relativo ao mês seguinte ao da realização da assembleia.
+Parágrafo Terceiro – Salvo se aprovadas pela unanimidade dos cotistas reunidos em assembleia, as alterações no
+Regulamento que dependem de aprovação são eficazes:
+I – a partir do decurso de, no mínimo, 30 (trinta) dias, ou do prazo para pagamento de resgate estabelecido no
+Regulamento, o que for maior, e após a disponibilização da comunicação das alterações aos cotistas, sobre:
+a) aumento ou alteração do cálculo das taxas de administração, de gestão, máxima de distribuição, de ingresso ou de
+saída;
+b) alteração da política de investimento;
+c) mudança nas condições de resgate; ou
+d) incorporação, cisão, fusão ou transformação que acarrete alteração, para os cotistas envolvidos, das condições
+elencadas nas alíneas anteriores.
+Capítulo VII. Dos Fatores de Risco
+Data de entrada em vigor: 06/02/2024
+Página 14 de 20
+
+[PAGINA 15]
+Artigo 20. Esta classe está sujeita a diversos fatores de risco, os quais estão descritos neste Regulamento e relacionados
+resumidamente na lâmina de informações básicas (se houver) ou no website do ADMINISTRADOR, sendo destacados
+os 5 (cinco) principais Fatores de Risco no Termo de Adesão e de Ciência de Risco, o qual deve ser assinado por todos
+os cotistas antes da realização do primeiro investimento.
+Artigo 21. As aplicações realizadas no FUNDO não contam com garantia do ADMINISTRADOR, da GESTORA, de
+qualquer mecanismo de seguro ou do Fundo Garantidor de Créditos - FGC.
+Artigo 22. Antes de tomar uma decisão de investimento, os potenciais investidores devem considerar cuidadosamente,
+à luz de sua própria situação financeira e de seus objetivos de investimento, todas as informações disponíveis neste
+Regulamento, na lâmina de informações básicas (se houver) e, em particular, avaliar os fatores de risco descritos a
+seguir:
+I. Riscos Gerais: Esta classe está sujeita às variações e condições dos mercados em que investe, direta ou
+indiretamente, especialmente dos mercados de câmbio, juros, bolsa e derivativos, que são afetados
+principalmente pelas condições políticas e econômicas nacionais e internacionais.
+II. Risco de Mercado: Consiste no risco de variação no valor dos ativos financeiros da carteira da classe. O valor
+destes ativos financeiros pode aumentar ou diminuir, de acordo com as flutuações de preços e cotações de
+mercado, as taxas de juros e os resultados das empresas emissoras. Em caso de queda do valor dos ativos
+financeiros que compõem a carteira, o patrimônio líquido da classe pode ser afetado negativamente. A queda
+dos preços dos ativos financeiros integrantes da carteira pode ser temporária, não existindo, no entanto, garantia
+de que não se estendam por períodos longos e/ou indeterminados. Em determinados momentos de mercado, a
+volatilidade dos preços dos ativos financeiros e dos derivativos pode ser elevada, podendo acarretar oscilações
+bruscas no resultado da classe.
+III. Risco de Crédito: Consiste no risco de os emissores de ativos financeiros de renda fixa que integram a carteira
+não cumprirem suas obrigações de pagar tanto o principal como os respectivos juros de suas dívidas.
+Adicionalmente, os contratos de derivativos estão eventualmente sujeitos ao risco de a contraparte ou instituição
+garantidora não honrar sua liquidação.
+IV. Risco de Investimento em Renda Variável: o mercado de bolsa de valores é considerado um mercado de alto
+risco devido às grandes variações de rendimentos a que está sujeito. Adicionalmente, os investimentos em
+ações estão sujeitos a riscos de perda de parte do capital investido em razão de degeneração da situação
+econômico-financeira da empresa emissora das ações.
+V. Risco de Liquidez: O risco de liquidez caracteriza-se pela baixa ou mesmo falta de demanda pelos ativos
+financeiros integrantes da carteira da classe. Neste caso, a classe pode não estar apta a efetuar, dentro do
+prazo máximo estabelecido neste Regulamento e na regulamentação em vigor, pagamentos relativos a resgates
+de cotas do FUNDO, quando solicitados pelos cotistas. Este cenário pode se dar em função da falta de liquidez
+dos mercados nos quais os valores mobiliários integrantes da carteira são negociados ou de outras condições
+atípicas de mercado.
+VI. Risco de Concentração de Ativos Financeiros de um mesmo emissor: A possibilidade de concentração da
+carteira em ativos financeiros de um mesmo emissor representa risco de liquidez dos referidos ativos financeiros.
+Eventuais alterações da condição financeira de um emissor, alterações na expectativa de desempenho e/ou
+resultados deste e da capacidade competitiva do setor investido podem, isolada ou cumulativamente, afetar
+adversamente o preço e/ou rendimento dos ativos financeiros da carteira da classe. Nesses casos, a GESTORA
+pode ser obrigada a liquidar os ativos financeiros a preços depreciados, e como consequência, influenciar
+negativamente o valor da cota da classe.
+Data de entrada em vigor: 06/02/2024
+Página 15 de 20
+
+[PAGINA 16]
+VII. Risco Proveniente do Uso de Derivativos: A classe pode realizar operações nos mercados de derivativos como
+parte de sua estratégia de investimento. Estas operações podem não produzir os efeitos pretendidos,
+provocando oscilações bruscas e significativas no resultado da classe, podendo ocasionar perdas patrimoniais
+para os cotistas. Isto pode ocorrer em virtude do preço dos derivativos depender, além do preço do ativo
+financeiro objeto do mercado à vista, de outros parâmetros de precificação baseados em expectativas futuras.
+Mesmo que o preço do ativo financeiro objeto permaneça inalterado, pode ocorrer variação nos preços dos
+derivativos, tendo como consequência o aumento de volatilidade de sua carteira. O risco de operar com uma
+exposição maior que o seu patrimônio líquido pode ser definido como a possibilidade de as perdas do FUNDO
+serem superiores ao seu patrimônio. Um fundo que possui níveis de exposição maiores que o seu patrimônio
+líquido representa risco adicional para os cotistas. Os preços dos ativos financeiros e dos derivativos podem
+sofrer alterações substanciais que podem levar a perdas ou ganhos significativos.
+VIII. Risco de Mercado Externo: O FUNDO poderá manter em sua carteira ativos financeiros negociados no exterior
+e, consequentemente, sua performance pode ser afetada por requisitos legais ou regulatórios, por exigências
+tributárias relativas a todos os países nos quais ele invista ou, ainda, pela variação do real em relação a outras
+moedas. Os investimentos do FUNDO estarão expostos a alterações nas condições política, econômica ou
+social nos países onde investe, direta ou indiretamente, o que pode afetar negativamente o valor de seus ativos
+financeiros. Podem ocorrer atrasos na transferência de juros, dividendos, ganhos de capital ou principal, entre
+países onde a classe invista e o Brasil, o que pode interferir na liquidez e no desempenho da classe. As
+operações poderão ser executadas em bolsas de valores, de mercadoria e futuros ou registradas em sistema
+de registro, de custódia ou de liquidação financeira de diferentes países que podem estar sujeitos a distintos
+níveis de regulamentação e supervisionados por autoridades locais reconhecidas, entretanto, não existem
+garantias acerca da integridade das transações e nem, tampouco, sobre a igualdade de condições de acesso
+aos mercados locais.
+IX. Risco Decorrente de Investimento em Fundos Estruturados: Os investimentos realizados pelo FUNDO em cotas
+de fundos estruturados, nos limites previstos no Regulamento, estão, por sua natureza, sujeitos a flutuações
+típicas do mercado, risco de crédito, risco sistêmico, condições adversas de liquidez e negociação atípica nos
+mercados de atuação, bem como outros riscos diversos.
+Artigo 23. O FUNDO PODE ESTAR EXPOSTO À SIGNIFICATIVA CONCENTRAÇÃO EM ATIVOS FINANCEIROS DE
+POUCOS EMISSORES COM OS RISCOS DAÍ DECORRENTES.
+Capítulo VIII. Da Política de Divulgação de Informações
+Artigo 24. As informações ou documentos tratados neste Regulamento podem ser comunicados, enviados, divulgados
+ou disponibilizados aos cotistas, ou por eles acessados, por correspondência eletrônica (e-mail) ou por meio de canais
+eletrônicos, incluindo a rede mundial de computadores.
+Parágrafo Primeiro – Caso, a critério do ADMINISTRADOR, as informações ou documentos tratados neste Regulamento
+não possam ser comunicados, enviados, divulgados ou disponibilizados aos cotistas por correspondência eletrônica (e-
+mail) ou por meio de canais eletrônicos, será utilizado o meio físico, sendo certo que as respectivas despesas serão
+suportadas pelo FUNDO. Caso o ADMINISTRADOR opte por enviar as informações por meio eletrônico e algum cotista
+opte pelo recebimento por meio físico, tal cotista deverá informar esse fato prévia e formalmente ao ADMINISTRADOR,
+ficando estabelecido que as respectivas despesas serão suportadas pelo FUNDO.
+Parágrafo Segundo – Os Fatos Relevantes serão divulgados pelo ADMINISTRADOR por meio de seu website
+(www.reag.com.br) e por meio do website do distribuidor, quando for o caso.
+Data de entrada em vigor: 06/02/2024
+Página 16 de 20
+
+[PAGINA 17]
+Parágrafo Terceiro – As assembleias de cotistas serão convocadas individualmente por correspondência eletrônica (e-
+mail) ou por meio de correspondências físicas, a critério do ADMINISTRADOR, e também ficarão disponíveis no website
+do ADMINISTRADOR (www.reag.com.br).
+Parágrafo Quarto – O ADMINISTRADOR se obriga a calcular e divulgar, diariamente, o valor da cota e do patrimônio
+líquido do FUNDO.
+Parágrafo Quinto – A Política de Divulgação de Informações do FUNDO completa está contida na lâmina de informações
+básicas (se houver) ou no website do ADMINISTRADOR.
+Capítulo XIV. Da Distribuição de Resultados
+Artigo 25. As quantias que lhe forem atribuídas a título de dividendos, juros sobre capital próprio, reembolso de
+proventos decorrentes do empréstimo de valores mobiliários, ou outros rendimentos advindos de ativos financeiros
+que integrem a carteira podem ser destinadas diretamente aos cotistas.
+Artigo 26. Caso o ADMINISTRADOR verifique que o patrimônio líquido da classe de cotas está negativo e a
+responsabilidade dos cotistas seja limitada ao valor por eles subscrito, deve:
+I – imediatamente, em relação à classe de cotas cujo patrimônio líquido está negativo:
+a) fechar para resgates e não realizar amortização de cotas;
+b) não realizar novas subscrições de cotas;
+c) comunicar a existência do patrimônio líquido negativo à GESTORA;
+d) divulgar fato relevante;
+e) cancelar os pedidos de resgate pendentes de conversão; e
+II – em até 20 (vinte) dias:
+a) elaborar um plano de resolução do patrimônio líquido negativo, em conjunto com a GESTORA; e
+b) convocar assembleia de cotistas, para deliberar acerca do plano de resolução do patrimônio líquido negativo, em
+até 2 (dois) dias úteis após concluída a elaboração do plano, encaminhando o plano junto à convocação da
+assembleia.
+Parágrafo Primeiro – Caso os cotistas reunidos em assembleia especial deliberem votem pela não aprovação do plano
+de resolução do patrimônio líquido negativo, os cotistas deverão deliberar sobre as seguintes possibilidades:
+I – cobrir o patrimônio líquido negativo, mediante aporte de recursos, próprios ou de terceiros, em montante e prazo
+condizentes com as obrigações da classe;
+II – cindir, fundir ou incorporar a classe a outro fundo que tenha apresentado proposta já analisada pelos prestadores
+de serviços essenciais;
+III – liquidar a classe que estiver com patrimônio líquido negativo, desde que não remanesçam obrigações a serem
+honradas pelo seu patrimônio; ou
+IV – determinar que o ADMINISTRADOR entre com pedido de declaração judicial de insolvência da classe de cotas.
+Parágrafo Segundo - Caso a assembleia não seja instalada por falta de quórum ou os cotistas não deliberem em favor
+de qualquer possibilidade prevista no parágrafo acima, o ADMINISTRADOR deve ingressar com pedido de declaração
+judicial de insolvência da classe.
+Parágrafo Terceiro - A CVM pode pedir a declaração judicial de insolvência da classe de cotas, quando identificar
+situação na qual seu patrimônio líquido negativo represente risco para o funcionamento eficiente do mercado de
+valores mobiliários ou para a integridade do sistema financeiro.
+Data de entrada em vigor: 06/02/2024
+Página 17 de 20
+
+[PAGINA 18]
+Capítulo XV. Da Liquidação
+Art. 27. A liquidação da classe poderá ser dar em razão de (a) resgate total de suas cotas; (b) deliberação dos cotistas
+por meio de assembleia; (c) renúncia do ADMINISTRADOR e desde que não tenha ocorrido a substituição deste,
+observados os procedimentos e prazos dispostos na regulamentação em vigor; (d) a classe manter, após 90 (noventa)
+dias do início de suas atividades, a qualquer tempo, patrimônio líquido médio diário inferior a R$ 1.000.000,00 (um milhão
+de reais) pelo período de 90 (noventa) dias consecutivos, e caso não seja possível incorporá-la a outra classe, nos
+termos da legislação atualmente vigente.
+Parágrafo Único – A classe poderá ser liquidada antecipadamente.
+Artigo 28. Nas hipóteses de liquidação pelas razões expostas nos itens (a), (c) e (d) acima, a GESTORA realizará a
+venda dos ativos integrantes da carteira da classe, após terem sido descontadas as despesas provisionadas e/ou em
+aberto em nome da classe, o ADMINISTRADOR promoverá a divisão do patrimônio líquido da classe entre os cotistas,
+na proporção de suas cotas, devendo os respectivos valores serem depositados em conta corrente de titularidade do
+respectivo cotista. O pagamento dos valores devidos se dará, preferencialmente, em moeda corrente nacional, sendo
+admitido a entrega em ativos financeiros, quando expressamente autorizado por este Regulamento e/ou deliberado em
+assembleia especial de cotistas.
+Artigo 29. Na hipótese de liquidação da classe de cotas por deliberação de assembleia especial de cotistas, o
+ADMINISTRADOR deve promover a divisão de seu patrimônio entre os cotistas, na proporção de suas cotas, no prazo
+eventualmente definido na respectiva assembleia.
+Parágrafo Primeiro - A assembleia especial de cotistas deve deliberar no mínimo sobre:
+I – o plano de liquidação elaborado pelos prestadores de serviços essenciais, em conjunto, sendo certo que no plano de
+liquidação deve constar uma estimativa acerca da forma de pagamento dos valores devidos aos cotistas, se for o caso,
+e de um cronograma de pagamentos; e
+II – o tratamento a ser conferido aos direitos e obrigações dos cotistas que não puderam ser contatados quando da
+convocação da assembleia.
+Artigo 30. No âmbito da liquidação da classe de cotas, o ADMINISTRADOR irá:
+I – fornecer informações relevantes sobre a liquidação a todos os cotistas pertencentes à classe em liquidação, de
+maneira simultânea e tão logo tenha ciência das informações, devendo providenciar atualizações conforme as
+circunstâncias sejam modificadas;
+II – verificar se a precificação e a liquidez da carteira de ativos asseguram um tratamento isonômico na distribuição dos
+resultados da liquidação aos cotistas, ainda que os resultados não sejam distribuídos em uma única ocasião ou que a
+cada distribuição de resultados sejam contemplados diferentes cotistas;
+III – planejar os procedimentos necessários para executar a liquidação da classe com prazo de duração determinado,
+dentro de um período adequado à data prevista para o encerramento da classe; e
+IV – suspender novas subscrições de cotas e, nas classes abertas, os pedidos de resgate, salvo se deliberado em
+contrário pela unanimidade dos cotistas presentes em assembleia.
+Artigo 31. O auditor independente deve emitir parecer sobre a demonstração da movimentação do patrimônio líquido da
+classe, compreendendo o período entre a data das últimas demonstrações contábeis auditadas e a data da efetiva
+liquidação da classe, manifestando-se sobre as movimentações ocorridas no período.
+Data de entrada em vigor: 06/02/2024
+Página 18 de 20
+
+[PAGINA 19]
+Parágrafo Único. Deve constar das notas explicativas às demonstrações contábeis, análise quanto a terem os valores
+dos resgates sido ou não efetuados em condições equitativas e de acordo com a regulamentação pertinente, bem como
+quanto à existência ou não de débitos, créditos, ativos ou passivos não contabilizados.
+.
+Capítulo V. Disposições Gerais
+Artigo 32. Fica eleito o Foro Central da Comarca da Capital do estado de São Paulo, com expressa renúncia de qualquer
+outro, por mais privilegiado que possa ser, para dirimir quaisquer conflitos judiciais relativas ao FUNDO e sua classe ou
+a questões decorrentes deste Regulamento.
+Artigo 33. Em caso haja conflito de disposições constantes neste Regulamento (parte geral) e nos anexos (parte
+especial), prevalecem as disposições dos anexos.
+Artigo 34. A tributação aplicável as classes de cotas do FUNDO serão disciplinadas e divulgadas conforme legislação
+vigente aplicável.
+RWM JS FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO CRÉDITO PRIVADO
+- REAG DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. –
+- Regulamento consolidado por meio do Instrumento de Constituição-
+Data de entrada em vigor: 06/02/2024
+Página 19 de 20
+
+[PAGINA 20]
+APENSO - POLÍTICA DE INVESTIMENTO
+EXPOSIÇÃO A RISCO DE CAPITAL
+Profissional Margem Bruta Sem Limites
+Para fins de cálculo da margem bruta, considera-se o somatório das coberturas e margens de garantia, requeridas e
+potenciais, empregadas pela classe em relação às operações de sua carteira.
+Na hipótese de esta classe de cotas realizar operações envolvendo posições compradas e vendidas de ativos e derivativos
+do mercado de renda variável, cujo resultado esperado seja preponderantemente proveniente da diferença entre as posições
+(estratégia comumente denominada de long and short), fica dispensada, no que se refere a essas operações, a observância ao
+limite de 70% (setenta porcento) de margem bruta.
+Data de entrada em vigor: 06/02/2024
+Página 20 de 20
+
