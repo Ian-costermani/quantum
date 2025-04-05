@@ -1,3 +1,4 @@
 pdfplumber
 gensim
 nltk
+scikit-learn
