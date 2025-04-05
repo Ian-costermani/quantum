@@ -43,11 +43,18 @@ A seguir, detalhamos as possíveis estratégias utilizadas para cada etapa do pr
 
 #### 3.1. Etapa 1: Separação do Documento e Extração de Títulos
 
-Foram adotadsas 2 estrategias para lidar com a extracao de texto dos documentos. Tendo em vista que os PDFs variam em sua estrutura e formatação, uma vez que dados textuais vindos de diferentes fontes não necessariamente seguem o mesmo padrão, foram testadas duas abordagens para verificar a extração correta do conteúdo. Como não foi encontrada uma solução única que funcionasse para todos os documentos, seguimos testando com as abordagens buscando fucnionar para determinado grupo de documentos:
+Foram adotadas duas estratégias para lidar com a extração de texto dos documentos, considerando que os arquivos em PDF variam significativamente em estrutura e formatação. Como os dados textuais provenientes de diferentes fontes nem sempre seguem um padrão uniforme, testamos duas abordagens distintas para verificar a extração correta do conteúdo.
 
-estrategia 1: utilizando a pdfplumber, extraindo o texto de cada página, e verificando se no início do texto extraído continha uma string contendo "regulamento", "anexo" ou "apêndice". Caso não fosse encontrado, seria informado que não foram encontradas as partes esperadas do documento. Essa estratégia claramente apresenta limitações, devido à precária verificação de título da parte para o respectivo regulamento, anexo ou apêndice. Entretanto, buscou-se utilizar essa estratégia para os documentos de forma a ter dados para passar para a próxima etapa, mesmo que de forma limitada, tendo em vista que apresentou resultados satisfatórios para as paginas inicias e finais. Assim, foi passada para a próxima etapa um dicionário contendo informações de cada parte encontrada para o documento, com o título e as páginas inicial e final. Além disso, foi passada tambem uma lista com o texto extraído de cada página.
+Uma vez que não foi encontrada uma solução única que funcionasse de forma consistente para todos os documentos, optamos por seguir testando essas abordagens com o objetivo de encontrar a melhor adaptação para grupos específicos de documentos.
 
-estrategia 2: utilizando a biblioteca pymupdf4llm, foram extraídos os textos do documento em formato markdown, buscando encontrar o título de cada parte do documento utilizando o uso de negrito e maiusculo (verificando strings que continham "REGULAMENTO", "ANEXO" ou "APÊNDICE"). Essa estratégia, no entanto, apresentava uma limitação para encontrar a página respectiva de cada parte ao qual estava associado o texto.
+Estratégia 1: Utilização da biblioteca pdfplumber para extrair o texto página por página. Após a extração, verificava-se se o início do texto continha palavras-chave como "regulamento", "anexo" ou "apêndice". Caso nenhuma dessas expressões fosse identificada, era registrado que as seções esperadas do documento não foram encontradas.
+
+Essa abordagem apresenta limitações claras, especialmente por depender de uma verificação simples do título para identificar corretamente as seções. Ainda assim, optamos por utilizá-la como forma de obter dados preliminares que permitissem avançar para as etapas seguintes do processo. A estratégia mostrou resultados satisfatórios principalmente nas páginas iniciais e finais dos documentos.
+
+Como resultado, foi gerado um dicionário contendo as informações de cada seção identificada — incluindo o título, e as páginas inicial e final — além de uma lista com o texto extraído de cada página.
+
+
+Estratégia 3: utilizando a biblioteca pymupdf4llm, foram extraídos os textos do documento em formato markdown, buscando encontrar o título de cada parte do documento utilizando o uso de negrito e maiusculo (verificando strings que continham "REGULAMENTO", "ANEXO" ou "APÊNDICE"). Essa estratégia, no entanto, apresentava uma limitação para encontrar a página respectiva de cada parte ao qual estava associado o texto.
 
 
 *   **Separação do Documento:**
