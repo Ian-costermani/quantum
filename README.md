@@ -92,7 +92,10 @@ estrategia 2: Para esta etapa, utilizou-se um Jupyter Notebook com a biblioteca 
 
     - **Seleção dos tópicos principais:** Para cada segmento (regulamento, anexos, apêndices), foram extraídas automaticamente as 5 palavras mais significativas que representam os principais tópicos ou assuntos tratados na parte analisada.
 
-    - **Saída estruturada:** O resultado dessa análise foi incorporado ao JSON produzido na Etapa 1, formando uma saída final estruturada, que incluiu a identificação dos tópicos mais relevantes para cada parte do documento, facilitando a etapa seguinte de leitura de campos específicos. **Entretanto, a saída não está 100% correta, visto que a segmentação de cada parte é feita com base na presença de um título, em maíusculo, onde nem sempre é o caso nesses documentos. 
+    - **Saída estruturada:** O resultado dessa análise foi incorporado ao JSON produzido na Etapa 1, formando uma saída final estruturada, que incluiu a identificação dos tópicos mais relevantes para cada parte do documento, facilitando a etapa seguinte de leitura de campos específicos.
+ 
+  
+    - **Entretanto, com a estratégia adotada, a saída não está 100% correta, visto que a segmentação de cada parte é feita com base na presença de um título, em maíusculo, onde nem sempre é o caso nesses documentos. 
 
 
 #### 3.3. Etapa 3: Leitura de Campos Específicos
