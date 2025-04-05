@@ -1,0 +1,672 @@
+[PAGINA 1]
+INSTRUMENTO PARTICULAR DE DELIBERAÇÃO CONJUNTA DE
+CONSTITUIÇÃO DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+Por este instrumento particular (“Instrumento de Deliberação Conjunta”), as partes abaixo
+nomeadas e devidamente qualificadas, a saber BTG PACTUAL SERVIÇOS
+FINANCEIROS S.A. DTVM, instituição financeira com sede na Cidade e Estado do Rio
+de Janeiro, na Praia de Botafogo, 501, 5º andar, (parte), Torre Corcovado, Botafogo,
+inscrita no Cadastro Nacional de Pessoas Jurídicas do Ministério da Economia
+(“CNPJ/ME”) sob nº 59.281.253/0001-23, devidamente credenciada pela Comissão de
+Valores Mobiliários (“CVM”) para operar como administrador de carteira de títulos e
+valores mobiliários, nos termos do Ato Declaratório CVM nº 8.695, de 20 de março de
+2006, aqui representado nos termos do seu estatuto, doravante denominado
+(“Administradora”), mediante o consentimento formalizado em plataforma eletrônica da
+Administradora pela Vita Partners Consultoria e Investimentos Ltda., sociedade
+empresária limitada com sede na Av. Horacio Lafer, n. 160, conjunto 52, Itaim Bibi, CEP
+04538-080, Cidade e Estado de São Paulo, inscrito no CNPJ/MF sob o número
+26.753.773/0001-32, devidamente autorizado à prestação dos serviços de administração
+de carteira de títulos e valores mobiliários por meio do Ato Declaratório número 19.186,
+expedido em 23 de agosto de 2022, doravante denominada como (“Gestora” e quando
+em conjunto com a ADMINISTRADORA, “Prestadores de Serviços Essenciais”),
+RESOLVEM:
+(i) Constituir um Fundo de Investimento Financeiro, tipificado, nos termos da
+legislação aplicável, como “Classe de Investimento em Cotas de Fundos de
+Investimento Multimercado”, sob a forma de condomínio fechado, nos termos do
+Anexo I da Resolução da CVM nº 175, de 23 de dezembro de 2022 (“Resolução
+CVM 175”), denominado RADIX OPPORTUNITIES V FUNDO DE
+INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO CRÉDITO PRIVADO, bem como sua classe única de cotas,
+denominada CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V
+FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO CRÉDITO PRIVADO (“Fundo” e “Classe Única”);
+(ii) Aprovar o regulamento do Fundo, o ANEXO I da Classe Única, que seguem
+consolidados na forma de anexo ao presente Instrumento de Constituição
+(“Regulamento”);
+(iii) Designar o Sr. GUSTAVO COTTA PIERSANTI, brasileiro, administrador,
+portador da carteira de identidade n. 0,20.424.005-5, e inscrito no CPF sob o n.º
+016.697.087-56, com endereço na Cidade de São Paulo, Estado de São Paulo,
+na Avenida Brigadeiro Faria Lima, n.º 3.477, 12º andar, como diretor da
+Administradora responsável pelas operações do Fundo, para responder civil e
+criminalmente pela gestão, supervisão e acompanhamento do Fundo, bem
+
+[PAGINA 2]
+como pela prestação de informações relativas ao Fundo, no âmbito das
+atribuições da ADMINISTRADORA;
+(iv) Designar o Sr. ARTHUR RIBEIRO DE AQUINO FIGUEIREDO MELLO, inscrito
+no CPF sob o n.º 297.169.238-80, com endereço na Av. Horacio Lafer, n. 160,
+conjunto 52, Itaim Bibi, CEP 04538-080, Cidade e Estado de São Paulo, como
+diretor da Gestora responsável pelas operações do Fundo, para responder civil
+e criminalmente pela gestão, supervisão e acompanhamento do Fundo, no
+âmbito das suas atribuições como diretor responsável pela Gestão do Fundo;
+(v) Aprovar a primeira emissão de cotas da classe única (“Cotas”), no valor total de
+25.000.000 (vinte e cinco milhões) Cotas, com valor unitário de R$ 1,00 (um
+real), perfazendo o montante total de R$ 25.000.000,00 (vinte e cinco milhões
+de reais), conforme as características constantes do ANEXO I da Classe Única
+(“Primeira Emissão” ou “1ª Emissão”). As cotas objeto da Primeira Emissão não
+serão objeto de oferta pública, conforme facultado, nos termos do artigo 8º,
+inciso I da Resolução CVM nº 160, de 13 de julho de 2022, conforme alterada,
+uma vez que a classe única se enquadra nos requisitos do referido dispositivo.
+Em atenção ao Art.10, II da Resolução CVM 175, os Prestadores de Serviços
+Essenciais declaram que o Regulamento do Fundo está plenamente aderente à
+legislação vigente.
+Fica desde já estabelecido, na forma da regulamentação aplicável que o Fundo terá
+seu número de CNPJ atribuído pela Comissão de Valores Mobiliários quando de seu
+registro na página mundial de computadores da mesma. O número estará disponível
+na ficha de cadastro do Fundo disponível ao público no sistema SGF da CVM.
+Estando assim firmado este Instrumento de Deliberação Conjunta, vai o presente
+assinado em 1 (uma) via.
+Rio de Janeiro, 31 de outubro de 2023.
+BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DTVM
+Administradora
+
+[PAGINA 3]
+Regulamento
+RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+CNPJ nº
+CAPÍTULO 1 – FUNDO
+1.1 RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO (“FUNDO”), regido pela Lei nº 10.406, de 10
+de janeiro de 2002, conforme alterada (Código Civil), e pela parte geral e o Anexo Normativo I da
+Resolução nº 175, de 23 de dezembro de 2022, conforme alterada, da Comissão de Valores Mobiliários
+(respectivamente, “CVM” e “Resolução 175”), terá como principais características:
+Classe de Cotas Classe única.
+Prazo de Duração Indeterminado.
+BTG Pactual Serviços Financeiros S.A. DTVM, instituição financeira, com
+sede na Cidade e Estado do Rio de Janeiro, na Praia de Botafogo, nº 501, 5º
+ADMINISTRADOR andar (parte), Torre Corcovado, Botafogo, CEP 22250-040, inscrita no CNPJ sob
+o nº 59.281.253/0001-23 e credenciada como administradora de carteira, de
+acordo com o Ato Declaratório CVM nº 8.695, de 20 de março de 2006
+(“ADMINISTRADOR”, ou “Prestador de Serviço Essencial”).
+Vita Partners Consultoria e Investimentos Ltda., sociedade empresária
+limitada com sede na Av. Horacio Lafer, n. 160, conjunto 52, Itaim Bibi, CEP
+04538-080, Cidade e Estado de São Paulo, inscrito no CNPJ/MF sob o número
+GESTOR 26.753.773/0001-32, devidamente autorizado à prestação dos serviços de
+administração de carteira de títulos e valores mobiliários por meio do Ato
+Declaratório número 19.186, expedido em 23 de agosto de 2022 (“GESTOR”
+ou “Prestador de Serviço Essencial” e, quando referido conjuntamente com o
+ADMINISTRADOR, os “Prestadores de Serviços Essenciais”).
+1.1.1 O FUNDO, seus cotistas, os distribuidores de cotas por conta e ordem,
+seu GESTOR, seu ADMINISTRADOR e os demais prestadores de
+serviço do FUNDO obrigam-se a resolver, por meio de arbitragem, de
+acordo com o Regulamento de Arbitragem da Câmara de Arbitragem
+do Mercado da B3 (“Regulamento CAM B3” e “CAM B3”,
+respectivamente), toda e qualquer disputa ou controvérsia que possa
+surgir entre eles, relacionada ou oriunda, em especial, da aplicação,
+validade, eficácia, interpretação, violação e seus efeitos, das
+disposições contidas no regulamento do FUNDO e seus Anexos, nas
+normas editadas pela CVM que lhe sejam aplicáveis e nos instrumentos
+entre si firmados (“Arbitragem”).
+(i) A Arbitragem será de direito, com a aplicação das normas da República
+Foro Aplicável Federativa do Brasil, terá sede no Município de São Paulo, será
+conduzida em língua portuguesa e de forma confidencial. O tribunal
+arbitral será constituído por 3 (três) árbitros, sendo um deles
+presidente, escolhidos nos termos do Regulamento CAM B3.
+(ii) As despesas processuais iniciais deverão ser rateadas entre as partes,
+arcando cada polo processual com metade dos valores necessários,
+sem prejuízo à possibilidade de adiantamento pelas partes
+interessadas, resolvendo-se as indefinições nos termos do
+Regulamento CAM B3. A sentença arbitral deverá determinar a
+responsabilidade final pelas despesas de acordo com a sucumbência
+de cada parte, as quais deverão incluir as taxas administrativas,
+honorários de árbitros e de peritos e despesas com diligências
+processuais e fornecimento de garantias que sejam determinadas
+expressamente pelo tribunal arbitral. É vedada a imposição de
+honorários de sucumbência, bem como a determinação de indenização
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 1 de 5
+
+[PAGINA 4]
+Regulamento
+RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+CNPJ nº
+e/ou de reembolso por gastos com honorários contratuais de êxito e/ou
+com honorários de pareceristas ou outros consultores.
+(iii) As partes poderão recorrer ao Poder Judiciário, para tanto elegendo-se
+o foro da comarca da Capital do Estado de São Paulo, para (i) buscar
+a execução específica de disposições contratuais certas e líquidas, que
+não necessitem de prévia discussão em Arbitragem; (ii) buscar a
+execução de sentença arbitral; (iii) buscar a anulação de sentença
+arbitral nos termos da Lei nº 9.307, de 23 de setembro de 1996 (e de
+normas que venham a lhe suceder); e (iv) antes da constituição do
+tribunal arbitral, buscar medidas cautelares ou antecipações de tutela,
+as quais deverão ser submetidas à posterior análise pelo tribunal
+arbitral. As partes concordam em afastar qualquer possibilidade de
+nomeação de árbitro(s) provisório(s) ou de emergência.
+Encerramento do Último dia útil do mês de setembro de cada ano.
+Exercício Social
+Denominação da Classe Anexo
+Cotas de Classe Única Anexo I
+1.2 O Anexo de cada classe de cotas, conforme aplicável, dispõe, sem prejuízo de outros requisitos e
+informações previstos na regulamentação, sobre as respectivas: (i) características gerais, incluindo a
+indicação dos demais prestadores de serviços; (ii) responsabilidade dos cotistas e regime de
+insolvência; (iii) resgate e amortização; (iv) assembleia especial de cotistas e demais procedimentos
+aplicáveis às manifestações de vontade dos cotistas; (v) remuneração; (vi) política de investimento e
+composição e diversificação da carteira; e (vii) fatores de risco.
+CAPÍTULO 2 – RESPONSABILIDADE DOS PRESTADORES DE SERVIÇOS ESSENCIAIS
+2.1 Os Prestadores de Serviços Essenciais e demais prestadores de serviços do FUNDO respondem
+perante a CVM, nas suas respectivas esferas de atuação, por seus próprios atos e omissões contrários
+à lei, ao regulamento do FUNDO ou à regulamentação vigente, sem prejuízo do exercício do dever de
+fiscalizar, nas hipóteses previstas na regulamentação aplicável.
+2.1.1 Não obstante as atribuições previstas neste regulamento e na regulamentação aplicável, cabe
+ao ADMINISTRADOR praticar os atos necessários à administração do FUNDO, o que inclui,
+mas não se limita à contratação, em nome do FUNDO ou de classe de cotas, dos seguintes
+serviços: (a) tesouraria, controle e processamento dos ativos; (b) escrituração das cotas; (c)
+auditoria independente; (d) custódia; e, eventualmente, (e) outros serviços em benefício do
+FUNDO ou da classe de cotas.
+2.1.2 Não obstante as atribuições previstas neste regulamento e na regulamentação aplicável, cabe
+ao GESTOR praticar os atos necessários à gestão da carteira de ativos do FUNDO, o que inclui
+mas não se limita à contratação, em nome do FUNDO ou da classe de cotas, dos seguintes
+serviços: (a) intermediação de operações para carteira de ativos; (b) distribuição de cotas; (c)
+consultoria de investimentos; (d) classificação de risco por agência de classificação de risco de
+crédito; (e) formador de mercado de classe fechada; (f) cogestão da carteira de ativos; e,
+eventualmente, (g) outros serviços em benefício do FUNDO ou da classe de cotas.
+2.1.3 Caso o prestador de serviço contratado pelos Prestadores de Serviços Essenciais não seja um
+participante de mercado regulado pela CVM, ou o serviço prestado ao FUNDO não se encontre
+dentro da esfera de atuação da CVM, os Prestadores de Serviços Essenciais serão
+responsáveis apenas pela fiscalização de tal serviço. As atribuições e a responsabilidade pela
+prestação deste tipo de serviço perante o FUNDO e seus cotistas continuarão a exclusivo cargo
+do respectivo prestador de serviço ora contratado.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 2 de 5
+
+[PAGINA 5]
+Regulamento
+RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+CNPJ nº
+2.2 Os Prestadores de Serviços Essenciais respondem, perante os cotistas, em suas respectivas esferas
+de atuação, por eventuais prejuízos causados em virtude de condutas contrárias a este regulamento
+ou à regulamentação aplicável, comprovados em sentença judicial ou arbitral transitada em julgado.
+2.2.1 Os Prestadores de Serviços Essenciais não serão responsabilizados por prejuízos, danos ou
+perdas, inclusive de rentabilidade, que o FUNDO venha a sofrer em virtude da realização de
+suas operações.
+2.3 Não há solidariedade entre os prestadores de serviços do FUNDO, incluindo os Prestadores de
+Serviços Essenciais, e a contratação de outros prestadores de serviços não altera o regime de
+responsabilidade dos Prestadores de Serviços Essenciais e demais prestadores de serviço perante os
+cotistas, o FUNDO ou a CVM.
+2.4 Os investimentos no FUNDO não são garantidos pelo ADMINISTRADOR, pelo GESTOR, por qualquer
+mecanismo de seguro ou pelo Fundo Garantidor de Crédito – FGC.
+CAPÍTULO 3 – ENCARGOS E RATEIO DE DESPESAS E CONTINGÊNCIAS DO FUNDO
+3.1 O FUNDO terá encargos que lhe poderão ser debitados diretamente, nos termos da Resolução 175, e
+quaisquer despesas que não constituam encargos correm por conta do Prestador de Serviço Essencial
+que a tiver contratado.
+CAPÍTULO 4 – ASSEMBLEIA GERAL DE COTISTAS
+4.1 A assembleia geral de cotistas é responsável por deliberar sobre as matérias comuns à classe de cotas,
+na forma prevista na Resolução 175 e alterações posteriores.
+4.1.1 A convocação ocorrerá, no mínimo, com 10 (dez) dias de antecedência da data da realização
+da assembleia, exclusivamente por meio eletrônico.
+4.1.2 A instalação ocorrerá com a presença de qualquer número de cotistas.
+4.1.3 A presença da totalidade dos cotistas suprirá eventual ausência de convocação.
+4.1.4 Serão utilizados quaisquer meios ou canais, conforme especificados no respectivo aviso de
+convocação, para a coleta das manifestações dos cotistas.
+4.1.5 A cada cotista cabe uma quantidade de votos representativa de sua participação na classe de
+cotas.
+4.1.6 O quórum para aprovação é de maioria simples dos votos dos presentes, independentemente
+da matéria.
+4.1.7 As deliberações relativas exclusivamente às demonstrações contábeis que não contiverem
+opinião modificada podem ser consideradas automaticamente aprovadas caso a assembleia
+correspondente não seja instalada em virtude do não comparecimento de quaisquer cotistas.
+4.2 As deliberações privativas de assembleia de cotistas poderão ser adotadas em consulta formal, por
+meio eletrônico, dirigido pelo ADMINISTRADOR a cada cotista, para resposta no prazo mínimo de 10
+(dez) dias corridos contado da consulta. O quórum de deliberação da consulta formal é de maioria
+simples, independentemente da matéria.
+4.3 Este regulamento pode ser alterado, independentemente da assembleia geral de cotistas, nos casos
+previstos na Resolução 175.
+CAPÍTULO 5 – TRIBUTAÇÃO
+5.1 O GESTOR, na definição da composição da carteira do FUNDO, buscará perseguir o tratamento
+tributário de longo prazo segundo classificação definida para fundos de investimento pela
+regulamentação vigente.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 3 de 5
+
+[PAGINA 6]
+Regulamento
+RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+CNPJ nº
+De acordo com a legislação vigente, as operações da carteira do
+FUNDO são isentas do Imposto sobre a Renda (“IR”) e estão sujeitas
+Operações da carteira:
+ao Imposto sobre Operações Financeiras, na modalidade TVM
+(“IOF/TVM”), à alíquota zero.
+Tributação na fonte dos rendimentos auferidos pelos cotistas:
+I. Imposto de Renda na Fonte (“IRF”):
+Os rendimentos auferidos pelos cotistas serão tributados pelo IR na fonte no resgate das cotas,
+conforme alíquota decrescente em função do prazo de aplicação descrita a seguir:
+Período da aplicação: Alíquota de Longo Prazo
+Até 180 dias 22,5%
+De 181 a 360 dias 20,0%
+De 361 a 720 dias 17,5%
+Acima de 720 dias 15,0%
+NÃO HÁ GARANTIA DE QUE ESTE FUNDO TERÁ O TRATAMENTO TRIBUTÁRIO PARA
+FUNDOS DE LONGO PRAZO quando a composição da carteira de títulos tenha prazo médio
+igual ou superior a 365 (trezentos e sessenta e cinco) dias.
+Caso, por razões estratégicas e/ou operacionais decorrentes da busca do cumprimento da política
+de investimento, a carteira do FUNDO for classificada como de Curto Prazo, como tal entendendo-
+se aquela cuja composição de títulos tenha prazo médio igual ou inferior a 365 (trezentos e
+sessenta e cinco) dias, o imposto de renda será cobrado às seguintes alíquotas:
+Período de Aplicação: Alíquota de Curto Prazo
+Até 180 dias 22,5%
+Acima de 180 dias 20,0%
+Na hipótese de resgate das cotas por ocasião do encerramento do
+prazo de duração da classe de cotas ou sua liquidação, o rendimento
+será constituído pela diferença positiva entre o valor de resgate e o
+Cobrança do IRF:
+custo de aquisição das cotas à alíquota aplicável com base no prazo
+médio dos títulos componentes da carteira do FUNDO e no prazo de
+aplicação no FUNDO pelo cotista. A cobrança do imposto será
+realizada pela retenção de parte do valor resgatado.
+O IRF deverá incidir sobre o valor que exceder o respectivo custo de
+aquisição, na proporção da parcela amortizada, à alíquota aplicável
+Amortização de Cotas: com base no prazo médio dos títulos componentes da carteira do
+FUNDO e no prazo de aplicação no FUNDO pelo cotista, às alíquotas
+regressivas descritas à hipótese de resgate das cotas, definidas em
+função do prazo do investimento do cotista respectivo.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 4 de 5
+
+[PAGINA 7]
+Regulamento
+RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+CNPJ nº
+II. IOF/TVM:
+Alienações em prazo inferior a 30 (trinta) dias da data de aplicação na classe de cotas sofrerão
+tributação pelo IOF/TVM, conforme tabela decrescente em função do prazo. A partir do 30º
+(trigésimo) dia de aplicação não há incidência de IOF/TVM. Esse imposto é de 1% (um por cento)
+ao dia, sobre o valor da operação, limitado ao rendimento da aplicação em função do prazo de
+acordo com uma tabela regressiva. Ele começa limitado a 96% (noventa e seis por cento) do
+rendimento para resgates no 1º (primeiro) dia útil subsequente ao da aplicação e chega a zero
+para resgates a partir do 30º (trigésimo) dia da data da aplicação.
+5.2 Aporte de ativos financeiros
+5.2.1 O aporte de ativos financeiros na classe única de cotas será feito de acordo com a legislação
+em vigor, notadamente o Artigo 1º, da Lei nº 13.043 de 13 de novembro de 2014 e alterações
+posteriores, devendo ser realizado a valor de mercado e mediante a apresentação dos
+documentos e comprovações nele previstos.
+5.2.2 Por ocasião do aporte, o ADMINISTRADOR se reserva no direito de apurar eventuais tributos
+devidos e exigir, como condição para a efetivação da operação e a seu exclusivo critério, o
+prévio recebimento dos recursos necessários à quitação desses. Ainda, o ADMINISTRADOR
+se reserva no direito de reclassificar operações que, na essência, sejam equivalentes a aportes
+para a elas aplicar as exigências previstas neste item.
+5.3 O disposto neste Capítulo foi elaborado com base na legislação e regulamentação em vigor e tem por
+objetivo descrever de forma sumária o tratamento tributário aplicável em regra aos cotistas e ao FUNDO
+e não se aplica aos cotistas sujeitos a regras de tributação específicas, na forma da legislação e
+regulamentação em vigor.
+5.4 Há exceções (inclusive relativas à natureza ou ao domicílio do investidor) e tributos adicionais que
+podem ser aplicados, motivo pelo qual os cotistas devem consultar seus assessores jurídicos com
+relação à tributação aplicável nos investimentos realizados no FUNDO.
+CAPÍTULO 6 – DIVULGAÇÃO DE INFORMAÇÕES E SERVIÇO DE ATENDIMENTO AO COTISTA
+6.1 Os Prestadores de Serviços Essenciais disponibilizarão em suas páginas na rede mundial de
+computadores ou encaminharão de forma eletrônica as informações de envio obrigatório previstas na
+regulamentação aplicável.
+6.2 O ADMINISTRADOR mantém serviço de atendimento ao cotista, responsável pelo esclarecimento de
+dúvidas e pelo recebimento de reclamações, que pode ser acessado nos meios abaixo:
+Website: www.btgpactual.com
+SAC: 0800 772 2827
+Ouvidoria: 0800 722 0048
+* * *
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 5 de 5
+
+[PAGINA 8]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+ANEXO I
+CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+CLASSE ÚNICA DE COTAS
+CAPÍTULO 1 – CARACTERÍSTICAS GERAIS
+1.1 As principais características da classe de cotas do FUNDO estão descritas abaixo:
+Regime de Classes As cotas do FUNDO são de classe única.
+Tipo de Condomínio Fechado.
+Prazo de Duração 6 (seis) anos, a contar do início das atividades da classe.
+Categoria Fundo de investimento financeiro.
+Tipo Classe de Investimento em Cotas de Fundos de Investimento
+Multimercado.
+O objetivo da classe é proporcionar aos seus Cotistas a valorização de suas
+Cotas por meio da aplicação de seu Patrimônio Líquido na aquisição de: (i)
+Cotas de Fundos e Classes de Cotas de Fundos de Investimento em
+Direitos Creditórios, especialmente do RADIX OPPORTUNITIES FUNDO
+DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+RESPONSABILIDADE LIMITADA, inscrito no CNPJ sob o nº
+52.588.379/0001-04; e (ii) Ativos Financeiros de Liquidez, observados
+Objetivo
+todos os limites de composição e diversificação da Carteira da Classe,
+estabelecidos neste Regulamento e na regulamentação aplicável.
+O objetivo da classe de cotas não representa, sob qualquer hipótese,
+garantia do FUNDO ou de seus Prestadores de Serviços Essenciais
+quanto à segurança, rentabilidade e liquidez dos títulos componentes de
+sua carteira.
+Público-Alvo Investidor profissional.
+Banco BTG Pactual S.A., instituição financeira, com sede na Cidade e
+Estado do Rio de Janeiro, na Praia de Botafogo, nº 501, 5º andar (parte),
+Custódia e Tesouraria
+Torre Corcovado, Botafogo, CEP 22250-040, inscrita no CNPJ sob o nº
+30.306.294/0001-45 e credenciado como custodiante, de acordo com o
+Ato Declaratório nº 7.204, de 25 de abril de 2003 (“CUSTODIANTE”).
+Controladoria e Escrituração ADMINISTRADOR.
+O valor de cada emissão de cotas, volume e valor unitário da cota, bem
+Emissão e Regime de
+como o regime de distribuição seguirão o disposto no instrumento que
+Distribuição de Cotas
+aprova a emissão de cotas, que disporá acerca da eventual existência de
+direito de preferência dos cotistas.
+Capital Autorizado Não aplicável, sendo que novas emissões de cotas desta classe deverão
+ser aprovadas pela assembleia especial de cotistas.
+A assembleia especial de cotistas poderá aprovar a concessão de direito
+Direito de Preferência em Novas de preferência aos cotistas em novas emissões por ela deliberadas, bem
+Emissões Aprovadas pela como os seus termos e condições. Exceto se de outra forma aprovada
+Assembleia Especial de Cotistas pela assembleia especial de cotistas, o exercício do direito de preferência
+deverá ser comunicado ao ADMINISTRADOR em até 10 (dez) dias
+contados do comunicado de início da nova emissão de cotas.
+Negociação As cotas não poderão ser admitidas à negociação em bolsa de valores ou
+entidade de balcão organizado.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 1 de 7
+
+[PAGINA 9]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+As cotas podem ser transferidas, mediante termo de cessão e
+transferência, ou por meio de negociação, se aplicável, em mercado
+organizado em que as cotas sejam admitidas à negociação, bem como
+nas hipóteses previstas na Resolução 175 e alterações posteriores.
+Transferência
+A transferência de titularidade das cotas fica condicionada à verificação,
+pelo ADMINISTRADOR do atendimento das formalidades estabelecidas
+neste regulamento, na Resolução 175 e alterações posteriores e demais
+regulamentações específicas.
+As cotas terão o seu valor calculado diariamente.
+Cálculo do Valor da Cota
+O valor da cota do dia é resultante da divisão do valor do patrimônio
+líquido pelo número de cotas, apurados, ambos, no encerramento do dia.
+Em feriados de âmbito nacional, a classe de cotas não possui cota, não
+recebe aplicações e nem realiza resgates e amortizações, sendo certo
+Feriados que estas datas não serão consideradas dias úteis para fins de contagem
+de prazo de conversão de cotas e pagamento de resgates. Nos feriados
+estaduais e municipais a classe de cotas possui cota, recebe aplicações
+e realiza resgates e amortizações.
+A classe de cotas incorporará ao seu patrimônio líquido os juros sobre
+Distribuição de Proventos
+capital próprio ou outros rendimentos porventura advindos de ativos que
+integrem a sua carteira.
+Para a integralização e resgate, serão utilizados ativos financeiros,
+Utilização de Ativos Financeiros devendo ser analisados e aprovados para aporte/resgate pelos
+na Integralização, Resgate e Prestadores de Serviços Essenciais, débito e crédito em conta corrente
+Amortização ou qualquer outro sistema de liquidação que venha a ser criado,
+legalmente reconhecido e admitido pelos Prestadores de Serviços
+Essenciais.
+O GESTOR, em relação a esta classe de cotas, adota política de exercício
+Adoção de Política de Voto
+de direito de voto, disponível em sua página na rede mundial de
+computadores.
+CAPÍTULO 2 – RESPONSABILIDADE DOS COTISTAS E REGIME DE INSOLVÊNCIA
+2.1 A responsabilidade do cotista não está limitada ao valor por ele detido, de modo que os cotistas
+respondem por eventual patrimônio líquido negativo da classe de cotas, sem prejuízo da
+responsabilidade do ADMINISTRADOR e do GESTOR em caso de inobservância da política de
+investimento ou de seus deveres, nos termos deste regulamento e da regulamentação aplicável.
+2.2 Os cotistas estão cientes da ausência de limitação de responsabilidade, pelo que assinarão no ato de
+aquisição de suas cotas “Termo de Ciência e Assunção de Responsabilidade Ilimitada”.
+2.3 Eventuais prejuízos decorrentes dos investimentos realizados pelo FUNDO serão rateados entre os
+cotistas, na proporção de suas cotas, sendo certo que, as aplicações realizadas pelos cotistas no
+FUNDO não contam com garantia do ADMINISTRADOR, do GESTOR ou de qualquer instituição
+pertencente ao mesmo conglomerado financeiro.
+CAPÍTULO 3 – EMISSÃO, DISTRIBUIÇÃO, AMORTIZAÇÃO E PROCEDIMENTO APLICÁVEL À
+LIQUIDAÇÃO DA CLASSE
+3.1 Não haverá resgate de cotas a não ser pelo término do prazo de duração ou amortização total da classe
+e/ou subclasse de cotas, conforme aplicável.
+3.2 A distribuição de cotas de classe fechada deve observar a regulamentação específica sobre ofertas
+públicas de distribuição de valores mobiliários.
+3.3 Não é admitida nova distribuição de cotas de classe fechada antes de encerrada a distribuição anterior
+de cotas da mesma classe ou subclasse.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 2 de 7
+
+[PAGINA 10]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+3.4 O valor de cada emissão de cotas e as condições de integralização seguirão o disposto no documento
+de aceitação da oferta de cotas da classe fechada a ser assinado pelo cotista, conforme definido na
+assembleia de cotistas que deliberou a emissão.
+3.5 A amortização de cotas será sempre efetuada de forma proporcional entre principal e rendimentos,
+mediante aprovação em assembleia de cotistas.
+3.6 A amortização de cotas abrangerá todas as cotas, sendo caracterizada pelo pagamento uniforme a
+todos os cotistas de parcela do valor de suas cotas mediante rateio das quantias a serem distribuídas
+sem redução do número de cotas emitidas.
+3.7 A assembleia especial de cotistas poderá deliberar, a qualquer tempo, sobre a liquidação antecipada
+da classe de cotas, bem como sobre a forma de pagamento dos valores devidos aos cotistas,
+observado que caso a liquidação antecipada seja aprovada, o ADMINISTRADOR deverá promover a
+divisão do patrimônio da classe entre os cotistas desta classe de cotas, na proporção de suas cotas,
+no prazo máximo de 30 (trinta) dias, a contar da data de realização da referida assembleia.
+CAPÍTULO 4 – ASSEMBLEIA ESPECIAL DE COTISTAS E DEMAIS PROCEDIMENTOS
+APLICÁVEIS ÀS MANIFESTAÇÕES DAS VONTADES DOS COTISTAS
+4.1 A assembleia especial de cotistas desta classe, se aplicável, é responsável por deliberar sobre as
+matérias específicas da referida classe de cotas, na forma da Resolução 175 e alterações posteriores.
+4.1.1 A convocação ocorrerá, no mínimo, com 10 (dez) dias de antecedência da data da realização
+da assembleia, exclusivamente por meio eletrônico.
+4.1.2 A instalação ocorrerá com a presença de qualquer número de cotistas.
+4.1.3 A presença da totalidade dos cotistas suprirá eventual ausência de convocação.
+4.1.4 Serão utilizados quaisquer meios ou canais, conforme especificados no respectivo aviso de
+convocação, para a coleta das manifestações dos cotistas.
+4.1.5 A cada cotista cabe uma quantidade de votos representativa de sua participação na classe de
+cotas.
+4.1.6 O quórum para aprovação é de maioria simples dos votos dos presentes, independentemente
+da matéria.
+4.1.7 As deliberações relativas, exclusivamente, às demonstrações contábeis que não contiverem
+opinião modificada podem ser consideradas automaticamente aprovadas caso a assembleia
+correspondente não seja instalada em virtude do não comparecimento de quaisquer cotistas.
+4.2 As deliberações privativas de assembleia de cotistas poderão ser adotadas em consulta formal, por
+meio eletrônico, dirigido pelo ADMINISTRADOR a cada cotista, para resposta no prazo mínimo de 10
+(dez) dias corridos contado da consulta. O quórum de deliberação da consulta formal é de maioria
+simples, independentemente da matéria
+4.3 Este Anexo pode ser alterado, independentemente da assembleia especial de cotistas, nos casos
+previstos na Resolução 175.
+CAPÍTULO 5 – REMUNERAÇÃO
+5.1 As seguintes remunerações serão devidas pela classe de cotas para remunerar os seus prestadores
+de serviços (base 252 dias):
+Taxa Base de cálculo e percentual
+Taxa de Administração e Gestão 0,13% (treze centésimos por cento) ao ano, apropriada diariamente
+e paga mensalmente, incidente sobre o patrimônio líquido da classe,
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 3 de 7
+
+[PAGINA 11]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+podendo ser acrescida da taxa de administração dos fundos de
+investimento ou fundos de investimento em cotas de fundo de
+investimento em que o FUNDO invista, atingindo, contudo, no
+máximo, o percentual anual de 0,13% (treze centésimos por cento).
+Remuneração mínima mensal: R$ 2.665,00 (dois mil seiscentos e
+sessenta e cinco reais), podendo ser corrigida anualmente, em
+janeiro de cada ano, pelo IGP-M, a critério do ADMINISTRADOR.
+Taxa Máxima de Custódia 0,30% (trinta centésimos por cento) ao ano, incidente sobre o
+patrimônio líquido da classe.
+Taxa de Performance Não aplicável.
+Taxa de Ingresso Não há.
+Taxa de Saída Não há.
+5.2 A descrição completa da Taxa de Administração e Gestão aplicável ao FUNDO e sua respectiva
+segregação podem ser encontradas no link: https://www.btgpactual.com/asset-
+management/administracao-fiduciaria
+CAPÍTULO 6 – POLÍTICA DE INVESTIMENTO E COMPOSIÇÃO E DIVERSIFICAÇÃO DA
+CARTEIRA
+6.1 A classe de investimento em cotas aplicará, no mínimo, 95% (noventa e cinco por cento) de seu
+patrimônio líquido em cotas de fundos de investimento financeiro, podendo aplicar a totalidade de seu
+patrimônio líquido em ativos financeiros de um mesmo emissor, observado o disposto neste Anexo e
+na regulamentação aplicável.
+6.2 A política de investimento e limites para composição e diversificação da carteira da classe de
+investimento em cotas indiretamente seguem dispostos nas tabelas a seguir:
+6.2.1 Limites de Concentração Máxima
+PERCENTUAL PERCENTUAL
+INDIVIDUAL (em CONJUNTO (em
+EMISSOR relação ao patrimônio relação ao patrimônio
+líquido da classe de líquido da classe de
+cotas) cotas)
+a) Fundos de Investimento
+b) Ativos financeiros de emissão do GESTOR e
+companhias integrantes de seu grupo econômico
+c) Ações de emissão do GESTOR e de companhias
+Sem Limites Sem Limites
+integrantes de seu grupo econômico
+d) Cotas de fundos de investimento administrados
+pelo GESTOR ou partes relacionadas
+6.2.2 Limites de Investimento em Classes de Cotas
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 4 de 7
+
+[PAGINA 12]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+PERCENTUAL PERCENTUAL EM
+ATIVO
+INDIVIDUAL CONJUNTO
+a) Cotas de fundos de investimento financeiro
+Sem Limites Sem Limites
+destinados ao público em geral
+b) Cotas de fundos de investimento financeiro
+destinados exclusivamente a investidores Sem Limites Sem Limites
+qualificados
+c) Cotas de fundos de investimento financeiro
+destinados exclusivamente a investidores Sem Limites Sem Limites
+profissionais
+d) Cotas de fundos de investimento em direitos
+Sem Limites Sem Limites
+creditórios – FIDC
+e) Cotas de fundos de investimento imobiliário -
+Sem Limites Sem Limites
+FII
+f) Cotas de fundos de investimento em direitos
+creditórios cuja política de investimentos
+admita a aplicação em direitos creditórios não- Sem Limites Sem Limites
+padronizados, conforme definidos na
+Resolução 175
+g) Cotas de fundos de investimento em
+participações – FIP, classificados como Sem Limites Sem Limites
+“entidade de investimento”
+h) Cotas de fundos de investimento nas cadeias
+Sem Limites Sem Limites
+produtivas agroindustriais – FIAGRO
+i) Cotas de FIAGRO cujas políticas de
+investimento admitam a aquisição de direitos Sem Limites Sem Limites
+creditórios não-padronizados
+j) Cotas de fundos de investimento em índices -
+Sem Limites Sem Limites
+ETF
+6.2.3 Ativos Financeiros Vedados
+PERCENTUAL PERCENTUAL EM
+ATIVO
+INDIVIDUAL CONJUNTO
+a) Ativos, perfeitamente fungíveis de uma única
+emissão de valores mobiliários, desde que
+essa aplicação em específico constitua a
+Vedado Vedado
+política de investimento da classe e os ativos
+tenham sido emitidas por companhias abertas
+e objeto de oferta pública
+b) Títulos e contratos de investimento coletivo Vedado Vedado
+c) Criptoativos Vedado Vedado
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 5 de 7
+
+[PAGINA 13]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+d) Valores mobiliários emitidos por meio de
+plataformas eletrônicas de investimento
+participativo, desde que sejam objeto de Vedado Vedado
+escrituração realizada por escriturador
+autorizado pela CVM
+e) CBIO e créditos de carbono Vedado Vedado
+6.3 Não obstante os limites acima, a eventual parcela remanescente de 5% (cinco por cento) do patrimônio
+líquido da classe de investimento em cotas poderá ser aplicada nos ativos financeiros elencados pela
+Resolução 175, observados os limites regulamentares de concentração por emissor e modalidade de
+ativo financeiro nela dispostos.
+6.4 A classe de cotas e classe investida respeitarão cumulativamente ainda os seguintes limites:
+Características Adicionais Aplicáveis à Carteira
+PERCENTUAL (em relação ao patrimônio líquido
+da classe de cotas) OU LIMITAÇÃO
+a) OPERAÇÕES EM MERCADO DE SEM LIMITES PRÉ-ESTABELECIDOS
+DERIVATIVOS
+b) ATIVOS FINANCEIROS CLASSIFICADOS PODERÁ MAIS DE 50%
+COMO CRÉDITO PRIVADO
+c) ATIVOS FINANCEIROS NEGOCIADOS NO VEDADO
+EXTERIOR
+d) OPERAÇÕES QUE GEREM SIM
+ALAVANCAGEM AO FUNDO
+e) MARGEM ATÉ 100%
+f) Emprestar ativos financeiros Até 100%
+g) Tomar ativos financeiros em empréstimo Até 100%
+6.5 A classe de cotas poderá, a critério do GESTOR, contratar quaisquer operações onde figurem como
+contraparte direta ou indiretamente o ADMINISTRADOR, o GESTOR ou as suas empresas
+controladoras, controladas, coligadas e/ou subsidiárias sob controle comum, bem como quaisquer
+carteiras, fundos de investimento e/ou clubes de investimento administrados pelo ADMINISTRADOR,
+GESTOR, ou pelas demais pessoas acima referidas.
+CAPÍTULO 7 – FATORES DE RISCO E POLÍTICA DE ADMINISTRAÇÃO DE RISCOS
+7.1 A carteira da classe de cotas está sujeita às flutuações de preços e/ou cotações do mercado, conforme
+o caso, aos riscos de crédito e liquidez e às variações de preços e cotações inerentes aos seus ativos
+financeiros, o que pode acarretar perda patrimonial à classe de cotas e aos cotistas.
+7.2 Os fatores de risco ora descritos levam em consideração a carteira da classe de cotas, bem como a
+carteira de eventuais fundos investidos, e podem ser consultados no link do website descrito adiante.
+7.3 O GESTOR e o ADMINISTRADOR podem utilizar métricas para aferir o nível de exposição da classe
+de cotas aos riscos, conforme mencionados no link do website descrito adiante.
+7.3.1 Os métodos utilizados para o gerenciamento dos riscos a que a classe de cotas se encontra
+sujeita não constituem garantia contra eventuais perdas patrimoniais que possam ser incorridas
+pela classe de cotas.
+7.4 Dentre os fatores de risco a que a classe de cotas está sujeita, incluem-se, sem limitação:
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 6 de 7
+
+[PAGINA 14]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RADIX OPPORTUNITIES V FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO
+Risco de Mercado, Risco Relacionado a Fatores Macroeconômicos e à Política Governamental,
+Risco Regulatório e Judicial, Risco de Concentração, Risco Decorrente de Investimento em
+Fundos Estruturados, Dependência do GESTOR, Risco de Crédito, Risco de Liquidez, Risco
+Proveniente do Uso de Derivativos, Risco de Patrimônio Negativo, Risco Decorrente de
+Investimento em Fundos Estruturados.
+Outros Riscos: Não há garantia de que a classe de cotas seja capaz de gerar retornos para os cotistas.
+Não há garantia de que os cotistas receberão qualquer distribuição da classe de cotas.
+Consequentemente, investimentos na classe de cotas somente devem ser realizados por investidores
+que possam lidar com a possibilidade de perda da totalidade dos recursos investidos.
+7.5 O inteiro teor dos fatores de riscos e a métrica completa adotada pelo GESTOR e o ADMINISTRADOR,
+descritos neste Capítulo, podem ser consultados no link: https://www.btgpactual.com/asset-
+management/administracao-fiduciaria.
+7.5.1 Os fatores de risco ora descritos poderão sofrer alterações circunstanciais, e, portanto, poderão
+ser reavaliados no devido contexto, a exclusivo critério dos Prestadores de Serviços Essenciais.
+O ADMINISTRADOR esclarece que quaisquer mudanças no teor constante no link descrito
+acima serão devidamente informadas aos cotistas através do envio de fato relevante.
+7.6 Não obstante o emprego, pelo ADMINISTRADOR e pelo GESTOR, de plena diligência e da boa prática
+de administração e gestão de fundos de investimento e da estrita observância da política de
+investimento definida no Anexo desta classe de cotas, das regras legais e regulamentares em vigor,
+este estará sujeito a outros fatores de risco, que poderão ocasionar perdas ao seu patrimônio e,
+consequentemente, ao cotista.
+7.7 O GESTOR, visando proporcionar a melhor rentabilidade aos cotistas, poderá, respeitadas as
+limitações deste regulamento e da legislação, definir livremente o grau de concentração da carteira de
+aplicação da classe de cotas. Não obstante a diligência do GESTOR em selecionar as melhores opções
+de investimento, os investimentos da classe de cotas estão, por sua própria natureza, sujeitos a
+flutuações típicas do mercado e a riscos de crédito, que podem gerar depreciação dos ativos financeiros
+da carteira da classe de cotas, não atribuível a atuação do GESTOR.
+* * *
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 7 de 7
+

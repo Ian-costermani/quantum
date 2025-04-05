@@ -1,0 +1,981 @@
+[PAGINA 1]
+REGULAMENTO DO VCFIM FUNDO DE INVESTIMENTO FINANCEIRO
+CNPJ nº 38.075.044/0001-53
+PARTE GERAL
+VIGÊNCIA: 11/06/2024
+1/29
+
+[PAGINA 2]
+SUMÁRIO
+Capítulo 1 – Das características do FUNDO ................................................................................................... 03
+Capítulo 2 – Dos prestadores de serviços e suas responsabilidades ............................................................. 03
+Capítulo 3 – Encargos do FUNDO .................................................................................................................... 09
+Capítulo 4 – Assembleia Geral de Cotistas ....................................................................................................... 10
+Capítulo 5 – Canais de atendimento do ADMINISTRADOR e GESTOR ............................................... 12
+Capítulo 6 – Disposições Gerais ........................................................................................................................ 13
+2/29
+
+[PAGINA 3]
+1. Das Características do FUNDO
+1.1. O Fundo é um Fundo de Investimento Financeiro (“FUNDO”) constituído sob a forma de
+condomínio de natureza especial, regido pelo presente Regulamento (“Regulamento”) e pelas disposições
+legais e regulamentares que lhe forem aplicáveis, em especial a Resolução editada pela Comissão de
+Valores Mobiliários (“CVM”) nº 175, de 23 de dezembro de 2023, conforme alterada (“Resolução CVM
+175”), contando com as seguintes características:
+1.2. Prazo de duração: Indeterminado
+1.3. Exercício Social: O exercício social do FUNDO terá duração de 1 (um) ano, encerrando-se no
+último dia do mês de janeiro, o FUNDO e suas classes de cotas (“Classes de Cotas”) serão auditados ao
+final desse prazo, devendo as referidas demonstrações financeiras auditadas serem disponibilizadas à
+CVM e aprovadas pelos cotistas em assembleia de cotistas.
+1.4. Classes de Cotas: Única
+2. Prestadores de Serviços e suas responsabilidades
+2.1. O ADMINISTRADOR, o GESTOR e demais prestadores de serviços do FUNDO respondem
+perante a CVM, nas suas respectivas esferas de atuação, por seus próprios atos e omissões contrários à
+lei, ao Regulamento ou à regulamentação vigente, sem prejuízo do exercício do dever de fiscalizar, nas
+hipóteses expressamente previstas na legislação vigente, bem como naquelas eventualmente previstas no
+Regulamento, inexistindo qualquer tipo de responsabilidade solidária entre eles.
+2.1.1. A aferição de responsabilidades dos prestadores de serviços do FUNDO tem como parâmetros as
+obrigações previstas na Resolução CVM 175 e em regulamentações específicas, assim como aquelas
+previstas neste Regulamento e nos respectivos contratos de prestação de serviços.
+2.1.2. A responsabilidade civil do ADMINISTRADOR em relação ao dever de reparação ao FUNDO e
+seus Cotistas, independentemente do motivo, está limitada à remuneração recebida nos últimos 12 (doze)
+meses.
+2.1.3. Cumpre ao ADMINISTRADOR e ao GESTOR zelar para que as despesas com a contratação dos
+prestadores de serviços que não constituam encargos do FUNDO não excedam o montante total da taxa
+de administração e/ou da taxa de gestão, conforme aplicável. Caso o valor exceda esse limite, cabe a
+quem contratou o prestador de serviço o pagamento da referida despesa.
+2.1.4. Nas Classes de Cotas abertas, o ADMINISTRADOR, conjuntamente com o GESTOR, cada qual
+na sua esfera de atuação e observado o disposto na regulamentação vigente, devem adotar políticas,
+procedimentos e controles internos necessários para que a liquidez da carteira de ativos do FUNDO seja
+compatível com: (i) os prazos previstos no(s) anexo(s) deste Regulamento para pagamento dos pedidos
+de resgates; e (ii) o cumprimento das obrigações das Classes de Cotas.
+3/29
+
+[PAGINA 4]
+2.1.4.1. O controle de liquidez será realizado de acordo com a política de gestão de liquidez do GESTOR,
+disponível em seu site.
+2.1.5. O ADMINISTRADOR, o GESTOR e o distribuidor por conta e ordem devem disponibilizar os
+seguintes documentos, em seus canais eletrônicos, de forma equânime para todos os cotistas do FUNDO
+ou de sua determinada Classe de Cotas:
+I - regulamento atualizado;
+II – descrição da tributação aplicável ao FUNDO;
+III – lâmina atualizada, se aplicável;
+IV – demonstração de desempenho, se aplicável; e
+V – política de voto, se houver
+2.2. Administração Fiduciária
+Banco Daycoval S.A. (“ADMINISTRADOR”)
+CNPJ/MF: 62.232.889/0001-90
+Ato Declaratório CVM nº 17.552 de 05 de dezembro de 2019
+Endereço: Avenida Paulista, n.º 1793, São Paulo – SP, CEP: 01311-200
+Site: https://www.daycoval.com.br
+Inscrição no Global Intermediary Identification Number (“GIIN”) sob os caracteres
+LMHSWA.00000.LE.076
+2.2.1 O ADMINISTRADOR, observadas as limitações legais e as previstas na regulamentação aplicável,
+tem poderes para praticar os atos necessários à administração do FUNDO, na sua respectiva esfera de
+atuação, podendo, para tanto, contratar, em nome e as expensas do FUNDO os seguintes serviços: (i)
+tesouraria, controle e processamento de ativos; (ii) escrituração das cotas; (iii) auditoria independente; e
+(iv) custódia.
+2.2.2. O ADMINISTRADOR pode contratar outros serviços em benefício das Classes de Cotas, que não
+estejam listados no item 2.2.1 acima, observado que, nesse caso: (i) a contratação não ocorre em nome
+do FUNDO, salvo previsão no regulamento ou aprovação em assembleia de cotistas; e (ii) caso o
+prestador de serviço contratado não seja um participante de mercado regulado pela CVM ou o serviço
+prestado ao FUNDO não se encontre dentro da esfera de atuação da CVM, o ADMINISTRADOR deve
+fiscalizar as atividades do terceiro contratado relacionadas ao FUNDO.
+2.2.3. A contratação pelo ADMINISTRADOR não deve ser entendida pelos cotistas, em nenhuma
+hipótese, como recomendação ou chancela qualitativa do prestador de serviços, sendo que a adesão ao
+Regulamento pelo cotista representará também sua anuência com relação aos prestadores de serviços já
+contratados.
+2.2.4. Compete ao ADMINISTRADOR, além das demais responsabilidades previstas na Resolução CVM
+175, na regulamentação específica, neste Regulamento e nos contratos de prestação de serviços:
+4/29
+
+[PAGINA 5]
+I – diligenciar para que sejam mantidos, às suas expensas, atualizados e em perfeita ordem:
+a) o registro de cotistas;
+b) o livro de atas das assembleias gerais;
+c) o livro ou lista de presença de cotistas;
+d) os pareceres do auditor independente; e
+e) os registros contábeis referentes às operações e ao patrimônio do FUNDO;
+II – solicitar, se for o caso, a admissão à negociação das cotas de classe fechada em mercado organizado;
+III – pagar a multa cominatória às suas expensas, nos termos da legislação vigente, por cada dia de atraso
+no cumprimento dos prazos previstos na regulamentação aplicável, salvo se houver arranjo entre o
+GESTOR e o ADMINISTRADOR sobre o pagamento;
+IV – elaborar e divulgar as informações periódicas e eventuais das Classes de Cotas;
+V – manter atualizada junto à CVM a lista de todos os prestadores de serviços contratados pelo FUNDO,
+bem como as demais informações cadastrais do FUNDO e suas Classes de Cotas;
+VI – manter serviço de atendimento ao cotista, responsável pelo esclarecimento de dúvidas e pelo
+recebimento de reclamações, conforme definido no regulamento;
+VII – nas classes abertas, receber e processar os pedidos de resgate das Classes de Cotas do FUNDO;
+VIII – divulgar ao mercado fatos relevantes, nos termos e observando a responsabilidade dos demais
+prestadores de serviços como previsto na regulamentação vigente;
+IX – monitorar as hipóteses de liquidação antecipada do FUNDO e de suas Classes de Cotas, se houver;
+X – observar as disposições constantes do Regulamento, seus anexos e apêndices, quando houver;
+XI – cumprir as deliberações da assembleia de cotistas;
+XII - manter o Regulamento do FUNDO disponível aos cotistas, o que inclui os anexos e apêndices
+pertinentes às Classes de Cotas e subclasses nas quais o cotista ingressar, se houver;
+XIII - disponibilizar ao distribuidor que estiver atuando por conta e ordem de clientes, quando aplicável,
+por meio eletrônico, os seguintes documentos: (a) nota de investimento que ateste a efetiva realização do
+investimento a cada nova aplicação realizada por clientes do distribuidor, em até 5 (cinco) dias da data de
+sua realização; e (b) mensalmente, extratos individualizados dos clientes do distribuidor, em até 10 (dez)
+dias após o final do mês anterior;
+XIV - verificar, após a realização das operações pelo GESTOR, a compatibilidade dos preços praticados
+com os preços de mercado, bem como informar ao gestor e à CVM sobre indícios materiais de
+incompatibilidade;
+XV - verificar, após a realização das operações pelo GESTOR, em periodicidade compatível com a
+política de investimentos da classe, a observância da carteira de ativos aos limites de composição,
+concentração e, se for o caso, de exposição ao risco de capital, devendo informar ao GESTOR e à CVM
+sobre eventual desenquadramento, até o final do dia seguinte à data da verificação; e
+XVI – o ADMINISTRADOR da Classe de Cotas aberta, destinada ao público em geral, deve elaborar a
+lâmina de informações básicas e mantê-la atualizada, conforme dispõe a regulamentação vigente.
+2.2.5. O ADMINISTRADOR ou a instituição contratada para realizar a escrituração de cotas, se houver,
+são responsáveis, nas suas respectivas esferas de atuação, pela inscrição do nome do titular ou, no caso
+de distribuição por conta e ordem, das informações de que trata a regulamentação vigente, no registro de
+cotistas do FUNDO.
+5/29
+
+[PAGINA 6]
+2.2.6. Sem prejuízo das responsabilidades dispostas no item 2.2.4 acima, o ADMINISTRADOR do
+FUNDO é responsável por:
+I – calcular e divulgar o valor da cota e do patrimônio líquido das Classes de Cotas do FUNDO e
+subclasses de cotas abertas:
+a) diariamente; ou
+b) para classes e subclasses que não ofereçam liquidez diária a seus cotistas, em periodicidade compatível
+com a liquidez da respectiva classe ou subclasse, desde que a periodicidade esteja expressamente prevista
+neste Regulamento;
+II – disponibilizar a demonstração de desempenho aos cotistas das classes e subclasses de investimentos
+do público em geral, até o último dia útil de fevereiro de cada ano;
+III – divulgar, em lugar de destaque na sua página na rede mundial de computadores e disponível para
+acesso gratuito do público em geral, a demonstração de desempenho relativa:
+a) aos 12 (doze) meses findos em 31 de dezembro, até o último dia útil de fevereiro de cada ano; e
+b) aos 12 (doze) meses findos em 30 de junho, até o último dia útil de agosto de cada ano; e
+IV – disponibilizar as informações das Classes de Cotas de forma equânime entre todos os cotistas da
+mesma classe e, se for o caso, subclasse, no mínimo conforme estabelecido na regulamentação vigente,
+no tocante à periodicidade, prazo e teor das informações;
+2.2.7. O ADMINISTRADOR está dispensado de disponibilizar o extrato de conta para os cotistas que
+expressamente concordarem em não receber o documento.
+2.2.8. Caso existam posições ou operações em curso que, a critério do GESTOR, possam vir a ser
+prejudicadas pela sua divulgação, o demonstrativo da composição da carteira pode omitir sua
+identificação e quantidade, registrando somente o valor do ativo e sua percentagem sobre o total da
+carteira, nos termos e prazos previstos na regulamentação vigente.
+2.2.9. O ADMINISTRADOR deve encaminhar à CVM, por meio de sistema eletrônico disponível na
+rede mundial de computadores, os seguintes documentos relativos às Classes de Cotas do FUNDO:
+I – informe diário, no prazo de 1 (um) dia útil;
+II – mensalmente, até 10 (dez) dias úteis após o encerramento do mês a que se referirem:
+a) balancete;
+b) demonstrativo da composição e diversificação de carteira; e
+c) perfil mensal; e
+d) lâmina de informações básicas, se aplicável;
+6/29
+
+[PAGINA 7]
+III – anualmente, no prazo de 90 (noventa) dias, contados a partir do encerramento do exercício a que
+se referirem, as demonstrações contábeis do FUNDO e, caso existentes, de suas Classes de Cotas,
+acompanhadas dos pareceres de auditoria independente; e
+IV – formulário padronizado com as informações básicas da Classe de Cotas, sempre que houver
+alteração do Regulamento, na data do início da vigência das alterações deliberadas em assembleia.
+2.2.10. Durante o período de distribuição da Classe de Cotas fechada, o ADMINISTRADOR deve
+remeter, mensalmente, demonstrativo das aplicações da carteira, por meio do Sistema de Envio de
+Documentos disponível na página da CVM na rede mundial de computadores, no prazo máximo de 10
+(dez) dias contados do encerramento do mês.
+2.3. Gestão Profissional da Carteira
+Valora Gestão de Investimentos Renda Fixa Ltda. (“GESTOR”)
+CNPJ/MF: 17.482.086/0001-39
+Ato Declaratório CVM nº 13.164, de 15 de julho de 2013
+Endereço: Avenida Presidente Juscelino Kubitschek, nº 1830, conjunto 32, torre 2 , CEP 04543-900
+Site: www.valorainvest.com.br
+Inscrição no Global Intermediary Identification Number (“GIIN”) sob os caracteres RMLBIA.99999.SL.076
+2.3.1. O GESTOR, observadas as limitações deste Regulamento e na regulamentação vigente, detém,
+com exclusividade, todos os poderes de gestão da carteira, assim entendidos os de seleção, avaliação,
+aquisição, alienação, subscrição, conversão, permuta e demais direitos, inclusive políticos, inerentes aos
+ativos financeiros e modalidades operacionais que integrem a carteira do FUNDO, podendo, para tanto,
+contratar, em nome do FUNDO os seguintes prestadores de serviços: (i) intermediação de operações
+para a carteira de ativos; (ii) distribuição de cotas; (iii) consultoria de investimentos; (iv) classificação de
+risco por agência de classificação de risco de crédito; (v) formador de mercado de classe fechada; e (vi)
+cogestão da carteira de ativos.
+2.3.2. O GESTOR poderá contratar outros serviços em benefício das Classes de Cotas do FUNDO, que
+não estejam listados no item 2.3.1 acima, incluindo advogado ou escritório de advocacia e outros
+prestadores de serviços necessários, observado que, nesse caso: (i) a contratação não ocorre em nome do
+FUNDO, salvo previsão no regulamento ou aprovação em assembleia de cotistas; e (ii) caso o prestador
+de serviço contratado não seja um participante de mercado regulado pela CVM ou o serviço prestado ao
+FUNDO não se encontre dentro da esfera de atuação da CVM, o GESTOR deve fiscalizar as atividades
+do terceiro contratado relacionadas ao FUNDO.
+2.3.3. O GESTOR será o único responsável pelas contratações que realizar, ainda que em nome do
+FUNDO ou das Classes de Cotas. Sendo assim, as referidas contratações não devem ser entendida pelos
+Cotistas, em nenhuma hipótese, como recomendação ou chancela qualitativa do prestador de serviços,
+sendo que a adesão ao Regulamento pelo cotista representará também sua anuência com relação aos
+prestadores de serviços já contratados. Desta forma, o GESTOR será o único responsável pela análise,
+seleção, aprovação e contratação dos prestadores de serviços, inclusive, quanto ao processo de Know Your
+Partner (“KYP") e de Due Diligence dos prestadores, podendo contratar, as suas expensas, terceiros para
+realização destas atividades.
+7/29
+
+[PAGINA 8]
+2.2.4. Compete ao GESTOR, além das demais responsabilidades previstas na Resolução CVM 175, na
+regulamentação específica, neste Regulamento e nos contratos de prestação de serviços celebrados pelo
+GESTOR:
+I – informar o ADMINISTRADOR, com antecedência razoável e necessária, a pretensão de contratação
+de demais prestadores de serviços para que o ADMINISTRADOR possa analisar os termos, condições
+e viabilidade técnicas e/ou tecnológicas, se aplicável, necessárias para sua implementação, sob pena de
+não implementação a qualquer tempo ou até mesmo no prazo pretendido/ajustado entre o GESTOR e
+o contratado, sem qualquer imputação de responsabilidade ao ADMINISTRADOR. Ademais, deve
+informar o ADMINISTRADOR, imediatamente, caso ocorra a alteração de qualquer dos prestadores de
+serviços contratados pelo GESTOR, em nome de cada Fundo ou da Classe de Cotas, , devendo o
+GESTOR figurar no contrato com o contratado como interveniente anuente;
+II – providenciar a elaboração do material de divulgação da Classe de Cotas para utilização pelos
+distribuidores, às suas expensas;
+III – diligenciar para manter atualizada e em perfeita ordem, às suas expensas, a documentação relativa
+às operações das Classes de Cotas do FUNDO;
+IV – manter processos, bem como manter a carteira de ativos enquadrada aos limites de composição e
+concentração e, se for o caso, de exposição ao risco de capital;
+V – observar as disposições constantes deste Regulamento seus anexos e apêndices, quando houver;
+VI – cumprir as deliberações da assembleia de cotistas;
+VII – negociar os ativos da carteira do FUNDO, bem como firmar, quando for o caso, todo e qualquer
+contrato ou documento relativo à negociação de ativos, qualquer que seja a sua natureza, representando
+a Classe de Cotas para essa finalidade;
+VIII – nas Classes de Cotas restritas e exclusivas, o GESTOR pode utilizar ativos da respectiva Classe de
+Cotas na prestação de fiança, aval, aceite ou qualquer outra forma de retenção de risco;
+IX - encaminhar ao ADMINISTRADOR, nos 5 (cinco) dias úteis subsequentes à sua assinatura, uma
+cópia de cada documento e/ou contrato que firmar em nome das Classe de Cotas ou do FUNDO;
+X – enviar ao ADMINISTRADOR ordens de compra e venda de ativos com a exata identificação da
+Classe de Cotas que elas devem ser executadas;
+XI - observar os limites de composição e concentração de carteira e de concentração em fatores de risco
+de cada Classe de Cotas do FUNDO;
+XII – notificar a CVM sobre o desenquadramento passivo da Classe de Cotas do FUNDO, explicando
+os motivos que levaram ao desenquadramento, bem como sobre o reenquadramento da carteira, quando
+ocorrer;
+XIII - submeter a carteira de ativos a testes de estresse periódicos, com cenários que levem em
+consideração, no mínimo, as movimentações do passivo, a liquidez dos ativos, as obrigações e a cotização
+das Classe de Cotas do FUNDO;
+XIV - exercer o direito de voto decorrente de ativos detidos pelas Classes de Cotas do FUNDO,
+realizando todas as ações necessárias para tal exercício;
+XV - fornecer aos distribuidores todo o material de divulgação da respectiva Classe de Cotas distribuída,
+exigido pela regulamentação em vigor, respondendo pela suficiência, veracidade, precisão, consistência e
+atualidade das informações contidas no referido material;
+8/29
+
+[PAGINA 9]
+XVI - informar aos distribuidores qualquer alteração que ocorra na respectiva Classe de Cotas distribuída,
+especialmente se decorrente da mudança do regulamento, hipótese em que o GESTOR deve
+imediatamente enviar o material de divulgação atualizado aos distribuidores contratados para que o
+substituam;
+XVII – informar imediatamente ao ADMINISTRADOR prejuízos que o FUNDO ou nas suas Classes
+de Cotas venham a sofrer; e
+XVIII – informar imediatamente ao ADMINISTRADOR caso tome conhecimento de algum fato,
+inclusive fato relacionado a conflito de interesse, relativo ao FUNDO ou nas suas Classes de Cotas que
+seja necessária a comunicação ao mercado, através de fato relevante, nos termos da regulamentação
+aplicável, bem como e manter a divulgação dos fatos relevantes em seu website.
+2.4. Custodiante, Controladoria, Tesouraria e Escrituração de cotas
+BANCO DAYCOVAL S.A. (“CUSTODIANTE”)
+CNPJ/MF: 62.232.889/0001-90
+Ato Declaratório CVM nº 1.085 de 30 de agosto de 1989
+Endereço: Avenida Paulista, n.º 1793, São Paulo – SP, CEP: 01311-200
+Site: https://www.daycoval.com.br
+Inscrição no Global Intermediary Identification Number (“GIIN”) sob os caracteres LMHSWA.00000.LE.076
+2.4.1. Não obstante ao disposto na regulamentação vigente, os serviços de controladoria consistem na
+execução dos processos que compõem a controladoria dos ativos e passivos, bem como na execução dos
+procedimentos contábeis, de acordo com as legislações e as normas vigentes.
+3. Encargos do FUNDO
+3.1. Constituem encargos do FUNDO as seguintes despesas, que podem ser debitadas diretamente do
+FUNDO, individualmente ou de suas Classes de Cotas, se houver, quando comuns entre elas, conforme
+o caso, sem prejuízo de outras despesas previstas nesta Resolução CVM 175 ou em regulamentação
+específica:
+I – taxas, impostos ou contribuições federais, estaduais, municipais ou autárquicas, que recaiam ou
+venham a recair sobre os bens, direitos e obrigações do fundo;
+II – despesas com o registro de documentos, impressão, expedição e publicação de relatórios e
+informações periódicas previstas nesta Resolução;
+III – despesas com correspondências de interesse do fundo, inclusive comunicações aos cotistas;
+IV – honorários e despesas do auditor independente, inclusive no caso de necessidade de reemissão de
+parecer devido a ressalva e/ou ênfase, se for a caso, a critério do ADMINISTRADOR;
+V – emolumentos e comissões pagas por operações da carteira de ativos;
+VI – despesas com a manutenção de ativos cuja propriedade decorra de execução de garantia ou de
+acordo com devedor;
+VII – honorários de advogado, custas e despesas processuais correlatas, incorridas em razão de defesa
+dos interesses do fundo, em juízo ou fora dele, inclusive o valor da condenação imputada, se for o caso;
+9/29
+
+[PAGINA 10]
+VIII – gastos derivados da celebração de contratos de seguro sobre os ativos da carteira, assim como a
+parcela de prejuízos da carteira não coberta por apólices de seguro, salvo se decorrente diretamente de
+culpa ou dolo dos prestadores dos serviços no exercício de suas respectivas funções;
+IX – despesas relacionadas, direta ou indiretamente, ao exercício de direito de voto decorrente de ativos
+da carteira;
+X – despesas com a realização de assembleia de cotistas;
+XI – despesas inerentes à constituição, fusão, incorporação, cisão, transformação ou liquidação da classe;
+XII – despesas com liquidação, registro e custódia de operações com ativos da carteira e modalidades
+operacionais, mesmo sendo referidos serviços prestados pelo próprio ADMINISTRADOR;
+XIII – despesas com fechamento de câmbio, vinculadas às operações da carteira de ativos;
+XIV – no caso de classe fechada, se for o caso, as despesas inerentes à: a) distribuição primária de cotas;
+e b) admissão das cotas à negociação em mercado organizado;
+XV – royalties devidos pelo licenciamento de índices de referência, desde que cobrados de acordo com
+contrato estabelecido entre o administrador e a instituição que detém os direitos sobre o índice;
+XVI – despesas devidas com: a) sistema Galgo; b) RTM e; c) taxas e despesas advindas da ANBIMA;
+XVII – taxas de administração e de gestão;
+XVIII – montantes devidos a fundos investidores na hipótese de acordo de remuneração com base na
+taxa de administração, performance ou gestão, observado o disposto na Resolução CVM 175;
+XIX – taxa máxima de distribuição;
+XX – despesas relacionadas ao serviço de formação de mercado; e
+XXI – remuneração dos membros do comitê de investimento, constituído com o objetivo de fiscalizar
+ou supervisionar as atividades exercidas pelo Administrador e/ou pelo Gestor, caso aplicável.
+3.1.1. Uma vez que o Fundo é constituído com classe única de Cotas, todos os encargos e contingências
+do Fundo serão debitados do patrimônio da Classe.
+3.1.2. O Gestor não utilizará metodologia específica para rateio de ordens em relação ao Fundo,
+devendo todas as operações serem emitidas em nome do Fundo.
+4. Assembleia Geral de Cotistas
+4.1. Compete privativamente à assembleia de cotistas deliberar sobre as seguintes matérias, conforme o
+caso:
+I – as demonstrações contábeis do FUNDO e de suas Classes de Cotas;
+II – a substituição do ADMINISTRADOR e/ou do GESTOR;
+III – na Classe de Cotas fechada, a emissão de novas cotas;
+IV – a fusão, a incorporação, a cisão, total ou parcial, a transformação ou a liquidação do FUNDO ou
+de suas Classe de Cotas;
+V – a alteração deste Regulamento, incluindo seus anexos e apêndices, ressalvado o disposto na
+Resolução CVM 175;
+VI – o plano de resolução de patrimônio líquido negativo, nos termos da Resolução CVM 175; e
+VII – o pedido de declaração judicial de insolvência das Classe de Cotas, se houver.
+10/29
+
+[PAGINA 11]
+4.1.1. Matérias comuns a todas as Classes de Cotas do FUNDO serão deliberadas na Assembleia Geral
+de Cotistas do FUNDO, ao passo que matérias de interesse apenas de determinada Classe de Cotas deve
+ser objeto de deliberação em Assembleia Geral de Cotistas da respectiva Classe de Cotas.
+4.2. A assembleia que vier a deliberar sobre as demonstrações contábeis do FUNDO somente pode ser
+realizada, no mínimo, 15 (quinze) dias após estarem disponíveis aos Cotistas as demonstrações contábeis
+relativas ao exercício encerrado, contendo o relatório do auditor independente.
+4.3. As demonstrações contábeis do FUNDO e de suas Classes de Cotas cujo relatório de auditoria não
+contiver opinião modificada podem ser consideradas automaticamente aprovadas caso a assembleia de
+cotistas não seja instalada em virtude de não comparecimento dos cotistas.
+4.3.1. Nos termos da Resolução CVM 175, o FUNDO e suas Classes de Cotas terão escrituração contábil
+próprias, devendo as suas contas e demonstrações contábeis serem segregadas entre si, assim como
+segregadas das demonstrações contábeis dos prestadores de serviço essenciais.
+4.3.2. As demonstrações contábeis do FUNDO e de suas Classes de Cotas devem ser auditadas
+anualmente por auditor independente registrado na CVM, observadas as normas que disciplinam o
+exercício dessa atividade.
+4.3.3. Caso o FUNDO conte com diferentes Classes de Cotas, as suas demonstrações contábeis são
+compostas, no mínimo, por balanço patrimonial, demonstrativo de resultado de exercício e
+demonstrativo de fluxo de caixa, inexistindo obrigação de levantar demonstrações contábeis
+consolidadas.
+4.4. A convocação da assembleia geral de cotistas deve ser encaminhada a cada cotista do FUNDO e
+disponibilizada nas páginas do ADMINISTRADOR e GESTOR e dos distribuidores conta e ordem, se
+aplicável, na rede mundial de computadores.
+4.5. A convocação da assembleia de cotistas deve enumerar, expressamente, na ordem do dia, todas as
+matérias a serem deliberadas, bem como deve constar, obrigatoriamente, dia, hora e local em que será
+realizada a assembleia de cotistas, sem prejuízo da possibilidade de a assembleia ser parcial ou
+exclusivamente eletrônica.
+4.6. Caso seja admitida a participação do cotista por meio de sistema eletrônico, a convocação deve
+conter, no mínimo, informações detalhando as regras e os procedimentos para viabilizar a participação e
+votação a distância, ou, deve conter a indicação dos endereços na rede mundial de computadores onde a
+informação completa deve estar disponível a todos os investidores.
+4.7. A assembleia geral de cotistas pode ser realizada:
+I – de modo exclusivamente eletrônico, caso os cotistas somente possam participar e votar por meio de
+comunicação escrita ou sistema eletrônico; ou
+II – de modo parcialmente eletrônico, caso os cotistas possam participar e votar tanto presencialmente
+quanto a distância por meio de comunicação escrita ou sistema eletrônico
+11/29
+
+[PAGINA 12]
+4.8. Os cotistas também poderão votar por meio de comunicação escrita ou eletrônica, desde que (i)
+referida possibilidade conste expressamente da convocação da respectiva assembleia, e (ii) a manifestação
+de voto enviada pelo cotistas seja recebida pelo ADMINISTRADOR antes do início da assembleia.
+4.9. A convocação da assembleia de cotistas deve ser feita com 10 (dez) dias de antecedência, no mínimo,
+da data de sua realização, sem prejuízo de regras específicas, dispostas na Resolução CVM 175.
+4.10. Independente das formalidades previstas nesta cláusula e na regulamentação em vigor, a presença
+da totalidade dos cotistas do FUNDO na assembleia geral de cotistas do FUNDO supre a falta de
+convocação;
+4.11. As deliberações da assembleia geral de cotistas do FUNDO e de suas Classes de Cotas podem ser
+adotadas por meio do processo de consulta formal enviada pelo ADMINISTRADOR a cada cotista, o
+qual deverá responder ao ADMINISTRADOR por escrito no prazo de 10 (dez) dias contado da consulta
+por meio eletrônico, ou de 15 (quinze) dias, sem necessidade de reunião dos Cotistas.
+4.12. O ADMINISTRADOR, o custodiante, caso haja, e o GESTOR, assim como o cotista ou grupo de
+cotistas que detenha, no mínimo, 5% (cinco por cento) do total de cotas emitidas do FUNDO, podem
+convocar, a qualquer tempo, assembleia de cotistas para deliberar sobre ordem do dia de interesse do
+FUNDO e/ou de suas Classes de Cotas.
+4.13. A assembleia de cotistas se instala com a presença de qualquer número de cotistas.
+4.14. As deliberações da assembleia geral de cotistas do FUNDO serão tomadas por maioria de votos
+dos presentes, observada a existência de quórum qualificado para determinadas matérias, dispostas na
+Resolução CVM 175 ou neste Regulamento e seus anexos e apêndices, se houver.
+4.15. Não podem votar nas assembleias de cotistas: (i) o prestador de serviço, essencial ou não; (ii) os
+sócios, diretores e empregados do prestador de serviço; (iii) partes relacionadas ao prestador de serviço,
+seus sócios, diretores e empregados; (iv) o cotista que tenha interesse conflitante com o FUNDO, Classe
+de Cotas ou subclasse no que se refere à matéria em votação; e (v) o cotista, na hipótese de deliberação
+relativa a laudos de avaliação de bens de sua propriedade.
+4.15.1. A vedação acima não se aplicada quando: (i) os únicos cotistas forem, no momento de seu ingresso
+no FUNDO, nas Classes de Cotas ou subclasse, conforme o caso, as pessoas mencionadas nos incisos
+(i) a (v) acima; (ii) houver aquiescência expressa da maioria dos demais cotistas do FUNDO, da mesma
+Classe de Cotas ou subclasse, conforme o caso, que pode ser manifestada na própria assembleia ou
+constar de permissão previamente concedida pelo cotista, seja específica ou genérica, e arquivada pelo
+ADMINISTRADOR; ou (iii) a Classe de Cotas for destinada exclusivamente a Investidores Profissionais.
+4.16. O resumo das deliberações deverá ser enviado a cada cotista no prazo de até 30 (trinta) dias após a
+data de realização da Assembleia, podendo tal resumo ser disponibilizado por meio do extrato de conta.
+5. Canais de Atendimento do ADMINISTRADOR e do GESTOR aos Cotistas
+12/29
+
+[PAGINA 13]
+CANAIS DE ATENDIMENTO DO ADMINISTRADOR
+SAC – Serviço de Atendimento ao Consumidor do ADMINISTRADOR
+Atendimento: 24h por dia, todos os dias
+0800 7750500
+pci@bancodaycoval.com.br
+Ouvidoria
+Se não ficar satisfeito com a solução apresentada, ligue para:
+De 2ª a 6ª feira, das 9h às 18h, exceto feriados.
+0800 7770900
+Endereço de correspondência:
+Avenida Paulista, 1793, 2º andar, CEP 01311-200 São Paulo
+CANAIS DE ATENDIMENTO DO GESTOR
+Setor: Relação com investidores
+Telefone: (11) 5206-2537
+Horário de Atendimento: 9:00 às 18:00
+Endereço de correspondência: Avenida Presidente Juscelino Kubitschek, 1830, Torre 2, Conj.32
+E-mail: ri@valorainvest.com.br
+6. Disposições Gerais
+6.1. O ADMINISTRADOR e o GESTOR poderão gravar toda e qualquer ligação telefônica mantida
+com os cotistas, bem como, utilizar referidas gravações para efeito de prova, em juízo ou fora dele, das
+ordens transmitidas e das demais informações nelas contidas.
+6.2. Fica eleito o foro da Comarca da Capital do Estado de São Paulo, com expressa renúncia de qualquer
+outro, por mais privilegiado que possa ser, para dirimir quaisquer questões relativas a este Regulamento.
+6.3. Todos os termos e expressões iniciados em letra maiúscula, no singular ou plural, utilizados neste
+Regulamento e nele não definidos terão o mesmo significado que lhes é atribuído na legislação vigente.
+6.4. Em caso haja conflito de disposições constantes neste Regulamento (parte geral) e nos anexos (parte
+especial), prevalecem as disposições dos anexos.
+6.5. A tributação aplicável as Classes de Cotas do Fundo serão disciplinadas e divulgadas conforme
+legislação vigente aplicável.
+13/29
+
+[PAGINA 14]
+ANEXO AO REGULAMENTO DO VCFIM FUNDO DE INVESTIMENTO
+FINANCEIRO
+DENOMINAÇÃO DA CLASSE: VCFIM CLASSE ÚNICA MULTIMERCADO CRÉDITO
+PRIVADO RESPONSABILIDADE LIMITADA
+Vigente em 11/06/2024
+14/29
+
+[PAGINA 15]
+SUMÁRIO DA CLASSE
+Capítulo 1 – Principais características da Classe ..............................................................................................16
+Capítulo 2 – Público Alvo ....................................................................................................................................16
+Capítulo 3 - Objetivo e Política de Investimento .............................................................................................16
+Capítulo 4 - Condições para Emissão, Aplicação Resgate de cotas ..............................................................26
+Capítulo 5 – Remuneração ...................................................................................................................................29
+Capítulo 6 - Da Distribuição dos Resultados da Classe ..................................................................................31
+Capítulo 7 – Comunicação entre os cotistas e o ADMINISTRADOR ........................................................31
+Capítulo 8 - Eventos que o ADMINISTRADOR deve verificar se o Patrimônio Líquido da Classe de
+Cotas está negativo ................................................................................................................................................32
+Capítulo 9 - Procedimentos Aplicáveis à Liquidação da Classe .....................................................................32
+15/29
+
+[PAGINA 16]
+1. Principais características da Classe:
+1.1. A VCFIM CLASSE ÚNICAMULTIMERCADO CRÉDITO
+PRIVADORESPONSABILIDADE LIMITADA (“Classe”) será regida pelo presente documento
+(“Anexo”), parte integrante e complementar ao Regulamento do FUNDO e pelas disposições legais e
+regulamentares que lhe forem aplicáveis, em especial pela Resolução CVM 175, contando com as
+seguintes características:
+1.2. Responsabilidade dos Cotistas: Limitada ao valor subscrito
+1.3. Regime da Classe de Cotas: Aberta
+1.4. Prazo de duração: Indeterminado
+1.5. Tipo da Classe de Cotas: Multimercado
+2. Público-alvo:
+2.1. Nos termos da regulamentação da CVM, especialmente da Resolução CVM n.º 30, de 11 de maio de
+2021, conforme alterada (“Resolução CVM 30”) esta Classe de Cotas é destinada a Investidores
+Profissionais, doravante designados Cotistas, que estejam de acordo com as características desta Classe
+de Cotas conforme descrito neste anexo.
+3. Objetivo e Política de Investimento
+3.1. Esta Classe de Cotas tem como objetivo de investimento buscar proporcionar a valorização de suas
+cotas, no longo prazo, preponderantemente, por meio de aplicações de seus recursos em ativos
+financeiros e/ou modalidades operacionais disponíveis nos mercados financeiro e de capitais em geral,
+sem o compromisso de concentração, mesmo que indiretamente, em nenhum mercado, ativo ou fator
+de risco específico.
+3.1.1. O objetivo desta Classe de Cotas, previsto neste anexo, não se caracteriza como uma promessa,
+garantia ou sugestão de rentabilidade, consistindo apenas em um objetivo a ser perseguido por esta Classe
+de Cotas.
+3.1.2. A rentabilidade e resultados obtidos por esta Classe de Cotas no passado não representam garantia
+de rentabilidade e resultados no futuro.
+3.2. Política de Investimento: Esta Classe de Cotas poderá investir nos ativos listados abaixo, conforme
+os respectivos limites:
+LIMITES POR MODALIDADE DE
+MÍNIMO MÁXIMO CONJUNTO
+ATIVO FINANCEIRO
+16/29
+
+[PAGINA 17]
+Cotas de Fundos de Investimentos e Cotas
+de Fundos de Investimento em Cotas de
+Fundos de Investimento, destinados
+exclusivamente a Investidores em geral
+Certificado de Recebíveis Imobiliários –
+CRI e Certificado de Recebíveis do
+I. Agronegócio - CRA 0% 100% 100%
+Ativos financeiros de emissão ou
+coobrigação de Instituição Financeira
+autorizada pelo Banco Central do Brasil,
+exceto ações.
+Títulos públicos federais e operações
+compromissadas lastreadas nestes títulos.
+ADMINISTRADOR, GESTOR E LIGADAS MÁXIMO CONJUNTO
+Ativos financeiros de emissão do ADMINISTRADOR e/ou de
+50%
+empresas ligadas 50%
+Ativos financeiros de emissão do GESTOR e/ou de empresas ligadas 50%
+Cotas de Fundos de Investimento administrados pelo
+100%
+ADMINISTRADOR e/ou de empresas ligadas
+100%
+Cotas de Fundos de Investimento administrados pelo GESTOR e/ou
+100%
+de empresas ligadas
+Ações de emissão do ADMINISTRADOR VEDADO
+INVESTIMENTO EM ATIVOS FINANCEIROS
+MÍNIMO MÁXIMO
+NEGOCIADOS NO EXTERIOR
+Ativos financeiros negociados no exterior admitidos à negociação em
+bolsas de valores, de mercadorias e futuros, ou registrados em sistema
+de registro, custódia ou de liquidação financeira devidamente
+autorizados em seus países de origem e supervisionados por
+autoridade local reconhecida ou ter sua existência diligentemente
+VEDADO
+verificada pelo ADMINISTRADOR ou pelo CUSTODIANTE do
+FUNDO, conforme definido na regulamentação em vigor, BDR
+Nível I, Fundo de ações BDR Nível I e cotas de fundos de
+investimento ou veículos de investimento no exterior, observado o
+disposto neste Regulamento
+CRÉDITO PRIVADO MÍNIMO MÁXIMO
+Total de aplicações em ativos ou modalidades operacionais de
+responsabilidade de pessoas jurídicas de direito privado, (exceto
+ações, bônus ou recibos de subscrição e certificados de depósito de 0% 100%
+ações, cotas de Fundos de índice, Brazilian Depositary Receipts ou
+emissores públicos outros que não a União Federal)
+POLÍTICA DE UTILIZAÇÃO DE
+SIM/NÃO MÍNIMO MÁXIMO
+INSTRUMENTOS DERIVATIVOS (% do PL)
+Utiliza derivativos somente para proteção?
+17/29
+
+[PAGINA 18]
+VEDADO
+Operações de venda de opções a descoberto.
+Empréstimos de Ativos na modalidade Tomadora. VEDADO
+Empréstimos de Ativos na modalidade Doadora
+Posicionamento e/ou Alavancagem
+Os fundos investidos podem adotar estratégias com
+instrumentos derivativos, desta forma, o FUNDO,
+indiretamente, está exposto aos riscos inerentes a tais
+VEDADO
+estratégias quando adotadas pelos fundos investidos
+LIMITES POR EMISSOR MÍNIMO MÁXIMO
+I. instituição financeira autorizada a funcionar pelo Banco
+0% 100%
+Central do Brasil ("BACEN")
+II. companhia aberta e, no caso das aplicações em BDR-Ações,
+quando o emissor for companhia aberta ou assemelhada, nos 0% 100%
+termos de norma específica
+III. sociedade de propósito específico que seja subsidiária
+0% 100%
+integral de companhia securitizadora registrada na categoria S2
+IV. pessoa natural ou pessoa jurídica de direito privado que não
+seja companhia aberta ou instituição financeira autorizada a
+0% 100%
+funcionar pelo BACEN, que não relacionadas nos itens (i) e (ii)
+acima.
+V. União Federal 0% 100%
+VI – Fundo de Investimento 0% 100%
+VEDAÇÕES
+Ações de emissão do GESTOR e de companhias integrantes de seu grupo econômico, exceto no caso
+de a política de investimento consistir em buscar reproduzir o índice de mercado do qual as referidas
+ações façam parte, hipótese em que podem ser adquiridas na mesma proporção de sua participação
+no respectivo índice.
+Ações de emissão do ADMINISTRADOR
+18/29
+
+[PAGINA 19]
+Aplicação em cotas de classes que invistam no FUNDO.
+Aplicação de recursos de uma Classe em cotas de outra Classe do mesmo fundo.
+3.2.1. Esta Classe de Cotas não está sujeita a observância dos limites de concentração por emissor
+dispostos no anexo I da Resolução CVM 175.
+3.2.2. Todo ativo financeiro integrante da carteira desta Classe de Cotas deve ser identificado por um
+código ISIN
+- Internacional Securities Identification Number.
+3.2.3. Os ativos financeiros negociados no mercado brasileiro devem ser registrados em sistema de
+registro ou objeto de depósito central, em ambos os casos junto a instituições devidamente autorizadas
+pelo BACEN ou pela CVM para desempenhar as referidas atividades, nas suas respectivas áreas de
+competência, ou, ainda, nos casos expressamente aprovados pela CVM, salvo para o investimento, por
+esta Classe de Cotas em Classes de Cotas abertas ou fechadas não admitidas à negociação em mercado
+organizado.
+3.2.4. O GESTOR deve assegurar-se de que, na consolidação das aplicações da Classe de Cotas com as
+das classes investidas, os limites acima não são excedidos, exceto com relação as aplicações em Classes
+de Cotas geridas por terceiros não ligados ao gestor desta Classe de Cotas, ETFs ou em fundos e classes
+que não sejam categorizadas como Fundos de Investimento Financeiros. Para que esta dispensa seja
+observada, a Política de Investimento da Classe deve vedar a aplicação em Fundos de Investimentos
+destinados à Investidores Profissionais.
+3.2.5. Caso a Composição da Carteira indicada neste Regulamento permita investir em ativos financeiros
+negociados no Exterior, os seguintes requisitos operacionais determinados pelo ADMINISTRADOR
+deverão ser observados em relação a tais ativos, sem prejuízo de outros estabelecidos na regulamentação
+em vigor:
+I. Sejam registrados em sistema de registro, objeto de escrituração de ativos, objeto de custódia ou
+objeto de depósito central, em todos os casos, por instituições devidamente autorizados em seus
+países de origem e supervisionados por autoridade local reconhecida; ou
+II. cuja existência tenha sido diligentemente verificada pelo custodiante da Classe de Cotas,
+conforme definido neste Regulamento, e desde que tais ativos sejam escriturados ou custodiados,
+em ambos os casos, por entidade devidamente autorizada para o exercício desta atividade por
+autoridade que seja supervisionada por autoridade local reconhecida.
+3.2.6. Para fins do disposto no item acima considera-se reconhecida a autoridade com a qual a CVM
+tenha celebrado acordo de cooperação mútua que permita o intercâmbio de informações sobre operações
+cursadas nos mercados por ela supervisionados, ou que seja signatária do memorando multilateral de
+entendimentos da Organização Internacional das Comissões de Valores – OICV/IOSCO.
+19/29
+
+[PAGINA 20]
+3.2.7. Os ativos financeiros negociados em países signatários do Tratado de Assunção equiparam-se aos
+ativos financeiros negociados no mercado nacional.
+3.2.8. Os fundos ou veículos de investimento no exterior não compreendem os ETF-Internacional, assim
+entendidos os fundos de investimento em índice de mercado admitidos à negociação em mercado
+organizado de valores mobiliários no exterior, que são uma modalidade de ativo à parte.
+3.2.9. As aplicações em ativos financeiros no exterior não são cumulativamente consideradas no cálculo
+dos correspondentes limites de concentração por emissor e por modalidade de ativo financeiro aplicáveis
+aos ativos domésticos.
+3.2.10. Nas operações envolvendo instrumentos derivativos, o FUNDO deverá se submeter aos limites
+por emissor e por modalidade de ativo financeiro constantes da regulamentação vigente e neste
+Regulamento, considerando que o valor das posições do FUNDO em contratos derivativos será
+considerado no cálculo dos limites estabelecidos em relação aos respectivos ativos subjacentes, quando
+for o caso.
+3.2.11. O ADMINISTRADOR, o GESTOR e qualquer empresa pertencente ao mesmo grupo
+econômico, bem como, diretores, gerentes e funcionários dessas empresas poderão ter posições em,
+subscrever ou operar com ativos financeiros que integrem ou venham a integrar a carteira da Classe.
+3.3. Fatores de Risco que esta Classe de Cotas está sujeita: Além de outros riscos específicos, esta
+Classe de Cotas estará exposta aos riscos inerentes (i) aos ativos financeiros que compõem as carteiras
+de investimento da classe; e (ii) aos mercados nos quais tais ativos financeiros são negociados.
+3.3.1. Ainda que o GESTOR mantenha sistema de gerenciamento de riscos, não há garantia de completa
+eliminação de possibilidade de perdas patrimoniais para o FUNDO e/ou para a Classe de Cotas e para
+o Cotista.
+3.3.2. A Classe de Cotas poderá estar exposta a significativa concentração em ativos de 1 (um) único
+emissor, estando sujeito aos riscos daí decorrentes.
+3.3.3. Dentre os Riscos Específicos desta Classe de Cotas, podem ser destacados:
+(i) Risco de Investimento em Renda Variável: o mercado de bolsa de valores é considerado um
+mercado de alto risco devido às grandes variações de rendimentos a que está sujeito. Adicionalmente, os
+investimentos em ações estão sujeitos a riscos de perda de parte do capital investido em razão de
+degeneração da situação econômico-financeira da empresa emissora das ações;
+(ii) Risco de Crédito: Consiste no risco de os emissores dos ativos financeiros e/ou das contrapartes
+das transações da Classe de Cotas e/ou das Classes de Cotas Investidas não cumprirem suas obrigações
+de pagamento (principal e juros) e/ou de liquidação das operações contratadas. Ocorrendo tais hipóteses,
+o patrimônio líquido da Classe de Cotas poderá ser afetado negativamente.
+20/29
+
+[PAGINA 21]
+(iii) Risco de Mercado: Os valores dos ativos financeiros e derivativos integrantes da carteira da
+Classe de Cotas e/ou das Classes de Cotas Investidas são suscetíveis às oscilações decorrentes das
+flutuações de preços e cotações de mercado, bem como das taxas de juros e dos resultados de seus
+emissores. Nos casos em que houver queda do valor destes ativos, o patrimônio líquido da Classe de
+Cotas poderá ser afetado negativamente.
+(iv) Risco de Concentração: A concentração de investimentos da Classe de Cotas e/ou das Classes
+de Cotas Investidas em um mesmo ativo financeiro pode potencializar a exposição da carteira aos riscos
+aqui mencionados. De acordo com a política de investimento, a Classe de Cotas pode estar, ainda, exposto
+a significativa concentração em ativos financeiros de poucos ou de um mesmo emissor, com os riscos
+daí decorrentes.
+(v) Risco de liquidez: Caracteriza-se pela possibilidade de redução ou mesmo inexistência de
+demanda pelos ativos financeiros integrantes da carteira carteira da Classe de Cotas e/ou das Classes de
+Cotas Investidas, nos respectivos mercados em que são negociados. Em virtude de tais riscos, o
+GESTOR poderá encontrar dificuldades para liquidar posições ou negociar tais ativos financeiros no
+tempo e pelo preço desejados, podendo, inclusive, ser obrigado a aceitar descontos nos preços de forma
+a viabilizar a negociação e, em casos excepcionais de iliquidez, efetuar resgates de cotas, total ou
+parcialmente, fora dos prazos estabelecidos neste anexo, inclusive em virtude de atraso no pagamento de
+resgate de cotas e/ou divulgação de valores de cotas pelas Classes de Cotas Investidas.
+(vi) Risco de Perdas Patrimoniais: As Classes Investidas utilizam estratégias que podem resultar
+em significativas perdas patrimoniais para seus Cotistas, inclusive com derivativos caso a Composição da
+Carteira indicada neste Regulamento permita.
+(vii) Risco Decorrente da Precificação dos Ativos Financeiros: A precificação dos ativos
+financeiros integrantes da carteira da Classe de Cotas e/ou das Classes de Cotas investidas é realizada de
+acordo com os critérios e procedimentos estabelecidos na regulamentação em vigor. Referidos critérios,
+tais como os de marcação a mercado, poderão ocasionar variações nos valores dos ativos financeiros
+integrantes da carteira da Classe de Cotas e/ou das Classes de Cotas investidas, resultando em aumento
+ou redução no valor das cotas da Classe de Cotas.
+(viii) Risco de Concentração em Créditos Privados: Caso a Composição da Carteira indicada neste
+anexo permita realizar aplicações, diretamente ou por meio das Classes de Cotas investidas, em ativos
+financeiros ou modalidades operacionais de responsabilidade de pessoas físicas ou jurídicas de direito
+privado e/ou títulos públicos que não da União, observado o limite máximo previsto em sua política de
+investimento, a Classe de Cotas está sujeito a risco de perda substancial de seu patrimônio líquido em
+caso de eventos que acarretem o não pagamento dos ativos financeiros integrantes da carteira da Classe
+de Cotas e/ou das Classes de Cotas Investidas, inclusive por força de intervenção, liquidação, regime de
+administração temporária, falência, recuperação judicial ou extrajudicial dos emissores responsáveis pelos
+ativos financeiros da Classe de Cotas e/ou das Classes de Cotas Investidas.
+(ix) Risco Regulatório: as eventuais alterações nas normas ou leis aplicáveis ao FUNDO e suas
+Classes de Cotas, incluindo, mas não se limitando àquelas referentes a tributos, podem causar um efeito
+adverso relevante no preço dos ativos e/ou na performance das posições financeiras adquiridas pelas
+21/29
+
+[PAGINA 22]
+Classes de Cotas. Da mesma forma, caso tais normas ou leis aplicáveis ao FUNDO e suas Classes de
+Cotas venham a sofrer qualquer alteração, os investimentos nas respectivas Classes de Cotas poderão
+acarretar eventual desenquadramento dos Cotistas aos eventuais limites aplicáveis a eles, sem qualquer
+responsabilidade do ADMINISTRADOR;
+(x) Risco Decorrente da Não Obtenção do Tratamento Tributário Perseguido pela Classe de
+Cotas: a Classe de Cotas busca manter a carteira enquadrada como de longo prazo para fins da legislação
+tributária em vigor. Nesse caso, o Imposto de Renda na Fonte incidirá semestralmente ("come-cotas
+semestral"), no último dia útil de maio e novembro de cada ano, à alíquota de 15% (quinze por cento)
+sobre os rendimentos produzidos no período. Os rendimentos decorrentes de resgates serão tributados
+na fonte pelo imposto de renda, em função do prazo do investimento às alíquotas: (i) 22,5% (vinte dois
+e meio por cento), em aplicações com prazo de até 180 (cento e oitenta) dias; e (ii) 20% (vinte por cento),
+em aplicações com prazo de 180 (cento e oitenta e um) dias até 360 (trezentos e sessenta) dias; (iii) 17,5%
+(dezessete inteiros e cinco décimos por cento), em aplicações com prazo de 361 (trezentos e sessenta e
+um) dias até 720 (setecentos e vinte) dias; e 15% (quinze por cento), em aplicações com prazo acima de
+720 (setecentos e vinte) dias. Ainda que a Classe busque manter a carteira enquadrada como de longo
+prazo para fins da legislação tributária em vigor, não há compromisso nem garantia de que esta Classe de
+Cotas receberá o tratamento tributário aplicável para fundos de longo prazo, o que poderá sujeitar seus
+Cotistas à tributação aplicável a um fundo de investimento enquadrado como de curto prazo para fins
+fiscais. Nesse caso, o Imposto de Renda na Fonte incidirá semestralmente ("come-cotas semestral"), no
+último dia útil de maio e novembro de cada ano, à alíquota de 20% (vinte por cento) sobre os rendimentos
+produzidos no período. No resgate, os rendimentos serão tributados pelo IRF, em função do prazo do
+investimento, às alíquotas de: (i) 22,5% (vinte dois e meio por cento), em aplicações com prazo de até
+180 (cento e oitenta) dias; e (ii) 20% (vinte por cento), em aplicações com prazo acima de 180 (cento e
+oitenta). Ocorrendo incidência do IRF semestral ("come-cotas semestral"), na ocasião do resgate será
+aplicada alíquota complementar aplicável;
+(xi) Risco de Mercado Externo: Caso a Composição da Carteira indicada neste anexo permita, e a
+Classe de Cotas ou as Classe de Cotas investidas realizem investimentos em ativos financeiros negociados
+no exterior, consequentemente a carteira da Classe de Cotas poderá ter sua performance afetada por
+requisitos legais ou regulatórios, por exigências tributárias relativas a todos os países nos quais ele invista
+ou, ainda, pela variação do Real em relação a outras moedas. Os investimentos estarão expostos a
+alterações nas condições política, econômica ou social nos países onde investe, o que pode afetar
+negativamente o valor de seus ativos financeiros. Podem ocorrer atrasos na transferência de juros,
+dividendos, ganhos de capital ou principal, entre países onde as Classes de Cotas Investidas invistam e o
+Brasil, o que pode interferir na liquidez e no desempenho da Classe de Cotas investida.
+(xii) Risco da desconsideração da responsabilidade limitada pelo Poder Judiciário: A legislação
+vigente trouxe para a indústria de fundos de investimentos a possibilidade de existência de Classes de
+Cotas com responsabilidade limitada ao valor das cotas. Como se trata de um instituto novo para a
+indústria de fundos, caso haja alguma disputa judicial, não há como garantir que a responsabilidade
+limitada do cotista será respeitada.
+22/29
+
+[PAGINA 23]
+(xiii) Limitação da responsabilização dos prestadores de serviços do FUNDO e de suas Classes
+de Cotas: A legislação vigente trouxe para a indústria de fundos de investimento a responsabilização
+individual dos prestadores de serviços do FUNDO e de suas Classes de Cotas. Sendo assim, os
+prestadores de serviços do FUNDO e de suas Classes de Cotas não são solidários entre si. Eles
+respondem individualmente por seus atos e omissões, de acordo com suas respectivas esferas de
+competência, dispostas no Regulamento, na legislação vigente e nos contratos de prestação de serviços
+celebrados entre as partes. Desta forma, para fins de reparação civil, a responsabilidade que recai sobre
+os prestadores de serviços do FUNDO e suas Classes de Cotas restringe-se aos seus atos e omissões
+relativos aos serviços prestados, nos termos do Regulamento, da legislação vigente e nos contratos de
+prestação de serviços, de modo que não há responsabilidade solidária de tais prestadores de serviços
+perante o FUNDO.
+3.3.4. Os riscos acima mencionados poderão afetar o patrimônio da Classe de Cotas, sendo que o
+ADMINISTRADOR e o GESTOR não poderão, em hipótese alguma, ser responsabilizados por
+qualquer resultado negativo na rentabilidade da Classe de Cotas e do FUNDO, depreciação dos ativos
+financeiros integrantes da carteira ou por eventuais prejuízos em caso de liquidação da Classe de Cotas
+e/ou do FUNDO ou resgate de cotas, sendo os mesmos responsáveis tão somente por perdas ou
+prejuízos resultantes de comprovado erro ou má-fé de sua parte.
+3.3.5. As aplicações realizadas na Classe de Cotas não contam com a garantia do ADMINISTRADOR,
+do GESTOR, de qualquer empresa pertencente ao seu conglomerado financeiro, e tampouco de qualquer
+mecanismo de seguro ou do Fundo Garantidor de Créditos – FGC.
+4. Condições para Emissão, Aplicação Resgate de cotas
+4.1. As cotas são escriturais, nominativas e correspondem a frações do patrimônio das classes de cotas,
+conferindo direitos e obrigações aos Cotistas.
+4.2. As cotas da Classe de Cotas não podem ser objeto de cessão ou transferência, exceto nos casos
+expressamente previstos na regulamentação em vigor.
+4.3. A emissão e o pagamento de resgates de cotas da Classe de Cotas observarão as seguintes regras:
+4.4. Cálculo de Cota da Classe de Cotas: resultante da divisão do valor do patrimônio líquido da classe
+de cotas pelo número de cotas da mesma classe, apurados, ambos, no encerramento do dia, assim
+entendido, o horário de fechamento dos mercados em que o FUNDO atue.
+4.5. Cálculo de Cota das subclasses: Caso a Classe de Cotas tenha subclasses, o valor da cota de cada
+subclasse resulta da divisão do valor do patrimônio líquido atribuído à respectiva subclasse pelo número
+de cotas da mesma subclasse.
+4.6. Atualização do valor da cota: As cotas da Classe de Cotas são atualizadas a cada dia útil, com base
+nos critérios estabelecidos pela regulamentação em vigor.
+23/29
+
+[PAGINA 24]
+4.7. Cotização para Aplicação: Conversão em D+0, para os recursos disponibilizados ao
+ADMINISTRADOR até as 16 horas.
+Horário Máximo para solicitação de Resgates: 14 horas.
+Prazo de Conversão do Resgate: D+0 após solicitação
+Prazo para Pagamento do Resgate: D+1 após conversão
+Carência para resgate: Não há
+Tipo de Carência: Não há
+Prazo de carência: Não há
+Valor Mínimo de Aplicação Inicial: R$ 1.000,00 (um mil reais)
+Valor Mínimo de Movimentações Adicionais: R$ 1.000,00 (um mil reais)
+Saldo Mínimo de permanência: R$ 1.000,00 (um mil reais). Nos casos em que, com o atendimento da
+solicitação de resgate, a quantidade residual de cotas for inferior ao Saldo Mínimo de Permanência
+estabelecido pelo ADMINISTRADOR, a totalidade das cotas deve ser automaticamente resgatada.
+Valor mínimo de resgate: R$ 1.000,00 (um mil reais)
+4.8. A solicitação de aplicação e/ou o pedido de resgate deverão ser efetuados pelo Cotista dentro do
+horário estabelecido pelo ADMINISTRADOR, sob pena de serem considerados como efetuados no 1º
+(primeiro) dia útil subsequente.
+4.9. O GESTOR poderá suspender, a qualquer momento, novas aplicações na Classe de Cotas, sendo
+que tal suspensão poderá se aplicar apenas a novos investidores e cotistas atuais. Contudo, nos termos
+da regulamentação vigente, a exclusivo critério do GESTOR, é possível a suspensão de novas aplicações
+apenas para novos investidores.
+4.10. A suspensão do recebimento de novas aplicações em um dia não impede a reabertura posterior para
+aplicações.
+4.11. A aplicação, a amortização e o resgate de cotas da Classe de Cotas realizados em moeda corrente
+nacional, podem ser efetuadas em ordem de pagamento, débito e crédito em conta corrente, conta
+investimento, transferência eletrônica disponível (TED) ou por meio de sistemas de transferência de
+recursos autorizados pelo BACEN. Estas movimentações poderão ser realizadas por meio eletrônico,
+conforme indicado aos Cotistas pelo ADMINISTRADOR.
+4.12. A integralização e o resgate das cotas da Classe de Cotas, poderão ser realizadas em moeda corrente
+nacional ou em Ativos Financeiros. Se realizada com ativos financeiros, deverão observar as condições
+abaixo definidas:
+(a) na integralização de cotas, os ativos financeiros a serem utilizados devem:
+- estar livres de qualquer ônus e/ou gravame, podendo ser livremente negociados;
+- ter como titular e/ou comitente o próprio Cotista;
+- devem atender aos valores mínimos para aplicação estabelecidos no Anexo da respectiva classe;
+24/29
+
+[PAGINA 25]
+- estar devidamente custodiados e registrados em sistema de registro e liquidação financeira de
+ativos financeiros autorizados pelo BACEN ou em instituições autorizadas à prestação de serviços
+de custódia pela CVM;
+- ter sido realizado o recolhimento de eventual tributo devido, com a devida comprovação, caso
+aplicável;
+- ter entregue declaração assinada na forma de modelo divulgado pela Receita Federal do Brasil, se
+responsabilizando por eventual recolhimento de tributo, caso aplicável; e
+- estar de acordo com o objetivo e a política de investimento da Classe, especificamente em relação
+aos limites de concentração por emissor e enquadramento da carteira.
+(b) no resgate de cotas, os ativos financeiros a serem utilizados para pagamento aos Cotistas, devem:
+- estar livres de qualquer ônus e/ou gravame, podendo ser livremente negociados;
+- ter como titular e/ou comitente a própria Classe;
+- devem atender aos valores mínimos para resgate estabelecidos no Anexo da respectiva classe;
+e
+- estar devidamente custodiados e registrados em sistema de registro e liquidação financeira de
+ativos financeiros autorizados pelo BACEN ou em instituições autorizadas à prestação de serviços
+de custódia pela CVM.
+4.13. Todo e qualquer feriado de âmbito estadual ou municipal na praça em que o ADMINISTRADOR
+estiver sediado, bem como o dia em que não houver expediente bancário, em virtude de determinação
+de órgãos competentes, não será considerado dia útil, para fins de aplicação e resgate de cotas.
+4.14. No caso de fechamento dos mercados e em casos excepcionais de iliquidez dos ativos componentes
+da carteira, inclusive em decorrência de pedidos de resgates incompatíveis com a liquidez existente, ou
+que possam implicar alteração do tratamento tributário da Classe de Cotas ou do conjunto dos cotistas,
+em prejuízo destes últimos, o ADMINISTRADOR, o GESTOR ou ambos, de acordo com o disposto
+no Regulamento, podem declarar o fechamento da respectiva classe de cotas para a realização de resgates.
+4.14.1. Cabe ao GESTOR tomar as providências necessárias para que a liquidação física de ativos, quando
+permitidas pela legislação em vigor, não resulte no fechamento da Classe de Cotas para resgates.
+4.15. Todos os pedidos de resgate que estejam pendentes de conversão quando do fechamento para
+resgates devem ser cancelados.
+4.16. Caso a Classe de Cotas permaneça fechada para resgates por período superior a 5 (cinco) dias úteis,
+o ADMINISTRADOR deve convocar no prazo máximo de 1 (um) dia, para realização em até 15 (quinze)
+dias, assembleia de cotistas da classe afetada, para deliberar sobre as seguintes possibilidades, que podem
+ser adotadas de modo isolado ou conjuntamente:
+I – reabertura ou manutenção do fechamento para resgate;
+II – cisão do FUNDO ou da Classe de Cotas;
+III – liquidação da Classe de Cotas;
+IV – desde que de comum acordo com os cotistas que terão as cotas resgatadas, manifestada na
+assembleia ou fora dela, resgate de cotas em ativos da classe; e
+25/29
+
+[PAGINA 26]
+V – no caso do FUNDO possuir apenas uma única classe, pode ser deliberada a substituição do
+ADMINISTRADOR, do GESTOR ou de ambos.
+4.17. A referida classe deve permanecer fechada para aplicações enquanto perdurar o período de
+suspensão de resgates. Ademais, o fechamento para resgate deve ser imediatamente comunicado à CVM
+pelo GESTOR.
+4.18. O ADMINISTRADOR deve proceder à imediata divulgação de fato relevante, tanto por ocasião
+do fechamento, quanto da reabertura da classe.
+5. Remuneração dos Prestadores de Serviços
+5.1. Pela prestação dos serviços de administração fiduciária, que incluem os serviços de administração
+fiduciária, tesouraria, controle e processamento dos ativos financeiros, e a escrituração da emissão e do
+resgate de cotas será devida pelo FUNDO uma Taxa de Administração equivalente a:
+Taxa de Administração: 0,04% a.a. (quatro centésimos por cento ao ano), OU observado o Mínimo
+Mensal.
+Base de Cálculo: valor diário do patrimônio líquido do FUNDO, na base “1/252” (um sobre duzentos
+e cinquenta e dois avos) daquela percentagem.
+Provisionamento: diário
+Base de Cálculo Patrimônio Líquido: D-1
+Data de Pagamento: até o 5º (quinto) dia útil do mês subsequente
+Mínimo Mensal: R$ 1.700,00 (um mil e setecentos reais)
+Índice de Correção: IGP-M
+Periodicidade de Correção: Anualmente, a partir da data da primeira integralização no FUNDO.
+Taxa de Administração Máxima: Não há.
+5.2. Pelos serviços de custódia, será devida pelo FUNDO ou por suas Classes de Cotas a seguinte
+taxa de custódia:
+Taxa de Máxima de Custódia: 0,03% a.a. (três centésimos por cento ao ano), observado o Mínimo
+Mensal.
+Mínimo Mensal: R$ 1.300,00 (um mil e trezentos reais) ao mês
+Base de Cálculo: Patrimônio Líquido da Classe de Cotas
+Provisionamento: Diário
+Data de Pagamento: até o 5º (quinto) dia útil do mês subsequente
+Índice de Correção: IGP-M
+Periodicidade de Correção: Anualmente, a partir da data da primeira integralização na Classe.
+5.3. Pelos serviços de gestão, será devida pelo FUNDO a seguinte taxa de gestão:
+Taxa de Gestão: Não há.
+26/29
+
+[PAGINA 27]
+5.4. Esta Classe de Cotas não possui taxa de performance.
+5.5. É vedada a cobrança de taxa de performance quando o valor da cota da Classe de Cotas for inferior
+ao seu valor por ocasião da última cobrança efetuada.
+5.6. Não serão devidas pelos Cotistas taxas de ingresso e/ou de saída em razão, respectivamente, de
+aplicações de recursos na Classe de Cotas e quando do resgate de suas cotas.
+5.7. Pelos serviços de distribuição das cotas da Classe de Cotas, será devida pela respectiva Classe de
+Cotas a seguinte taxa máxima de distribuição:
+Taxa de Máxima de Distribuição: 0,04% (quatro centésimos por cento ao ano)
+Base de Cálculo: sobre o Patrimônio Líquido do FUNDO.
+Provisionamento: Diário.
+Data de Pagamento: 5° (quinto) dia útil do mês subsequente à prestação de serviços
+5.8. Os arranjos de remuneração dos prestadores de serviços do Fundo que prevejam o pagamento da
+remuneração (rebate) ao distribuidor, ao gestor do fundo alocador, nos termos das exceções contidas no
+art. 92 da Instrução CVM 555, bem como que autorize o distribuidor do Fundo a ser remunerado com
+base na taxa de Performance da Classe, celebrados até 30 de setembro de 2024, serão considerados válidos
+e vigentes, nos termos da Resolução CVM 555, mesmo que o Fundo já tenha sido adaptado à Resolução
+CVM 175. Tais acordos de remuneração deverão ser resilidos até 30 de junho de 2025.
+6. Da Distribuição dos Resultados do FUNDO
+6.1 Os resultados auferidos pela Classe de Cotas em razão de seus investimentos serão incorporados ao
+seu patrimônio, de forma que não há distribuição direta de tais resultados aos Cotistas da Classe de Cotas.
+7. Comunicação entre os cotistas e o ADMINISTRADOR
+7.1. As informações ou documentos para os quais este Regulamento, incluindo seus anexos e apêndices,
+ou a regulamentação em vigor exija a “encaminhamento”, “comunicação”, “acesso”, “envio”,
+“divulgação” ou “disponibilização” devem ser passíveis de acesso por meio eletrônico pelos cotistas.
+7.2. Admite-se, nas hipóteses em que este Regulamento, incluindo seus anexos e apêndices, ou a
+regulamentação em vigor exija a “ciência”, “atesto”, “manifestação” ou “concordância” dos Cotistas, que
+estes se deem por meio eletrônico, observados os procedimentos e sistemas utilizados pelo do
+ADMINISTRADOR.
+7.2.1. O ADMINISTRADOR utiliza sistemas contratados para o envio eletrônico dos comunicados aos
+cotistas. Na impossibilidade do envio por meio desse sistema, o ADMINISTRADOR envia os
+comunicados através do e-mail do cotista, cadastrado na base de dados do FUNDO e suas Classes de
+Cotas.
+27/29
+
+[PAGINA 28]
+7.2.2. Caso a distribuição das cotas da Classe de Cotas seja realizada por conta e ordem, o
+ADMINISTRADOR se utiliza dos mesmos meios para envio dos comunicados ao distribuidor por conta
+e ordem, para que este, conforme sua responsabilidade, envie aos cotistas por ele distribuídos.
+7.3. Caso o cotista não tenha comunicado ao ADMINISTRADOR a atualização de seu endereço físico
+ou eletrônico, o ADMINISTRADOR fica exonerado do dever de envio das informações e comunicações
+previstas na Resolução CVM 175 ou neste Regulamento, incluindo seus anexos e apêndices, a partir da
+primeira correspondência que houver sido devolvida por incorreção no endereço declarado.
+7.4. O ADMINISTRADOR deve preservar a correspondência devolvida ou seu registro eletrônico
+enquanto o cotista não efetuar o resgate ou amortização total de suas cotas.
+7.5. O correio eletrônico é admitido como forma de correspondência válida entre o ADMINISTRADOR
+e os Cotistas.
+7.6. O cotista que optar por continuar recebendo correspondências por meio físico deverá encaminhar
+solicitação expressa neste sentido ao ADMINISTRADOR, no endereço de sua sede, devendo o FUNDO
+ou suas Classes de Cotas arcar com os custos incorridos para o envio de tais correspondências por meio
+físico.
+7.7. Todos os termos e expressões iniciados em letra maiúscula, no singular ou plural, utilizados neste
+anexo e nele não definidos terão o mesmo significado que lhes é atribuído no Regulamento, neste anexo
+ou legislação vigente. Ademais, caso haja conflito de disposições constantes neste anexo e nos apêndices,
+caso haja, prevalecem as disposições dos apêndices.
+8. Eventos que o ADMINISTRADOR deve verificar se o Patrimônio Líquido da Classe de Cotas
+está negativo
+8.1. São considerados eventos de verificação do Patrimônio Líquido desta Classe de Cotas (“Eventos de
+Verificação”), dentre outros dispostos na legislação vigente:
+I – caso haja um impacto abrupto na cota da Classe de Cotas;
+II – caso haja a reavaliação dos ativos considerados ilíquidos pelo ADMINISTRADOR, integrantes da
+carteira da Classe de Cotas;
+III – caso a Classe de Cotas permaneça desenquadrada, no ativo por prazo superior a 20 (vinte) dias; e
+IV – qualquer pedido de declaração de insolvência da Classe de Cotas.
+8.2. Caso o ADMINISTRADOR, em razão dos Eventos de Verificação acima ou no curso de suas
+atividades, verifique que o patrimônio líquido da Classe de Cotas está negativo, deverá adotar os
+procedimentos descritos na Resolução CVM 175.
+9. Procedimentos Aplicáveis à Liquidação desta Classe de Cotas
+9.1. Proceder-se-á à liquidação da Classe de Cotas na ocorrência de qualquer das hipóteses abaixo
+(“Evento de Liquidação”):
+28/29
+
+[PAGINA 29]
+I - for deliberado em assembleia de cotistas a liquidação antecipada da Classe de Cotas fechada; e
+II - por determinação da CVM, em caso de descumprimento de disposição legal ou regulamentar.
+9.2. Na hipótese de liquidação da Classe de Cotas nos casos acima previstos, o ADMINISTRADOR
+deve promover a divisão de seu patrimônio entre os cotistas, na proporção de suas cotas, no prazo
+eventualmente definido na assembleia de cotistas, ou, no caso de determinação da CVM, no prazo
+estabelecido pela Autarquia.
+***************
+São Paulo, 11/06/2024.
+29/29
+

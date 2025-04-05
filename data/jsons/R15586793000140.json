@@ -1,0 +1,25 @@
+{
+  "regulamento": {
+    "pagina_inicio": 1,
+    "pagina_fim": 2,
+    "titulo_parte": "REGULAMENTO DO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS QW1 - RESPONSABILIDADE ILIMITADA CNPJ/MF Nº 15.586.793/0001- 40 - 1 -"
+  },
+  "anexos": [
+    {
+      "pagina_inicio": 3,
+      "pagina_fim": 27,
+      "titulo_parte": "ANEXO II ..................................................................................................................... 69"
+    },
+    {
+      "pagina_inicio": 28,
+      "pagina_fim": 68,
+      "titulo_parte": "ANEXO DESCRITIVO I"
+    },
+    {
+      "pagina_inicio": 69,
+      "pagina_fim": 69,
+      "titulo_parte": "ANEXO II – MINUTA DE SUPLEMENTO DAS COTAS DA CLASSE ÚNICA"
+    }
+  ],
+  "apendices": []
+}

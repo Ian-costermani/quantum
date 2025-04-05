@@ -1,0 +1,1471 @@
+[PAGINA 1]
+ANEXO I
+REGULAMENTO DO
+KATCH FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS NÃO PADRONIZADOS
+CNPJ/MF Nº 31.368.739/0001-84
+(“Fundo”)
+Vigência em
+11 01 de outubro junho de 20222023
+
+[PAGINA 2]
+REGULAMENTO DO
+KATCH FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS NÃO PADRONIZADOS
+CNPJ/MF Nº 31.368.739/0001-84
+O KATCH FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM
+DIREITOS CREDITÓRIOS NÃO PADRONIZADOS (“Fundo”), disciplinado pela Resolução do
+Conselho Monetário Nacional nº 2.907, de 29 de novembro de 2001, e pela Instrução nº 356, de
+17 de dezembro de 2001, conforme alterada (“Instrução CVM 356”), e pela Instrução nº 444, de
+08 de dezembro de 2006, conforme alterada (“Instrução CVM 444”), ambas publicadas pela
+Comissão de Valores Mobiliários (“CVM”), será regido pelo presente Regulamento e pelas demais
+disposições legais e regulamentares que lhe forem aplicáveis.
+Os termos definidos e as expressões adotadas com iniciais em letras maiúsculas no presente
+Regulamento, e em seus anexos, terão o significado a eles atribuídos no Anexo I deste
+Regulamento, aplicável tanto no singular quanto no plural.
+1. OBJETIVO
+1.1 O Fundo tem por objetivo proporcionar a valorização de suas Cotas, por meio do
+investimento na aquisição de cotas de Fundos de Investimento em Direitos Creditórios e Fundos
+de Investimentos em Direitos Creditórios Não Padronizados (isoladamente “FIDC” ou
+conjuntamente “FIDCs”), desde que em concordância com os critérios de composição e
+diversificação estabelecidos pela legislação vigente, inclusive neste Regulamento.
+1.2 Para fins do disposto no "Código ANBIMA de Regulação e Melhores Práticas para
+Atividade de Administração de Recursos de Terceiros " da Associação Brasileira das Entidades
+dos Mercados Financeiro e de Capitais - ANBIMA, o Fundo é classificado como "Fundo de
+Investimento em Direitos Creditórios", tipo "Outros", "Multicarteira Outros".
+2. FORMA DE CONSTITUIÇÃO
+2.1 O Fundo é constituído sob a forma de condomínio fechado, de modo que as Cotas
+somente serão resgatadas ao término dos seus respectivos prazos de duração ou quando da
+liquidação do Fundo, sendo permitida a amortização das Cotas, nos termos do presente
+Regulamento.
+3. PRAZO DE DURAÇÃO
+3.1 O Fundo terá duração por prazo indeterminado, sendo que este prazo poderá ser
+alterado a critério dos Cotistas reunidos em Assembleia Geral de Cotistas.
+4. PÚBLICO ALVO
+4.1 O Fundo é destinado exclusivamente a Investidores Profissionais, conforme
+definidos na regulamentação aplicável.
+2
+
+[PAGINA 3]
+4.2 Nos termos da Resolução CMN nº 4.695/18, este Fundo não está apto a receber
+investimentos por parte de Regimes Próprios de Previdência Social – RPPS, seja no mercado
+primário ou secundário.
+5. PRESTADORES DE SERVIÇOS DO FUNDO
+5.1 O Fundo é administrado pela MASTER S.A. CORRETORA DE CÂMBIO,
+TÍTULOS E VALORES MOBILIÁRIOS, com sede na Cidade do Rio de Janeiro, Estado do Rio
+de Janeiro, na Praia de Botafogo, nº 228, Sala 1702 – Botafogo - CEP 22250-906, inscrita no
+CNPJ/MF sob nº 33.886.862/0001-12, devidamente autorizada à prestação dos serviços de
+administração de carteira de títulos e valores mobiliários através do Ato Declaratório nº 1569, de
+11 de janeiro de 1991 (“Administradora”).
+5.2 Os serviços de custódia e controladoria do Fundo serão prestados pela MASTER
+S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS, com sede na Cidade
+do Rio de Janeiro, Estado do Rio de Janeiro, na Praia de Botafogo, nº 228, Sala 1702 – Botafogo
+- CEP 22250-906, inscrita no CNPJ/MF sob nº 33.886.862/0001-12, devidamente autorizada à
+prestação dos serviços de administração de carteira de títulos e valores mobiliários através do
+Ato Declaratório nº 1569, de 11 de janeiro de 1991, sem prejuízo de outras que sejam previstas
+na regulamentação aplicável (“Custodiante”).
+5.3 Os serviços de gestão da carteira do Fundo serão prestados pela HARBOUR
+CAPITAL ADMINISTRADORA DE CARTEIRAS DE VALORES MOBILIÁRIOS LTDA.,
+devidamente autorizado pela CVM, para o exercício profissional de administração de carteira de
+valores mobiliários, inscrita no CNPJ/MF sob o nº 36.040.900/0001-00, com sede na Avenida
+Carlos Gomes, nº 700, sala 914, Petrópolis – CEP 90480-000, Cidade de Porto Alegre, Estado do
+Rio Grande do Sul, (“Gestor” ou “Gestora”).
+5.4 Os serviços de Escrituração de Cotas do Fundo, será realizado pela PLANNER
+TRUSTEE DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., sociedade
+com sede na cidade de São Paulo, Estado de São Paulo, na Avenida Brigadeiro Faria Lima, 3.900,
+10º andar, Itaim Bibi, inscrita no CNPJ/MF sob o n.º 67.030.395/0001-46, devidamente
+autorizada e habilitada pela CVM.(“Escriturador”).
+5.4.1 O Escriturador foi contrato pelo Fundo, representado pelo Administrador para executar
+os serviços de escrituração que incluem, dentre outras obrigações, (1) a escrituração das
+Cotas, incluindo a abertura e manutenção das respectivas contas de depósito em nome
+dos Cotistas; (2) a manutenção de registros analíticos completos de todas as
+movimentações de titularidade ocorridas nas contas de depósito abertas em nome dos
+Cotistas; e (3) o fornecimento aos Cotistas, anualmente, de documento contendo
+informações sobre os rendimentos auferidos no ano civil e, com base nos dados relativos
+ao último dia do mês de dezembro, sobre o número de Cotas, sua propriedade e
+respectivo valor;
+3
+
+[PAGINA 4]
+6. OBRIGAÇÕES, VEDAÇÕES E RESPONSABILIDADES DA
+ADMINISTRADORA
+6.1 A Administradora, observadas as limitações estabelecidas neste Regulamento, e
+nas disposições legais e regulamentares pertinentes, tem amplos e gerais poderes para praticar
+todos os atos necessários à administração do Fundo, bem como para exercer os direitos inerentes
+às Cotas de FIDCs e aos Ativos Financeiros de titularidade do Fundo, sem prejuízo dos direitos e
+das obrigações de terceiros contratados para a prestação de serviços ao Fundo.
+6.2 São obrigações da Administradora, sem prejuízo de outras obrigações legais e
+regulamentares a que está sujeita, inclusive aquelas estabelecidas no artigo 34 da Instrução CVM
+nº 356:
+(a) registrar, às expensas do Fundo, o presente Regulamento, seus anexos e eventuais
+aditamentos em cartório de registro de títulos e documentos da cidade de São Paulo,
+Estado de São Paulo;
+(b) divulgar todas as informações exigidas pela regulamentação pertinente e por este
+Regulamento;
+(c) informar imediatamente aos Cotistas sobre eventual rebaixamento da classificação de
+risco das Cotas, se e quando aplicável; e
+(d) observar estritamente a política de investimento, composição e diversificação da carteira
+do Fundo.
+6.3 É vedado à Administradora, em nome do Fundo, além do disposto no artigo 36
+da Instrução CVM nº 356 e no presente Regulamento:
+(a) criar ônus ou gravame, de qualquer tipo ou natureza, sobre as Cotas de FIDCs e os Ativos
+Financeiros integrantes da carteira do Fundo; e
+(b) emitir quaisquer classes ou séries de Cotas não expressamente autorizadas neste
+Regulamento e/ou em desacordo com este Regulamento.
+6.4. A Administradora, deverá, ainda, respeitar as vedações constantes do artigo 35 da
+Instrução CVM n° 356.
+7. TAXA DE ADMINISTRAÇÃO E REMUNERAÇÃO DOS DEMAIS
+PRESTADORES DE SERVIÇOS
+7.1 Pela prestação dos serviços de Administração do Fundo, incluindo os serviços prestados
+pelo Administrador e pelos demais prestadores de serviço do Fundo e que são pagos com valores
+derivados da taxa de administração, será cobrada uma taxa de administração mensal
+4
+
+[PAGINA 5]
+equivalente a R$ 7.735,00 (sete mil e setecentos e trinta e cinco reais), corrigida anualmente
+de acordo com a variação positiva do IGP-M/FGV ou por outro índice que vier a substituí-lo
+(“Taxa de Administração”). A Taxa de Administração será dividida da seguinte forma:
+(a) R$ 4.000,00 (quatro mil reais) mensais serão pagos ao Administrador a título de
+remuneração pela prestação de serviços de administração e custódia;
+(b) R$ 3.735,00 (três mil e setecentos e trinta e cinco reais) mensais, serão devidos ao Gestor.
+7.2 A remuneração prevista no caput deste Artigo deve ser provisionada diariamente (em base
+de 252 dias por ano) sobre o valor do patrimônio líquido do Fundo e paga mensalmente, por
+período vencidos, até o 5º (quinto) dia útil do mês subsequente.
+7.3 Os pagamentos das remunerações aos prestadores de serviços de administração serão
+efetuados diretamente pelo FUNDO a cada qual, nas formas e prazos entre eles ajustados, até o
+limite da Taxa de Administração fixada neste item.
+7.4 Os valores previstos nas cláusulas acima não incluem as despesas e os encargos
+previstos na cláusula 18 do presente Regulamento, a serem debitados do Fundo pela
+Administradora.
+7.5 Não serão cobradas dos Cotistas quaisquer outras taxas, tais como taxa de
+ingresso, taxa de saída ou taxa de performance.
+8. RENÚNCIA E SUBSTITUIÇÃO DA ADMINISTRADORA
+8.1 A Administradora pode renunciar à administração do Fundo, desde que
+convoque, no mesmo ato, Assembleia Geral a se realizar em, no máximo, 45 (quarenta e cinco)
+dias corridos contados de sua convocação, para decidir sobre (a) sua substituição; ou (b) a
+liquidação do Fundo, nos termos deste Regulamento e da Instrução CVM nº 356.
+8.1.1. Na hipótese de deliberação pela liquidação do Fundo, a Administradora obriga-
+se a permanecer no exercício de suas funções até o término do processo de liquidação do Fundo.
+8.2 No caso de decretação de regime de administração especial temporária,
+intervenção ou liquidação judicial ou extrajudicial da Administradora, também deve ser
+automaticamente convocada Assembleia Geral, a ser realizada em, no máximo, 45 (quarenta e
+cinco) dias corridos a contar da referida decretação, para (a) nomeação de representante dos
+Cotistas; e (b) deliberação acerca (1) da substituição da Administradora; ou (2) da liquidação
+do Fundo.
+5
+
+[PAGINA 6]
+8.3 Na hipótese de deliberação da Assembleia Geral pela substituição da
+Administradora, esta deverá permanecer no exercício regular de suas funções até que seja
+efetivamente substituída, o que deverá ocorrer em no máximo 90 (noventa) dias contados da
+data de realização da Assembleia Geral, sob pena de liquidação do Fundo.
+8.4 A Administradora deverá, sem qualquer custo adicional para o Fundo, (a) colocar
+à disposição da instituição que vier a substituí-la, no prazo de até 60 (sessenta) dias a contar da
+data de realização da respectiva Assembleia Geral que deliberar sua substituição, todos os
+registros, relatórios, extratos, bancos de dados e demais informações sobre o Fundo, de forma
+que a instituição substituta possa cumprir com os deveres e obrigações da Administradora; e (b)
+prestar qualquer esclarecimento sobre a administração do Fundo que razoavelmente lhe venha a
+ser solicitado pela instituição que vier a substituí-la.
+8.5 Nas hipóteses de substituição da Administradora ou liquidação do Fundo,
+aplicam-se, no que couberem, as normas em vigor sobre responsabilidade civil ou criminal de
+administradores, diretores e gerentes de instituições financeiras, independentemente das que
+regem a responsabilidade civil da própria Administradora.
+8.6 As disposições desta cláusula 8 aplicam-se, no que couberem, à substituição da
+Gestora e do Custodiante.
+9. CONTRATAÇÃO DE SERVIÇOS PELA ADMINISTRADORA POR CONTA E
+ORDEM DO FUNDO
+9.1 A Administradora pode, sem prejuízo da sua responsabilidade e da
+responsabilidade de seu diretor ou sócio-gerente designado, contratar serviços de:
+(a) gestão da carteira do Fundo;
+(b) consultoria especializada que objetive dar suporte e subsidiar a Gestora em suas
+atividades;
+(c) custódia; e
+(d) auditoria independente.
+Gestora
+9.2 A Gestora foi contratada, nos termos do item 9.1(a) acima, para prestar ao Fundo
+os serviços de gestão profissional das Cotas de FIDCs e dos Ativos Financeiros integrantes de sua
+carteira.
+9.2.1. Sem prejuízo de outras atribuições impostas pela regulamentação em vigor, pelo
+presente Regulamento e pelo respectivo contrato celebrado com a Administradora, a Gestora
+será responsável pelas seguintes atividades:
+(a) analisar e selecionar os FIDCs e Ativos Financeiros para integrar a carteira do
+Fundo, definindo os respectivos preços e condições, dentro dos parâmetros de
+mercado;
+6
+
+[PAGINA 7]
+(b) observar e respeitar a política de investimento, composição e diversificação da
+carteira do Fundo, conforme estabelecida neste Regulamento, envidando seus
+melhores esforços para que o Fundo mantenha o prazo médio de sua carteira em
+níveis que possibilitem o enquadramento do Fundo, para fins tributários, como
+fundo de investimento de longo prazo;
+(c) observar as disposições da regulamentação aplicável com relação à sua atividade
+de administração de carteiras de valores mobiliários, incluindo as normas de
+conduta, as vedações e as obrigações previstas na regulamentação vigente;
+(d) tomar suas decisões de gestão em consonância com as normas técnicas e
+administrativas adequadas às operações nos mercados financeiro e de capitais,
+observando os princípios de boa técnica de investimentos; e
+(e) fornecer à Administradora e às autoridades fiscalizadoras, sempre que assim
+solicitadas, na esfera de sua competência, informações relativas às operações do
+Fundo e às demais atividades que vier a desenvolver durante a gestão da carteira
+do Fundo.
+9.2.2. No caso de descredenciamento ou renúncia da Gestora, a Administradora
+assumirá temporariamente as suas funções.
+Custodiante
+9.3. O Custodiante foi contratado, nos termos do item 9.1 (c) acima, para prestar os
+serviços de custódia e controladoria dos ativos e passivos do Fundo, e será responsável pelas
+atividades previstas na regulamentação em vigor, no presente Regulamento e no respectivo
+contrato celebrado com a Administradora.
+10. POLÍTICA DE INVESTIMENTO
+10.1 O Fundo tem como objetivo proporcionar aos Cotistas, observada a política de
+investimento, composição e diversificação da carteira do Fundo, a valorização das Cotas por meio
+da aplicação de seus recursos preponderantemente em Cotas de FIDCs, observado que a
+rentabilidade do Fundo será impactada em virtude dos custos e despesas do Fundo e das Cotas
+dos FIDCs investidos, inclusive taxas de administração e performance, se houver.
+10.2 O Fundo deverá aplicar, em até 90 (noventa) dias contados da data da 1ª
+integralização de Cotas, no mínimo de 95% (noventa e cinco por cento) de seu Patrimônio Líquido
+em Cotas de FIDCs (“Alocação Mínima”).
+10.3 O Fundo poderá investir até 100% (cem por cento) do Patrimônio Líquido em
+cotas de um único fundo de investimento em direitos creditórios ou fundo de investimento em
+direitos creditórios não padronizados, observado o disposto no item 10.3.1 abaixo.
+7
+
+[PAGINA 8]
+10.4 O Fundo poderá investir até 100% (cem por cento) do Patrimônio Líquido em
+cotas de fundos de investimento em direitos creditórios ou de fundos de investimento em direitos
+creditórios não padronizados administrados e/ou geridos pela Administradora, pela Gestora e/ou
+por partes relacionadas a qualquer uma delas, tais como definidas pelas regras contábeis que
+tratam desse assunto.
+10.5 Respeitada a Alocação Mínima, o remanescente do Patrimônio Líquido, que não
+for aplicado em cotas de FIDCs, poderá ser mantido em moeda corrente nacional ou aplicado nos
+seguintes Ativos Financeiros:
+(a) títulos de emissão do Tesouro Nacional;
+(b) títulos de emissão do BACEN;
+(c) títulos de renda fixa de emissão ou aceite de instituições financeiras; e
+(d) operações compromissadas.
+(e) fundos que possuam como política de investimento a alocação exclusiva em títulos
+públicos federais e operações compromissadas lastreadas em títulos públicos federais e
+em fundos de renda fixa, administrados por instituições financeiras com classificação de
+baixo risco de crédito por agências classificadoras de risco autorizadas a atuar no país.
+10.6 É vedado ao Fundo realizar operações (a) em mercados de derivativos; (b) de
+renda variável; (c) de day trade, assim consideradas aquelas iniciadas e encerradas no mesmo
+dia, independentemente de o Fundo possuir estoque ou posição anterior do mesmo Ativo
+Financeiro.; (d) adquirir Direitos Creditórios decorrentes de receitas públicas originárias ou
+derivadas da União, dos Estados, do Distrito Federal e dos Municípios, bem como de suas
+autarquias e fundações; e (f) adquirir Direitos Creditórios cedidos ou originados por empresas
+controladas pelo poder público.
+10.7 O Fundo poderá realizar operações nas quais a Administradora e/ou a Gestora
+atuem na condição de contraparte do Fundo, desde que com a finalidade exclusiva de realizar a
+gestão de caixa e liquidez do Fundo.
+10.8 O Fundo não poderá adquirir Ativos Financeiros de emissão ou que envolvam
+coobrigação da Administradora, do Custodiante ou de partes relacionadas a qualquer um deles,
+tais como definidas pelas regras contábeis que tratam desse assunto.
+10.9 A Gestora terá discricionariedade na seleção dos Ativos Financeiros para integrar
+a carteira do Fundo, não tendo a Gestora qualquer compromisso formal de concentração em um
+mercado específico, respeitada a política de investimento, diversificação e composição da carteira
+do Fundo.
+10.10. O Fundo subscreverá ou adquirirá as Cotas de FIDCs no mercado primário ou
+secundário. A subscrição ou aquisição das Cotas de FIDCs pelo Fundo se dará em caráter
+definitivo, incluindo todas as suas garantias e demais acessórios.
+8
+
+[PAGINA 9]
+10.11 As Cotas de FIDCs serão integralizadas, em moeda corrente nacional, (a) por
+meio do MDA, administrado e operacionalizado pela B3 – Segmento CETIP UTVM; ou (b) por
+meio de crédito dos respectivos valores em recursos disponíveis diretamente na conta de
+titularidade dos FIDCs, sendo admitidos outros mecanismos de transferência de recursos
+autorizados pelo BACEN.
+10.11.1. Admite-se que a integralização, amortização e resgate das Cotas sejam efetuados
+em Ativos Financeiros e/ou Cotas de FIDCs.
+10.12 Não existem características das Cotas de FIDCs (incluindo critérios de
+elegibilidade ou outras condições) que sejam determinantes para a análise e a seleção das Cotas
+de FIDCs que poderão ser adquiridas pelo Fundo.
+10.13 As Cotas de FIDCs e os Ativos Financeiros integrantes da carteira do Fundo
+deverão ser custodiados, bem como registrados e/ou mantidos em contas de depósito
+diretamente em nome do Fundo, em contas específicas abertas no Sistema Especial de Liquidação
+e de Custódia – SELIC, em sistemas de registro e de liquidação financeira de ativos autorizados
+pelo BACEN, ou em instituições ou entidades autorizadas à prestação desses serviços pelo BACEN
+ou pela CVM.
+10.14 A Gestora adota política de exercício de direito de voto em assembleias, que
+disciplina os princípios gerais, o processo decisório e quais são as matérias relevantes e
+obrigatórias para o exercício do direito de voto, nos termos do Código ANBIMA de Regulação e
+Melhores Práticas para a Administração de Recursos de Terceiros ou qualquer outro normativo
+que vier a substiuí-lo. A Gestora exercerá o direito de voto em assembleias gerais, na qualidade
+de representante do Fundo, no melhor interesse dos Cotistas e de acordo com seus deveres
+fiduciários, envidando seus melhores esforços para votar favoravelmente às deliberações que
+entender serem benéficas ou que agregarem valor para os Cotistas.
+10.15 Não obstante a diligência da Gestora em colocar em prática a política de
+investimento, composição e diversificação da carteira do Fundo prevista no presente
+Regulamento, os investimentos do Fundo estão, por sua natureza, sujeitos a flutuações típicas
+de mercado, riscos de crédito, riscos sistêmicos, condições adversas de liquidez e negociação
+atípica nos mercados de atuação e, ainda que a Gestora mantenha sistema de gerenciamento de
+riscos, não há garantia de completa eliminação da possibilidade de perdas para o Fundo e para
+os Cotistas. É recomendada ao investidor a leitura atenta dos fatores de risco a que o investimento
+nas Cotas está exposto, conforme indicados na cláusula 11 abaixo.
+10.16 As estratégias de investimento do Fundo podem resultar em perdas superiores
+ao capital aplicado e na consequente obrigação do Cotista de aportar recursos adicionais para
+cobrir o prejuízo do Fundo.
+9
+
+[PAGINA 10]
+10.17 As aplicações realizadas no Fundo não contam com garantia da Administradora,
+da Gestora, do Custodiante, de quaisquer terceiros, de qualquer mecanismo de seguro ou, ainda,
+do Fundo Garantidor de Crédito – FGC.
+10.18 A Administradora, a Gestora, o Custodiante e seus controladores, sociedades por
+eles direta ou indiretamente controladas, sociedades coligadas ou outras sociedades sob controle
+comum não respondem pelo pagamento das Cotas de FIDCs ou dos Ativos Financeiros,
+observadas as obrigações e responsabilidades da Administradora, da Gestora e do Custodiante,
+nos termos deste Regulamento e dos respectivos contratos.
+10.19 As limitações da política de investimento, diversificação e composição da carteira
+do Fundo prevista nesta cláusula 10 serão observadas diariamente, nos termos da
+regulamentação vigente.
+10.20 Na medida em que o Fundo é um fundo de investimento em cotas de fundos de
+investimento em direitos creditórios não padronizados e sua política de investimento prevê que o
+Fundo poderá adquirir apenas Cotas de FIDCs e Ativos Financeiros, não se aplica ao Fundo e ao
+presente Regulamento a exigência de previsão de disposições relativa a (a) informações sobre a
+natureza dos direitos creditórios a serem adquiridos e dos instrumentos jurídicos, contratos ou
+outros documentos representativos do crédito; (b) descrição dos processos de origem dos direitos
+creditórios e das políticas de concessão dos correspondentes créditos; (c) descrição dos
+mecanismos e procedimentos de cobrança dos direitos creditórios, inclusive inadimplentes,
+conforme requerido pelo Artigo 24, X, da Instrução CVM nº 356.
+11. FATORES DE RISCO
+11.1 O Fundo poderá realizar aplicações que coloquem em risco parte ou a totalidade
+do Patrimônio Líquido. A carteira do Fundo e, por consequência, o seu patrimônio estão sujeitos
+a diversos riscos, dentre os quais, exemplificativamente, os analisados abaixo. O investidor, antes
+de adquirir as Cotas, deve ler cuidadosamente os fatores de risco abaixo descritos,
+responsabilizando-se integralmente pelo seu investimento.
+11.2 Riscos de Mercado
+(a) Flutuação de Preços dos Ativos – Os preços e a rentabilidade dos ativos integrantes da
+carteira do Fundo estão sujeitos a oscilações e poderão flutuar em razão de diversos
+fatores de mercado, tais como variação da liquidez e alterações nas políticas de crédito,
+econômica e fiscal, bem como em decorrência de alterações na regulamentação sobre a
+precificação de referidos ativos. Essa oscilação dos preços poderá fazer com que parte
+ou a totalidade desses ativos que integram a carteira do Fundo seja avaliada por valor
+inferior ao da sua emissão ou contabilização inicial, levando à redução do patrimônio do
+Fundo e, consequentemente, a prejuízos por parte dos Cotistas.
+(b) Efeitos da Política Econômica do Governo Federal – O Fundo e seus ativos estão sujeitos
+aos efeitos da política econômica praticada pelo Governo Federal. O Governo Federal
+10
+
+[PAGINA 11]
+intervém frequentemente nas políticas monetária, fiscal e cambial e, consequentemente,
+também na economia do País. As medidas que podem vir a ser adotadas pelo Governo
+Federal para estabilizar a economia e controlar a inflação compreendem controle de
+salários e preços, desvalorização cambial, controle de capitais e limitações no comércio
+exterior, alterações nas taxas de juros, entre outras. Tais medidas, bem como a
+especulação sobre eventuais atos futuros do Governo Federal, podem gerar incertezas
+sobre a economia brasileira e uma maior volatilidade no mercado de capitais nacional,
+podendo afetar adversamente, por exemplo, o interesse de investidores na aquisição das
+Cotas ou o valor e o pagamento das Cotas de FIDCs.
+11.3 Riscos de Crédito
+(a) Inexistência de Garantias nas Aplicações do Fundo – As aplicações no Fundo não contam
+com garantia da Administradora, da Gestora, do Custodiante, de quaisquer terceiros, de
+qualquer mecanismo de seguro ou, ainda, do Fundo Garantidor de Crédito – FGC.
+Igualmente, o Fundo, a Administradora, a Gestora e o Custodiante não prometem ou
+asseguram aos Cotistas qualquer rentabilidade ou remuneração decorrente da aplicação
+nas Cotas. Desse modo, todos os eventuais rendimentos, bem como o pagamento do
+principal das Cotas, provirão exclusivamente da carteira de ativos do Fundo, a qual está
+sujeita a riscos diversos e cujo desempenho é incerto, mesmo que defininas nesse
+Regulamento renatabildiades alvos para determinadas classes das Cotas.
+(b) Risco de Crédito Relativo às Cotas de FIDC – O Fundo aplicará seus recursos
+preponderantemente em Cotas de FIDCs. Os FIDCs investidos pelo Fundo, por sua vez,
+dependerão da solvência dos devedores dos direitos creditórios por ele adquiridos para
+distribuir rendimentos aos seus cotistas, incluindo o Fundo. A solvência dos devedores
+dos direitos creditórios poderá ser afetada por fatores macroeconômicos, tais como
+elevação das taxas de juros, aumento da inflação e baixos índices de crescimento
+econômico. Assim, na hipótese de ocorrência de um ou mais desses eventos, poderá
+haver o aumento do inadimplemento dos direitos creditórios, afetando negativamente os
+resultados dos fundos investidos e provocando perdas patrimoniais ao Fundo. O Fundo
+somente realizará a amortização e o resgate das Cotas, em moeda corrente nacional, na
+medida em que os ativos integrantes da sua carteira sejam pagos pelos respectivos
+emissores ou devedores, não havendo garantia de que a amortização e o resgate das
+Cotas serão realizados na forma prevista no presente Regulamento.
+(c) Inadimplência dos Emissores ou Devedores dos Ativos Financeiros – A parcela do
+patrimônio do Fundo não aplicada em Cotas de FIDCs poderá ser aplicada em quaisquer
+dos Ativos Financeiros, conforme a política de investimento, composição e diversificação
+da carteira do Fundo descrita neste Regulamento. Os Ativos Financeiros podem vir a não
+ser honrados pelos respectivos emissores ou devedores, de modo que o Fundo terá que
+suportar tais prejuízos, o que afetará negativamente a rentabilidade das Cotas.
+Ainda, todos os custos incorridos pelo Fundo, relacionados com medidas extrajudiciais ou
+judiciais necessárias para a preservação de seus direitos e prerrogativas, ou com a
+cobrança extrajudicial ou judicial das Cotas de FIDCs e dos Ativos Financeiros de sua
+11
+
+[PAGINA 12]
+titularidade, serão de inteira responsabilidade do Fundo, até o limite do Patrimônio
+Líquido, e, consequentemente, dos Cotistas. A Administradora, a Gestora e o Custodiante
+não serão responsáveis por qualquer dano ou prejuízo, sofrido pelo Fundo ou por
+qualquer dos Cotistas, em decorrência da não propositura (ou do não prosseguimento),
+pelo Fundo ou pelos Cotistas, de medidas extrajudiciais ou judiciais necessárias à
+preservação de seus direitos e prerrogativas.
+(d) Ausência de Critérios de Elegibilidade e Outras Condições – Não existem características
+das Cotas de FIDCs (incluindo critérios de elegibilidade ou outras condições) que sejam
+determinantes para a análise e a seleção das Cotas de FIDCs que poderão ser adquiridas
+pelo Fundo. Todos os eventuais rendimentos, bem como o pagamento do principal das
+Cotas, provirão exclusivamente da carteira de ativos do Fundo, a qual está sujeita a riscos
+diversos e cujo desempenho é incerto.
+11.4 Riscos de Liquidez
+(a) Fundo Fechado e Vedação à Negociaçao no Mercado Secundário – O Fundo é constituído
+sob a forma de condomínio fechado, sendo que as Cotas somente poderão ser resgatadas
+ao término dos seus respectivos prazos de duração ou quando da liquidação do Fundo.
+Assim, os Cotistas não terão liquidez em seu investimento no Fundo, exceto (a) por
+ocasião da amortização e do resgate das Cotas, nos termos deste Regulamento; ou (b)
+por meio da alienação privada das suas Cotas, desde que permitida por este
+Regulamento. O pagamento da amortização e do resgate das Cotas aos Cotistas
+dependerá da existência de recursos líquidos disponíveis na carteira do Fundo. Ademais,
+as Cotas poderão não ser negociadas em mercados organizados, prejudicando ainda a já
+baixa liquidez que elas apresentam, o que pode dificultar a venda das Cotas ou ocasionar
+a obtenção de um preço de venda que cause perdas patrimoniais aos Cotistas. Não há
+qualquer garantia da Administradora, da Gestora ou do Custodiante quanto à venda das
+Cotas de forma privada, caso permitida por este Regulamento.
+(b) Falta de Liquidez das Cotas de FIDCs – O Fundo se enquadra em modalidade de
+investimento diferenciada, devendo os potenciais investidores avaliar minuciosamente
+suas peculiaridades, que podem eventualmente trazer consequências negativas para o
+patrimônio do Fundo ou tornar o investimento ilíquido. O mercado secundário de cotas
+de fundos de investimento apresenta baixa liquidez. Portanto, caso, por qualquer motivo,
+seja necessária a venda das Cotas de FIDCs, poderá não haver compradores ou o preço
+de negociação poderá causar perda ao patrimônio do Fundo.
+(c) Falta de Liquidez dos Ativos Financeiros – A parcela do patrimônio do Fundo não aplicada
+em Cotas de FIDCs, poderá ser aplicada em Ativos Financeiros. Os Ativos Financeiros
+podem vir a se mostrar ilíquidos (seja por ausência de mercado secundário ativo, seja
+por eventual atraso no pagamento por parte do respectivo emissor ou devedor), o que
+poderia, eventualmente, afetar o pagamento do resgate das Cotas.
+12
+
+[PAGINA 13]
+(d) Insuficiência de Recursos no Momento da Liquidação do Fundo – O Fundo será liquidado
+nos termos do presente Regulamento. Quando de sua liquidação, o Fundo poderá não
+dispor de recursos para pagamento aos Cotistas em razão de, por exemplo, o pagamento
+dos ativos integrantes de sua carteira ainda não ser exigível. Nessa hipótese, o
+pagamento aos Cotistas ficaria condicionado (a) à amortização ou ao resgate das Cotas
+dos FIDCs e ao vencimento dos Ativos Financeiros; (b) à venda das Cotas dos FIDCs e
+dos Ativos Financeiros a terceiros, com risco de deságio, que poderia comprometer a
+rentabilidade do Fundo; ou (c) ao resgate das Cotas em Cotas de FIDCs e Ativos
+Financeiros. Em qualquer dessas situações, os Cotistas poderão sofrer prejuízos
+patrimoniais.
+(e) Pagamento Condicionado das Cotas – As principais fontes de recursos do Fundo para
+efetuar a amortização e o resgate das Cotas decorrem do pagamento das Cotas de FIDCs
+e dos Ativos Financeiros integrantes da carteira do Fundo. Após o recebimento desses
+recursos e, se for o caso, depois de esgotados todos os meios cabíveis para a cobrança
+extrajudicial ou judicial dos referidos ativos, o Fundo poderá não dispor de outros
+recursos para efetuar o pagamento aos Cotistas.
+(f) Patrimônio Líquido Negativo – Os investimentos do Fundo estão, por sua natureza,
+sujeitos a flutuações típicas de mercado, riscos de crédito, riscos sistêmicos, condições
+adversas de liquidez e negociação atípica nos mercados de atuação, sendo que não há
+garantia de completa eliminação da possibilidade de perdas para o Fundo e para os
+Cotistas. Além disso, as estratégias de investimento adotadas poderão fazer com que o
+Fundo apresente Patrimônio Líquido negativo, caso em que os Cotistas poderão ser
+chamados a realizar aportes adicionais de recursos, de forma a possibilitar que o Fundo
+satisfaça suas obrigações.
+11.5 Riscos Operacionais
+(a) Trocas de Informações e Comunicações – Dada a complexidade operacional própria do
+Fundo, não há garantia de que as trocas de informações e comunicações entre a
+Administradora, a Gestora, o Custodiante e quaisquer terceiros ocorrerão livre de erros.
+Caso este risco venha a se materializar, as atividades do Fundo poderão ser
+adversamente afetadas, prejudicando o desempenho do Fundo e, consequentemente,
+dos Cotistas.
+(b) Falhas ou Interrupção dos Serviços pelos Prestadores de Serviços Contratados pelo Fundo
+– Qualquer falha de procedimento ou ineficiência, bem como eventual interrupção, na
+prestação de serviços pelos prestadores contratados pelo Fundo, inclusive no caso de sua
+substituição, por qualquer motivo, poderá afetar o regular funcionamento do Fundo.
+Ainda, no caso de substituição, poderá haver um aumento dos custos do Fundo com a
+contratação do novo prestador de serviços. Qualquer desses fatos poderá levar a
+prejuízos ao Fundo ou, até mesmo, à sua liquidação.
+11.6 Riscos de Descontinuidade
+13
+
+[PAGINA 14]
+(a) Liquidação do Fundo – Existem eventos que poderão ensejar a liquidação do Fundo.
+Assim, há a possibilidade de os Cotistas receberem valores de forma antecipada, o que
+eventualmente poderá frustrar a expectativa inicial dos investidores, que podem não
+conseguir reinvestir os recursos recebidos com a mesma remuneração proporcionada até
+então pelo Fundo. Ademais, ocorrendo a liquidação do Fundo, poderá não haver recursos
+suficientes para pagamento aos Cotistas (por exemplo, em razão de o pagamento dos
+ativos integrantes da carteira do Fundo ainda não ser exigível). Nesse caso, (a) os
+Cotistas teriam suas Cotas resgatadas em Cotas de FIDCs e Ativos Financeiros integrantes
+da carteira do Fundo; ou (b) o pagamento do resgate das Cotas ficaria condicionado (1)
+à amortização e ao resgate das Cotas de FIDCs e ao vencimento dos Ativos Financeiros;
+ou (2) à venda das Cotas de FIDCs e dos Ativos Financeiros a terceiros, sendo que o
+preço praticado poderia causar perda aos Cotistas.
+(b) Observância da Alocação Mínima – O Fundo deve investir preponderantemente em Cotas
+de FIDCs. Entretanto, não há garantia de que o Fundo conseguirá subscrever ou adquirir
+Cotas de FIDCs suficientes para fazer frente à Alocação Mínima. A existência do Fundo,
+no tempo, dependerá da manutenção dos fluxos de subscrição e aquisição de Cotas de
+FIDCs pelo Fundo.
+(c) Dação em Pagamento de Cotas dos FIDCs e Ativos Financeiros – No caso de liquidação
+do Fundo, em que houver o resgate das Cotas mediante dação em pagamento de Cotas
+de FIDCs e Ativos Financeiros, observado o disposto no presente Regulamento, os
+Cotistas poderão encontrar dificuldades para (a) negociar as Cotas de FIDCs e os Ativos
+Financeiros recebidos em pagamento; ou (b) cobrar as cotas de FIDCs ou os Ativos
+Financeiros.
+Ademais, na hipótese de a Assembleia Geral não chegar a um acordo sobre os
+procedimentos de dação em pagamento das Cotas de FIDCs e dos Ativos Financeiros,
+para fins do resgate das Cotas, as Cotas de FIDCs e os Ativos Financeiros serão dados
+em pagamento aos Cotistas, nos termos previstos neste Regulamento, mediante a
+constituição de condomínios, cuja fração ideal de cada Cotista será calculada em função
+do valor total das Cotas da respectiva classe em circulação. Após a constituição dos
+condomínios mencionados acima, a Administradora estará desobrigada em relação às
+responsabilidades estabelecidas no presente Regulamento, ficando autorizada a liquidar
+o Fundo perante as autoridades competentes.
+11.6 Risco dos Originadores
+(a) Ausência de Descrição dos Processos de Originação e das Políticas de Concessão de
+Crédito e de Cobrança – O Fundo investirá parcela preponderante do Patrimônio Líquido
+em Cotas de FIDCs, não adquirindo diretamente direitos creditórios. O investimento em
+direitos creditórios será efetuado diretamente pelos FIDCs, estando esses sujeitos a uma
+série de fatores de risco peculiares às suas respectivas operações, que poderão impactar
+negativamente os resultados do Fundo, incluindo, entre outros, os riscos relacionados
+14
+
+[PAGINA 15]
+(a) aos processos de originação ou às políticas de concessão de crédito adotados por
+cada cedente ou originador dos direitos creditórios; (b) aos negócios e à situação
+patrimonial e financeira dos respectivos devedores dos direitos creditórios; e (c) a
+eventos específicos em relação à operação que originou os direitos creditórios que
+possam dar ensejo ao inadimplemento ou determinar a antecipação ou liquidação dos
+respectivos pagamentos.
+11.7 Risco de Questionamento da Validade e da Eficácia
+(a) Questionamento da Validade e da Eficácia – O Fundo está sujeito a riscos exógenos ao
+controle da Administradora, advindos de eventuais restrições futuras de natureza legal
+ou regulatória que poderão afetar a validade e a eficácia (a) da originação e da cessão
+dos direitos creditórios aos FIDCs investidos pelo Fundo; ou (b) da subscrição ou
+aquisição das Cotas de FIDCs pelo Fundo. Nessa hipótese, os fluxos de pagamento dos
+rendimentos dos FIDCs ao Fundo, bem como de subscrição e aquisição de novas Cotas
+de FIDCs pelo Fundo, poderão ser interrompidos, comprometendo a continuidade do
+Fundo e o horizonte de investimento dos Cotistas.
+Ademais, a originação e a cessão dos direitos creditórios aos FIDCs poderão ser
+invalidadas ou tornar-se ineficazes por decisão judicial ou administrativa, afetando
+negativamente o patrimônio desses fundos e, consequentemente, do Fundo.
+Os direitos creditórios adquiridos pelos FIDCs, ainda, poderão apresentar vícios
+questionáveis juridicamente em sua originação ou cessão, inclusive irregularidades de
+forma ou conteúdo. Assim, poderá ser necessária decisão judicial para efetivação do
+pagamento relativo a tais direitos creditórios pelos respectivos devedores, sendo que
+poderá ser proferida decisão judicial desfavorável. Os FIDCs poderão sofrer prejuízos,
+pela demora ou pela ausência de recebimento de recursos, impactando negativamente a
+rentabilidade do Fundo.
+11.8 Risco de Fungibilidade
+(a) Bloqueio da Conta do Fundo – Na hipótese de intervenção ou liquidação extrajudicial da
+instituição financeira na qual é mantida a conta de titularidade do Fundo, há a
+possibilidade de os recursos ali depositados serem bloqueados e somente serem
+recuperados pelo Fundo por via judicial, o que afetaria sua rentabilidade e poderia levá-
+lo a perder parte do seu patrimônio.
+11.9 Riscos de Concentração
+(a) Risco de Concentração em Cotas de FIDCs – o Fundo poderá manter até 100% (cem por
+cento) do Patrimônio Líquido aplicado em cotas emitidas por um FIDC. O risco da
+aplicação no Fundo terá íntima relação com a concentração de sua carteira, sendo que,
+quanto maior for a concentração, maior será a chance de o Fundo sofrer perda
+patrimonial significativa que afete negativamente a rentabilidade das Cotas.
+15
+
+[PAGINA 16]
+(b) Risco de Concentração em Ativos Financeiros – O Fundo poderá manter até 5% (cinco
+por cento) de sua carteira aplicada em Ativos Financeiros. Se os emissores ou devedores
+dos Ativos Financeiros não honrarem com seus compromissos, há chance de o Fundo
+sofrer perda patrimonial significativa, o que afetaria negativamente a rentabilidade das
+Cotas.
+11.10 Risco de Pré-Pagamento
+(a) Liquidação dos FIDCs Investidos – Os FIDCs investidos pelo Fundo estão sujeitos aos
+eventos de avaliação e de liquidação previstos nos seus respectivos regulamentos. Na
+ocorrência de qualquer desses eventos, poderá ocorrer a liquidação dos FIDCs e o resgate
+antecipado das cotas dos FIDCs, afetando diretamente o fluxo de caixa previsto para o
+Fundo.
+11.11 Outros Riscos
+(a) Discricionariedade da Gestora na Gestão da Carteira – A Gestora terá discricionariedade
+na seleção e na diversificação dos Ativos Financeiros integrantes da carteira do Fundo,
+não tendo a Gestora qualquer compromisso formal de concentração em um segmento,
+uma região ou um mercado específico, respeitada a política de investimento,
+diversificação e composição da carteira do Fundo. Caberá à Gestora analisar e selecionar
+as Cotas de FIDCs e os Ativos Financeiros para integrar a carteira do Fundo, definindo os
+respectivos preços e condições, dentro dos parâmetros de mercado.
+(b) Precificação dos Ativos Financeiros – Os ativos integrantes da carteira do Fundo serão
+avaliados de acordo com os critérios e procedimentos estabelecidos para registro e
+avaliação, conforme a regulamentação em vigor. Referidos critérios, tais como o de
+marcação a mercado (“mark-to-market”), poderão causar variações no valor dos ativos
+integrantes da carteira do Fundo, podendo resultar em redução do valor das Cotas.
+(c) Inexistência de Garantia de Rentabilidade – Dados de rentabilidade verificados no
+passado com relação a qualquer fundo de investimento em cotas de fundos de
+investimento em direitos creditórios, ou ao próprio Fundo, não representam garantia de
+rentabilidade futura.
+(d) Ausência de Propriedade Direta dos Ativos – Os direitos dos Cotistas deverão ser
+exercidos sobre todos os ativos da carteira do Fundo de modo não individualizado,
+proporcionalmente à quantidade de Cotas detidas por cada um. Portanto, os Cotistas não
+terão qualquer direito de propriedade direta sobre os ativos que compõem a carteira do
+Fundo.
+(e) Restrições de Natureza Legal ou Regulatória – Eventuais restrições de natureza legal ou
+regulatória podem afetar adversamente a constituição e o funcionamento dos FIDCs
+investidos pelo Fundo, o comportamento das Cotas de FIDCs e os fluxos de caixa a serem
+gerados.
+16
+
+[PAGINA 17]
+12. COTAS DO FUNDO
+12.1 Características Gerais
+12.1.1. As Cotas correspondem a frações ideais do patrimônio líquido do Fundo e
+somente serão resgatadas ao término dos seus respectivos prazos de duração ou quando da
+liquidação do Fundo, sendo permitida a amortização das Cotas, nos termos do presente
+Regulamento.
+12.1.2. As Cotas serão divididas em duas classes, a saber (i) Classe Sênior; e (ii) Classe
+Subordinada. As Cotas Seniores poderão ser divididas em diferentes séries com valores e prazos
+diferenciados para amortização, resgate e remuneração.
+12.1.3. As Cotas serão escriturais e mantidas em contas de depósito em nome dos
+respectivos Cotistas. A qualidade de Cotista se caracteriza pela abertura da conta de depósito em
+seu nome, o qual deverá manter seus dados atualizados perante o Fundo.
+12.2 Cotas Seniores
+12.2.1. As Cotas Seniores têm as seguintes características, vantagens, direitos e
+obrigações comuns:
+a) prioridade de distribuição dos rendimentos do Fundo, amortização e resgate
+em relação às Cotas Subordinadas, observado o disposto neste Regulamento;
+b) valor unitário de emissão fixado no respectivo Suplemento;
+c) valor unitário calculado todo dia útil, para efeito de definição de seu valor de
+integralização, amortização ou resgate, observados os critérios definidos neste
+Regulamento; e
+d) direito de votar todas e quaisquer matérias objeto de deliberação nas
+Assembleias Gerais, sendo que a cada Cota Sênior corresponderá 1 (um) voto.
+12.2.2. A quantidade, a forma de colocação, a meta de rentabilidade, o valor de emissão
+e os prazos para amortização e resgate das Cotas Seniores serão definidos no Suplemento da
+respectiva série, que será parte integrante deste Regulamento.
+12.2.3. A Administradora poderá, a qualquer tempo, mediante aprovação prévia da
+integralidade dos detentores das Cotas Subordinadas, realizar a emissão de novas Cotas Seniores.
+12.3 Cotas Subordinadas
+12.3.1. As Cotas Subordinadas têm as seguintes características, vantagens, direitos e
+obrigações:
+17
+
+[PAGINA 18]
+a) subordinam-se às Cotas Seniores para efeito de distribuição de rendimentos
+do Fundo, amortização e resgate, observado o disposto neste Regulamento;
+b) valor unitário de emissão de R$1.000,00 (um mil reais) na data da 1ª
+integralização de Cotas Subordinadas;
+d) valor unitário calculado todo dia útil, para efeito de definição de seu valor de
+integralização, amortização e resgate, observados os critérios definidos neste
+Regulamento;
+e) direito de votar todas e quaisquer matérias objeto de deliberação nas
+Assembleias Gerais, sendo que a cada Cota Subordinada corresponderá 1 (um)
+voto; e
+f) não possuem meta de rentabilidade definida.
+12.3.2. A Administradora poderá, a qualquer tempo, mediante aprovação prévia da
+integralidade dos detentores das Cotas Subordinadas, realizar a emissão de novas Cotas
+Subordinadas.
+12.4. Emissão e Distribuição das Cotas
+12.4.1. As Cotas serão objeto de oferta pública nos termos da regulamentação em vigor
+e só poderão ser colocadas por instituição integrante do sistema de distribuição de valores
+mobiliários.
+12.4.2. Será admitida a colocação parcial das Cotas distribuídas publicamente. As Cotas
+que não forem colocadas no prazo estabelecido para a respectiva oferta pública poderão ser
+canceladas pela Administradora.
+12.4.3. O funcionamento do Fundo não está condicionado à distribuição de quantidade
+mínima de Cotas.
+12.5. Subscrição e Integralização das Cotas
+12.5.1. As Cotas somente poderão ser subscritas por Investidores Profissionais, que
+deverão assinar o Boletim de Subscrição, que conterá as disposições referentes ao valor
+comprometido de cada Cotista em relação ao Fundo e à sua forma de integralização, que deverá
+ser à vista.
+12.5.2. As Cotas serão integralizadas, em moeda corrente nacional, por meio (a) da B3,
+caso as Cotas estejam custodiadas na B3; ou (b) de transferência eletrônica disponível – TED ou
+outros mecanismos de transferência de recursos autorizados pelo BACEN.
+18
+
+[PAGINA 19]
+12.5.3. Para o cálculo do número de Cotas a que o investidor tem direito, não serão
+deduzidas do valor entregue à Administradora quaisquer taxas ou despesas.
+12.5.4. É admitida a subscrição por um mesmo investidor de todas as Cotas emitidas.
+Não haverá, portanto, requisitos de dispersão das Cotas.
+12.5.5. Por ocasião da subscrição de Cotas, o Cotista deverá assinar o boletim de
+subscrição e o termo de ciência de risco e adesão ao presente Regulamento, declarando sua
+condição de Investidor Profissional. No ato de subscrição, o investidor deverá, ainda, indicar um
+representante responsável pelo recebimento das comunicações a serem enviadas pela
+Administradora, nos termos deste Regulamento, fornecendo os competentes dados cadastrais,
+incluindo endereço completo e, caso disponível, endereço eletrônico. Caberá a cada Cotista
+informar à Administradora a alteração de seus dados cadastrais.
+12.6. Classificação de Risco e Negociação das Cotas
+12.6.1. As Cotas não serão avaliadas por qualquer agência classificadora de risco
+conforme facultado por meio do artigo 23‐A da Instrução CVM nº 356/01, tendo em vista que
+essas se destinam exclusivamente a um grupo de cotistas vinculados por interesse único e
+indissociável, e por esta razão não poderão ser objeto de transferência ou negociação no mercado
+secundário. Na hipótese de nova emissão de Cotas junto a outros investidores ou de alteração
+do presente Regulamento, de modo que seja permitida a transferência ou a negociação das Cotas
+no mercado secundário, em observância ao disposto no artigo 23-A, inciso III, da Instrução CVM
+nº 356/01, será obrigatório o prévio registro na CVM e a apresentação do relatório de classificação
+de risco correspondente.
+13. VALORIZAÇÃO DAS COTAS
+13.1 As Cotas, independente da classe ou série, serão valorizadas todo Dia Útil,
+conforme o disposto nesta cláusula 13. A valorização das Cotas ocorrerá a partir do Dia Útil
+seguinte à respectiva Data de Integralização Inicial, sendo que a última valorização ocorrerá na
+respectiva data de resgate. Para fins do presente Regulamento, o valor da Cota será o da abertura
+do respectivo Dia Útil.
+13.2 Cada Cota Sênior terá seu valor unitário calculado todo Dia Útil, sendo que tal
+valor será equivalente ao menor dos seguintes valores, observado o disposto nos itens 13.2.1 e
+13.2.2 abaixo:
+(a) o valor apurado conforme a fórmula constante do Suplemento da respectiva série; ou
+(b) (1) na hipótese de existir apenas 1 (uma) série de Cotas Seniores em circulação, o resultado
+da divisão do Patrimônio Líquido pelo número de Cotas Seniores em circulação; ou (2) na hipótese
+de existir mais de 1 (uma) série de Cotas Seniores em circulação, o valor unitário das Cotas
+Seniores de cada série deverá ser obtido (i) pela aplicação da meta de remuneração de cada série
+de Cotas Seniores definida no respectivo Suplemento, de forma a se definir a proporção do valor
+19
+
+[PAGINA 20]
+de cada uma dessas séries em relação a 1 (um) inteiro, na data em que se passar a utilizar a
+forma de cálculo prevista neste item 13.2(b); (ii) pela multiplicação da proporção definida para
+cada série, nos termos do subitem (i) anterior, pelo valor do Patrimônio Líquido; e (iii) pela divisão
+do resultado da multiplicação referida no subitem (ii) anterior pelo número de Cotas Seniores da
+respectiva série em circulação.
+13.2.1 Caso venha a ser utilizada a forma de cálculo prevista no item 13.2(b) acima, a
+forma de cálculo indicada no item 13.2(a) somente voltará a ser utilizada se o valor do Patrimônio
+Líquido passar a ser superior ao valor total das Cotas Seniores em circulação, calculado, a partir
+das respectivas Datas de Integralização Inicial, pelo parâmetro de rentabilidade estabelecido no
+item 13.2(a) acima.
+13.2.2. Na data em que, nos termos do item 13.2.1 acima, a forma de cálculo do valor
+das Cotas Seniores indicada no item 13.2(a) acima voltar a ser utilizada, o valor da Cota Sênior
+de cada série será equivalente ao obtido pela aplicação do parâmetro de rentabilidade ali
+estabelecido, desde a respectiva Data de Integralização Inicial.
+13.3 Cada Cota Subordinada terá seu valor calculado todo Dia Útil, sendo tal valor
+equivalente ao resultado da divisão do eventual saldo remanescente do Patrimônio Líquido, após
+a subtração do valor de todas as Cotas Seniores, pelo número total de Cotas Subordinadas em
+circulação.
+13.4. O procedimento de valorização das Cotas acima não constitui promessa de
+rendimentos, estabelecendo meramente uma preferência na valorização da carteira do Fundo,
+bem como os critérios de valorização entre as Cotas das diferentes classes existentes. Portanto,
+os Cotistas somente receberão rendimentos, se os resultados e o valor total da carteira do Fundo
+assim permitirem.
+14. AMORTIZAÇÃO E RESGATE DAS COTAS
+14.1 Observada a ordem de alocação dos recursos estabelecida no item 24 do
+presente Regulamento, as Cotas Seniores de cada série serão amortizadas e resgatadas nos
+prazos definidos no respectivo Suplemento.
+14.1.1. As amortizações das Cotas do Fundo ocorrerão mediante pagamento uniforme a
+todos os Cotistas de parcela do valor de suas cotas sem redução do número de Cotas emitidas,
+quando houver qualquer pagamento realizado pelos FIDCs aos seus cotistas.
+14.1.2. O Fundo pagará a amortização com relação ao principal e, proporcionalmente,
+com relação aos rendimentos, sendo que as demais condições de realização de amortização não
+estabelecidas nos respectivos Suplementos deverão ser definidas pela Gestora.
+14.2. As Cotas Subordinadas somente poderão ser amortizadas ou resgatadas após a
+amortização ou o resgate integral das Cotas Seniores, ressalvado o disposto no item 14.2.1 a
+seguir.
+20
+
+[PAGINA 21]
+14.2.1. Se o Patrimônio Líquido assim permitir, as Cotas Subordinadas poderão ser
+amortizadas, conforme solicitação dos Cotistas Cubordinados, desde que, considerada proforma
+a amortização das Cotas Subordinadas, o Índice de Subordinação Mínimo, a Reserva de Despesas
+e a Reserva de Amortização não sejam desenquadradas.
+14.2.2. Não será realizada a amortização das Cotas Subordinadas caso (a) tenha sido
+identificado qualquer Evento de Avaliação ou Evento de Liquidação pela Administradora, em
+relação ao qual a Assembleia Geral ainda não tenha se manifestado de forma definitiva; ou (b)
+esteja em curso a liquidação do Fundo.
+14.3. O pagamento do resgate ou da amortização das Cotas será efetuado, pelo valor
+unitário da Cota na abertura do respectivo Dia Útil, em moeda corrente nacional, por meio (a) da
+B3, caso as Cotas estejam custodiadas na B3; ou (b) de transferência eletrônica disponível – TED
+ou outros mecanismos de transferência de recursos autorizados pelo BACEN.
+14.4. Adicionalmente ao disposto no item 14.1 acima, as Cotas também poderão ser
+resgatadas em razão da liquidação do Fundo. Neste caso, admite-se o resgate de Cotas em Cotas
+de FIDCs ou em Ativos Financeiros, conforme o disposto no item 23.5 abaixo, devendo a
+precificação de tais ativos ser realizada de acordo com os critérios de avaliação previstos neste
+Regulamento.
+14.5. As disposições deste item 14 não constituem promessa de rendimentos,
+estabelecendo meramente uma preferência na amortização e no resgate entre as Cotas das
+diferentes classes existentes. Portanto, as Cotas somente serão amortizadas e resgatadas nos
+termos aqui estabelecidos e se os resultados e o valor total da carteira do Fundo assim
+permitirem.
+15. RESERVAS DE CAIXA
+15.1 A Administradora deverá manter Reserva de Despesas, para pagamento das
+despesas e dos encargos do Fundo, observado que o montante segregado em Disponibilidades
+deverá ser equivalente a 100% (cem por cento) do valor das despesas e dos encargos incorridos
+pelo Fundo nos 03 (três) meses imediatamente anteriores.
+15.2. A Administradora deverá constituir a Reserva de Amortização, para pagamento
+da amortização ou do resgate das Cotas Seniores de modo que, (a) a partir de 30 (trinta) dias
+antes de cada amortização ou resgate, o Fundo mantenha em Disponibilidades montante
+equivalente a 60% (sessenta por cento) do valor futuro estimado para a amortização ou o resgate
+das Cotas Seniores; (b) a partir de 20 (vinte) dias antes de cada amortização ou resgate, o Fundo
+mantenha em Disponibilidades montante equivalente a 80% (oitenta por cento) do valor futuro
+estimado para a amortização ou o resgate das Cotas Seniores; e (c) a partir de 10 (dez) dias
+antes de cada amortização ou resgate, o Fundo mantenha em Disponibilidades montante
+equivalente a 100% (cem por cento) do valor futuro estimado para a amortização ou o resgate
+das Cotas Seniores.
+21
+
+[PAGINA 22]
+16. METODOLOGIA DE AVALIAÇÃO DOS ATIVOS DO FUNDO, DO
+PATRIMÔNIO LÍQUIDO E DAS COTAS
+16.1 Os ativos do Fundo terão seu valor calculado todo Dia Útil pelo Custodiante,
+mediante a utilização da metodologia referida abaixo.
+16.2 As Cotas de FIDC e os Ativos Financeiros integrantes da carteira do Fundo terão
+seu valor de mercado apurado conforme a metodologia de avaliação e precificação de ativos
+adotada pela Administradora.
+16.3 O Patrimônio Líquido equivale ao valor dos recursos em caixa acrescido do valor
+das Cotas dos FIDCs e dos Ativos Financeiros integrantes da carteira do Fundo, deduzidas as
+exigibilidades.
+16.4 As Cotas terão seu valor calculado todo Dia Útil nos termos previstos neste
+Regulamento.
+17. ÍNDICE DE SUBORDINAÇÃO
+17.1. O Índice de Subordinação é representando pela relação entre o Patrimônio
+Líquido do Fundo e o valor das Cotas Seniores em circulação. O Fundo deverá ter, no mínimo,
+um percentual de seu Patrimônio Líquido, identificado neste Regulamento, representado por
+Cotas Subordinadas (“Indice de Subordinação Mínimo”). Esta relação será apurada diariamente
+e divulgada mensalmente através do site da Administradora.
+17.1.2. O Índice de Subordinação Mínimo do Fundo é 102,04% (cento e dois vírgula zero
+quatro por cento). Após a Data de Integralização Inicial, a Administradora verificará, todo dia útil,
+se o Índice de Subordinação é igual ou superior a 102,04% (cento e dois vírgula zero quatro por
+cento) o que significa que o Fundo deverá ter, no mínimo, o percentual de 2% (dois por cento)
+de seu Patrimônio Líquido representado por Cotas Subordinadas.
+17.1.3. Caso o Índice de Subordinação seja inferior ao Índice de Subordinação Mínimo,
+a Administradora deverá comunicar aos titulares de Cotas Subordinadas para que decidam se
+realizarão aporte adicional de recursos para o reenquadramento do Fundo ao Índice de
+Subordinação Mínimo, mediante a emissão, subscrição e integralização de novas Cotas
+Subordinadas.
+17.1.4. Caso os titulares das Cotas Subordinadas decidam que não realizarão o aporte
+adicional de recursos mencionado no item 17.1.3 acima, ou não enviem resposta à
+Administradora em 15 (quinze) dias contados da comunicação da Administradora prevista em tal
+item, a Administradora convocará a Assembleia Geral para deliberação sobre Evento de Avaliação.
+18. DESPESAS E ENCARGOS DO FUNDO
+22
+
+[PAGINA 23]
+18.1. Constituem despesas e encargos do Fundo, além da Taxa de Administração,
+conforme cláusula 7 deste Regulamento:
+(a) taxas, impostos ou contribuições federais, estaduais, municipais ou autárquicas, que
+recaiam ou venham a recair sobre os bens, direitos e obrigações do Fundo;
+(b) despesas com impressão, expedição e publicação de relatórios, formulários e informações
+periódicas, previstas no presente Regulamento ou na regulamentação pertinente;
+(c) despesas com correspondências de interesse do Fundo, inclusive comunicações aos
+Cotistas;
+(d) honorários e despesas do auditor encarregado da revisão das demonstrações financeiras
+e das contas do Fundo, e da análise de sua situação e da atuação da Administradora;
+(e) emolumentos e comissões pagas sobre as operações do Fundo;
+(f) honorários de advogados, custas e despesas correlatas feitas em defesa dos interesses
+do Fundo, em juízo ou fora dele, inclusive o valor da condenação, caso o mesmo venha
+a ser vencido;
+(g) quaisquer despesas inerentes à constituição ou à liquidação do Fundo ou à realização da
+Assembleia Geral, incluindo, sem a tanto se limitar, custos relacionados à distribuição das
+Cotas;
+(h) taxas de custódia de ativos do Fundo;
+(i) contribuição anual devida à bolsa de valores ou à entidade de mercado de balcão
+organizado em que o Fundo tenha as Cotas admitidas à negociação, se aplicável;
+(j) despesas com a contratação de agência classificadora de risco, se aplicável;
+(k) despesas com profissional especialmente contratado para zelar pelos interesses dos
+Cotistas; e
+(l) despesas com a contratação do agente de cobrança, quando aplicável.
+18.1.1. Quaisquer despesas não previstas no item 18.1 acima como encargos do Fundo
+deverão correr por conta da Administradora.
+19. ASSEMBLEIA GERAL
+19.1. É da competência privativa da Assembleia Geral:
+23
+
+[PAGINA 24]
+(a) tomar anualmente, no prazo máximo de 4 (quatro) meses após o encerramento do
+exercício social, as contas do Fundo e deliberar sobre suas demonstrações financeiras;
+(b) alterar o presente Regulamento;
+(c) deliberar sobre a substituição da Gestora;
+(d) deliberar sobre a substituição da Administradora e do Custodiante;
+(e) deliberar sobre a elevação da Taxa de Administração, inclusive na hipótese de
+restabelecimento de remuneração que tenha sido objeto de redução;
+(f) deliberar sobre a incorporação, a fusão, a cisão ou a liquidação do Fundo; e
+(g) deliberar se um Evento de Avaliação constitui um Evento de Liquidação.
+19.1.1. O presente Regulamento poderá ser alterado, em consequência de normas legais
+ou regulamentares ou de determinação da CVM, independentemente de realização da Assembleia
+Geral, hipótese em que deverá ser providenciada, no prazo máximo de 30 (trinta) dias, a
+divulgação de tal fato aos Cotistas.
+19.2. Além da reunião anual para prestação de contas, a Assembleia Geral poderá se
+reunir por convocação da Administradora ou de Cotistas representando, no mínimo, 5% (cinco
+por cento) do total das Cotas em circulação.
+19.3. A convocação da Assembleia Geral será feita pela Administradora, por meio de
+anúncio publicado no jornal utilizado para divulgação das informações do Fundo, carta, com aviso
+de recebimento, endereçada a cada Cotista ou correio eletrônico, devendo constar da convocação
+o dia, a hora e o local de realização da Assembleia Geral, bem como os assuntos a serem nela
+tratados.
+19.3.1. A convocação da Assembleia Geral deverá ser feita com, no mínimo, 10 (dez)
+dias de antecedência, contado o prazo da data de publicação do anúncio ou de envio da carta
+com aviso de recebimento ou do correio eletrônico.
+19.3.2. Não se realizando a Assembleia Geral, deverá ser publicado anúncio de 2ª
+(segunda) convocação ou, novamente, providenciado o envio da carta com aviso de recebimento
+ou do correio eletrônico, com antecedência mínima de 5 (cinco) dias.
+19.3.3. Para efeito do disposto no item 19.3.2 acima, admite-se que a 2ª (segunda)
+convocação da Assembleia Geral seja providenciada juntamente com a publicação do anúncio ou
+com o envio da carta com aviso de recebimento ou do correio eletrônico, referente à 1ª (primeira)
+convocação.
+24
+
+[PAGINA 25]
+19.3.4. Salvo motivo de força maior, a Assembleia Geral deverá se realizar no local onde
+a Administradora tiver sede. No entanto, quando se efetuar em outro local, a convocação deverá
+indicar, com clareza, o lugar da reunião, que, em nenhum caso, poderá se realizar fora da
+localidade da sede da Administradora.
+19.3.5. Independentemente das formalidades previstas acima, será considerada regular
+a Assembleia Geral a que comparecerem todos os Cotistas.
+19.4. As Assembleias Gerais serão instaladas com a presença de pelo menos 1 (um)
+Cotista.
+19.5. A cada Cota corresponde 1 (um) voto na Assembleia Geral.
+19.5.1. Somente podem votar na Assembleia Geral os Cotistas, seus representantes
+legais ou procuradores legalmente constituídos há menos de 1 (um) ano.
+19.5.2. Não têm direito a voto na Assembleia Geral a Administradora, o Gestor, o
+Custodiante e seus sócios/acionistas e empregados.
+19.6. Na Assembleia Geral a ser instalada com a presença de pelo menos um Cotista,
+as deliberações serão tomadas pelo critério da maioria de Cotas dos Cotistas presentes,
+correspondendo a cada Cota um voto, ressalvado o disposto no item 19.7 abaixo.
+19.7. As deliberações relativas às matérias previstas no item 19.1, (d), (e) e (f) deste
+Regulamento serão tomadas em primeira convocação pela maioria das Cotas emitidas e, em
+segunda convocação, pela maioria das Cotas dos presentes. A alteração das características,
+vantagens, direitos e obrigações das Cotas Subordinadas dependerão da aprovação dos titulares
+da totalidade das Cotas Subordinadas, com exceção da redução do percentual do Índice de
+Subordinação Mínimo que também deverá ser aprovado pelos titulares das Cotas Seniores.
+19.8. As decisões da Assembleia Geral deverão ser divulgadas aos Cotistas no prazo
+máximo de 30 (trinta) dias de sua realização.
+19.8.1. A divulgação referida no item 19.8 acima deverá ser providenciada por meio de
+anúncio publicado no jornal utilizado para a divulgação das informações do Fundo, carta, com
+aviso de recebimento, endereçada a cada Cotista ou correio eletrônico.
+19.9. A Assembleia Geral pode, a qualquer momento, nomear um ou mais
+representantes para exercerem as funções de fiscalização e de controle gerencial das aplicações
+do Fundo, em defesa dos direitos e dos interesses dos Cotistas.
+19.10. Somente pode exercer as funções de representante de Cotistas pessoa física ou
+jurídica que atenda aos seguintes requisitos:
+25
+
+[PAGINA 26]
+(a) ser Cotista ou profissional especialmente contratado para zelar pelos interesses dos
+Cotistas;
+(b) não exercer cargo ou função na Administradora, em seu controlador, em sociedades por
+ela direta ou indiretamente controladas e em coligadas ou outras sociedades sob controle
+comum; e
+(c) não exercer cargo em empresa cedente de direitos creditórios integrantes da carteira dos
+FIDCs.
+20. INFORMAÇÕES OBRIGATÓRIAS E PERIÓDICAS
+20.1. A Administradora deverá prestar, na forma e dentro dos prazos estabelecidos,
+todas as informações obrigatórias e periódicas constantes da Instrução CVM nº 356, sem prejuízo
+do disposto nas demais normas aplicáveis e neste Regulamento, notadamente na presente
+cláusula 20.
+20.2. A Administradora deverá elaborar demonstrativo trimestral, nos termos exigidos
+pelo artigo 8º, §3º, da Instrução CVM nº 356.
+20.3. A Administradora deverá divulgar aos Cotistas até o 10º (décimo) dia após o
+encerramento de cada mês, além de manter disponíveis em sua sede e dependências, bem como
+na sede das instituições responsáveis pela colocação das Cotas, o valor do Patrimônio Líquido, o
+valor das Cotas, as rentabilidades acumuladas no mês e no ano civil a que se referirem, e os
+relatórios de agência classificadora de risco, se aplicável.
+20.4. A Administradora é obrigada a divulgar, ampla e imediatamente, qualquer ato ou
+fato relevante relativo ao Fundo, de modo a garantir, a todos os Cotistas, acesso às informações
+que possam, direta ou indiretamente, influir na decisão quanto à sua permanência no Fundo.
+20.4.1. Sem prejuízo de outras ocorrências relativas ao Fundo, são exemplos de fatos
+relevantes os seguintes: (a) conforme aplicável, a alteração da classificação de risco das Cotas;
+(b) a substituição da Gestora ou do Custodiante; (c) a ocorrência de eventos que afetem ou
+possam afetar os critérios de composição e os limites de diversificação da carteira do Fundo, bem
+como o seu comportamento no que se refere ao seu histórico de pagamentos; e (d) a ocorrência
+de atrasos na distribuição de rendimentos aos Cotistas.
+20.5. A Administradora deve, no prazo máximo de 10 (dez) dias após o encerramento
+de cada mês, colocar à disposição dos Cotistas, em sua sede e dependências, informações sobre:
+i. o número de Cotas de propriedade de cada Cotista e o respectivo valor;
+ii. a rentabilidade do Fundo, com base nos dados relativos ao último dia do mês; e
+iii. o comportamento da carteira do Fundo, abrangendo, inclusive, dados sobre o
+desempenho esperado e o realizado
+26
+
+[PAGINA 27]
+20.6. A Administradora deverá enviar à CVM, por meio do Sistema de Envio de
+Documentos disponível no site da CVM, em até 90 (noventa) dias após o encerramento do
+exercício social ao qual se referirem, as demonstrações financeiras anuais do Fundo.
+21. DEMONSTRAÇÕES FINANCEIRAS
+21.1. As demonstrações financeiras anuais do Fundo estarão sujeitas às normas
+contábeis expedidas pela CVM e serão auditadas por auditor independente registrado na CVM.
+21.2. O Fundo terá escrituração contábil própria.
+21.3. O exercício social do Fundo terá duração de 1 (um) ano e encerrar-se-á em
+dezembro de cada ano.
+22. PUBLICAÇÕES
+22.1. Todas as publicações mencionadas neste Regulamento serão feitas no site da
+Administradora e na página do Fundo no site da CVM.
+22.1.1. A Administradora poderá, a seu exclusivo critério, sem a necessidade de
+convocação da Assembleia Geral e alteração do presente Regulamento, alterar o periódico
+utilizado para efetuar as publicações relativas ao Fundo, devendo, nesse caso, informar
+previamente aos Cotistas sobre essa alteração por meio de publicação no jornal então utilizado,
+carta, com aviso de recebimento, endereçada a cada Cotista ou correio eletrônico.
+22.2. Para fins do disposto neste Regulamento, considera-se o correio eletrônico como
+uma forma de correspondência válida nas comunicações entre a Administradora, a Gestora, o
+Custodiante e os Cotistas.
+23. LIQUIDAÇÃO DO FUNDO, EVENTOS DE AVALIAÇÃO E EVENTOS DE
+LIQUIDAÇÃO.
+23.1. O Fundo poderá ser liquidado por deliberação da Assembleia Geral, convocada
+especialmente para esse fim.
+23.2. Serão considerados Eventos de Avaliação quaisquer das seguintes hipóteses:
+(a) Desenquadramento das Reservas de Caixa por mais de 60 (sessenta) dias consecutivos;
+(b) Descumprimento, pela Administradora, pela Gestora e/ou Custodiante, de seus deveres
+e obrigações estabelecidos no Regulamento, desde que, notificado por qualquer um deles
+para sanar ou justificar o descumprimento, não o faça no prazo de 05 (cinco) Dias Úteis
+contado do recebimento da referida notificação;
+27
+
+[PAGINA 28]
+(c) Renúncia de qualquer prestador de serviços contratado para prestar serviços para o
+Fundo;
+(d) Manutenção do Patrimônio Líquido médio do Fundo inferior a R$500.000,00 (quinhentos
+mil reais) por período de 3 (três) meses consecutivos; e
+(e) Não atendimento do Índice de Subordinação Mínimo sem que tenha havido integralização
+adicional de Cotas Subordinadas para o reenquadramento do Fundo dentro do prazo
+estabelecido neste Regulamento.
+23.2.1. Na ocorrência de um Evento de Avaliação, a Administradora imediatamente
+convocará a Assembleia Geral para deliberar se tal Evento de Avaliação deve ser considerado um
+Evento de Liquidação.
+23.2.2. Caso a Assembleia Geral referida acima decida que determinado Evento de
+Avaliação deve ser considerado um Evento de Liquidação, deverão ser observados os
+procedimentos descritos no item 0 abaixo.
+23.2.3. Caso a Assembleia Geral referida anteriormente delibere que o Evento de
+Avaliação não constitui um Evento de Liquidação, a Administradora deverá adotar as medidas
+aprovadas pelos Cotistas na referida Assembleia Geral para manutenção das atividades regulares
+do Fundo, bem como para o saneamento do Evento de Avaliação, desde que tais medidas sejam
+passíveis de realização pela Administradora.
+23.3. Serão considerados Eventos de Liquidação quaisquer das seguintes hipóteses:
+(a) por deliberação da Assembleia Geral;
+(b) caso seja deliberado, em Assembleia Geral, que um Evento de Avaliação constitui um
+Evento de Liquidação; e
+(c) por determinação da CVM, em caso de descumprimento de disposição legal ou
+regulamentar.
+23.3.1. Na hipótese de ocorrência de qualquer Evento de Liquidação, a Administradora
+imediatamente convocará a Assembleia Geral para deliberar sobre a liquidação do Fundo, bem
+como os procedimentos a ela relativos.
+23.3.2. Não sendo instalada a Assembleia Geral em 1ª (primeira) convocação, por falta
+de quórum, a Administradora deverá dar início aos procedimentos de liquidação do Fundo, de
+acordo com o disposto nesta cláusula 23.
+23.3.3. Na hipótese de a Assembleia Geral decidir pela não liquidação do Fundo, os
+Cotistas detentores de Cotas Seniores dissidentes terão a faculdade de solicitar o resgate de suas
+Cotas, observado o que for definido na Assembleia Geral e o disposto no presente Regulamento.
+28
+
+[PAGINA 29]
+23.4. Caso a Assembleia Geral confirme a liquidação do Fundo, as Cotas serão
+resgatadas, em moeda corrente nacional, observados os seguintes procedimentos:
+(a) o Fundo não adquirirá novas Cotas de FIDCs e deverá resgatar ou alienar as Cotas de
+FIDCs e os Ativos Financeiros integrantes da sua carteira, adotando-se as medidas
+prudenciais necessárias para que o resgate ou a alienação das Cotas de FIDCs e dos
+Ativos Financeiros não afete a sua rentabilidade esperada; e
+(b) após o pagamento ou o provisionamento das despesas e dos encargos do Fundo, todas
+as Disponibilidades e os pagamentos recebidos, referentes às cotas de FIDCs e aos Ativos
+Financeiros integrantes da carteira do Fundo, deverão ser destinados para pagamento do
+resgate das Cotas observando a ordem de alocação dos recursos prevista na cláusula 24
+deste Regulamento.
+23.5. Caso, em até 180 (cento e oitenta) dias contados da ocorrência de qualquer
+Evento de Liquidação, a totalidade das Cotas ainda não tenha sido resgatada, as Cotas em
+circulação poderão ser resgatadas mediante a dação em pagamento das cotas dos FIDC e dos
+Ativos Financeiros integrantes da carteira do Fundo.
+23.6. A Assembleia Geral que confirmar a liquidação do Fundo deverá deliberar sobre
+os procedimentos de dação em pagamento das cotas de FIDC e dos Ativos Financeiros integrantes
+da carteira do Fundo, devendo ser observada as regras de subordinação dispostas neste
+Regulamento.
+23.6.1. Na hipótese de a Assembleia Geral não chegar a um acordo referente aos
+procedimentos de dação em pagamento das Cotas de FIDCs e dos Ativos Financeiros, as Cotas
+de FIDCs e os Ativos Financeiros serão dados em pagamento aos titulares das Cotas, até o limite
+do valor destas mediante a constituição de condomínios, cuja fração ideal de cada Cotista será
+calculada em função do valor total das Cotas da respectiva classe em circulação, tendo-se como
+referência para definição do valor das Cotas a data em que foi decidida a liquidação do Fundo.
+23.6.2. Observados tais procedimentos, a Administradora estará desobrigada em relação
+às responsabilidades estabelecidas no presente Regulamento, ficando autorizada a liquidar o
+Fundo perante as autoridades competentes.
+23.6.3. A Administradora deverá notificar os Cotistas, se for o caso, (a) para que elejam
+administradores para os condomínios referidos no item 23.6.1 acima, na forma do artigo 1.323
+do Código Civil; e (b) informando a proporção de Cotas de FIDCs e Ativos Financeiros a que cada
+Cotista terá direito, sem que isso represente qualquer responsabilidade da Administradora
+perante os Cotistas após a constituição dos condomínios.
+23.6.4. Caso os Cotistas não procedam à eleição dos administradores dos condomínios
+tratados no item 23.6.1. acima, essa função será exercida pelo Cotista que detiver a maior
+quantidade de Cotas da respectica classe.
+29
+
+[PAGINA 30]
+24. ORDEM DE ALOCAÇÃO DOS RECURSOS
+24.1. A partir da 1ª (primeira) Data de Integralização Inicial e até a liquidação do
+Fundo, sempre preservada a manutenção de sua boa ordem legal, administrativa e operacional,
+a Administradora se obriga a alocar os recursos decorrentes da integralização das Cotas e do
+pagamento das Cotas de FIDCs e dos Ativos Financeiros integrantes da carteira do Fundo, na
+seguinte ordem:
+(a) pagamento das despesas e dos encargos do Fundo, devidos nos termos do presente
+Regulamento e da legislação aplicável;
+(b) recomposição das Reservas de Caixa;
+(c) pagamento da amortização ou, conforme o caso, do resgate das Cotas Seniores,
+observados os termos e condições deste Regulamento;
+(d) recompoisção da Reserva de Amortização;
+(e) pagamento da amortização ou, conforme o caso, do resgate das Cotas Subordinadas,
+observados os termos e condições deste Regulamento; e
+(g) aquisição de novas Cotas de FIDCs e Ativos Financeiros.
+25. FORO
+25.1. Fica eleito o foro da cidade de São Paulo, Estado de São Paulo, para dirimir
+quaisquer questões oriundas do presente Regulamento, com expressa renúncia de qualquer
+outro, por mais privilegiado que possa ser para quaisquer ações nos processos judiciais relativos
+ao Fundo ou a questões decorrentes deste Regulamento.
+MASTER S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS
+30
+
+[PAGINA 31]
+ANEXO I
+GLOSSÁRIO DOS PRINCIPAIS TERMOS E EXPRESSÕES UTILIZADOS NO
+REGULAMENTO DO KATCH FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE
+INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS
+“Administradora” MASTER S.A. CORRETORA DE CÂMBIO,
+TÍTULOS E VALORES MOBILIÁRIOS, com
+sede na Cidade do Rio de Janeiro, Estado do
+Rio de Janeiro, na Praia de Botafogo, nº 228,
+Sala 1702 – Botafogo - CEP 22250-906,
+inscrita no CNPJ/MF sob nº 33.886.862/0001-
+12, devidamente autorizada à prestação dos
+serviços de administração de carteira de
+títulos e valores mobiliários através do Ato
+Declaratório nº 1569, de 11 de janeiro de
+1991.
+“Alocação Mínima” Percentual mínimo de 95% (noventa e cinco
+por cento) do Patrimônio Líquido a ser
+mantido em Cotas De FIDCs.
+“Assembleia Geral” Assembleia Geral de Cotistas, ordinária ou
+extraordinária.
+“Ativos Financeiros” Ativos indicados no item 10.5 do
+Regulamento, que poderão compor o
+Patrimônio Líquido.
+“B3” B3 S.A. – Brasil, Bolsa, Balcão.
+“BACEN” Banco Central do Brasil.
+“Cotas” As cotas emitidas pelo Fundo, nos termos do
+Regulamento, as quais estão divididas em
+diferentes classes, quais sejam Cotas
+Seniores e Cotas Subordinadas.
+“Cotas Seniores” São as cotas da classe sênior emitidas pelo
+Fundo, nos termos do Regulamento.
+31
+
+[PAGINA 32]
+“Cotas Subordinadas” São as cotas das classes subordinadas
+emitidas pelo Fundo, nos termos do
+Regulamento.
+“Cotas de FIDC ou FIDCs” São as cotas de quaisquer classes ou séries,
+conforme aplicável, emitidas por fundos de
+investimento em dirietos creditórios ou
+fundos de investimento em direitos creditórios
+não padronizados, alvos de investimento pelo
+Fundo.
+“Cotistas” Os titulares das Cotas.
+“Costias Seniores” São os titulares de Cotas Seniores.
+“Cotista Subordinados” São os titulares de Cotas Subordinadas.
+“Custodiante” MASTER S.A. CORRETORA DE CÂMBIO,
+TÍTULOS E VALORES MOBILIÁRIOS, com
+sede na Cidade do Rio de Janeiro, Estado do
+Rio de Janeiro, na Praia de Botafogo, nº 228,
+Sala 1702 – Botafogo - CEP 22250-906,
+inscrita no CNPJ/MF sob nº 33.886.862/0001-
+12, devidamente autorizada à prestação dos
+serviços de administração de carteira de
+títulos e valores mobiliários através do Ato
+Declaratório nº 1569, de 11 de janeiro de
+1991.
+“CVM” Comissão de Valores Mobiliários.
+“Data de Integralização Inicial” Data da 1ª (primeira) integralização de Cotas.
+“Dia Útil” Qualquer dia que não seja sábado, domingo,
+feriado nacional ou, ainda, dia em que, por
+qualquer motivo, não houver expediente
+bancário na localidade da sede do
+Custodiante ou não funcionar o mercado
+financeiro em âmbito nacional.
+“Disponibilidades”
+Recursos em caixa ou em Ativos Financeiros
+de liquidez diária.
+32
+
+[PAGINA 33]
+“Escriturador” PLANNER TRUSTEE DISTRIBUIDORA DE
+TÍTULOS E VALORES MOBILIÁRIOS
+LTDA., sociedade com sede na cidade de São
+Paulo, Estado de São Paulo, na Avenida
+Brigadeiro Faria Lima, 3.900, 10º andar, Itaim
+Bibi, inscrita no CNPJ/MF sob o n.º
+67.030.395/0001-46.
+“Eventos de Avaliação” Eventos definidos no Regulamento, cuja
+ocorrência enseja a imediata convocação da
+Assembleia Geral para deliberar se os
+mesmos deverão ser considerados Eventos de
+Liquidação.
+“Eventos de Liquidação” Eventos definidos no Regulamento, cuja
+ocorrência enseja a imediata convocação da
+Assembleia Geral para deliberar sobre a
+liquidação do Fundo, bem como os
+procedimentos a ela relativos.
+“FIDC ou FIDCs” Fundos de Investimento em Direitos
+Creditórios e Fundos de Investimentos em
+Direitos Creditórios Não Padronizados alvos
+de investimento pelo Fundo.
+Katch Fundo de Investimento em Cotas de
+“Fundo” Fundos de Investimento em Direitos
+Creditórios Não Padronizados.
+“Gestora” HARBOUR CAPITAL ADMINISTRADORA
+DE CARTEIRAS DE VALORES
+MOBILIÁRIOS LTDA., devidamente
+autorizado pela CVM, para o exercício
+profissional de administração de carteira de
+valores mobiliários, inscrita no CNPJ/MF sob o
+nº 36.040.900/0001-00, com sede na Avenida
+Carlos Gomes, nº 700, sala 914, Petrópolis –
+CEP 90480-000, Cidade de Porto Alegre,
+Estado do Rio Grande do Sul.
+“Indice de Subordinação” Relação entre o Patrimônio Líquido do Fundo
+e o valor das Cotas Seniores em circulação.
+33
+
+[PAGINA 34]
+“Indice de Subordinação Mínimo” Relação mínima entre o Patrimônio Líquido do
+Fundo e o valor das Cotas Seniores em
+circulação prevista no item 17.1.2 deste
+Regulamento.
+“Instrução CVM n° 356” A Instrução n° 356, de 17 de dezembro de
+2011, da Comissão de Valores Mobiliários,
+conforme alterada.
+“Instrução CVM n°444” A Instrução da CVM n.º 444, de 08 de
+dezembro de 2006, conforme alterada.
+“Investidores Profissionais” Conforme definidos no artigo 9º-A da
+Instrução CVM nº 539, de 13 de novembro de
+2013, conforme alterada.
+“Modelo de Termo de Adesão ao Regulamento e Modelo de Termo de Adesão ao Regulamento
+Ciência de Risco do Fundo” e Ciência de Risco do Fundo, conforme o
+Anexo IV ao Regulamento
+“Patrimônio Líquido” Patrimônio líquido do Fundo, conforme
+definido no item 16.3 deste Regulamento.
+“Regulamento” Regulamento do Fundo.
+“Reserva de Amortização” Reserva monetária a ser constituída pela
+Administradora para pagamento de
+amortizações e resgates de Cotas Seniores,
+nos termos do item 15.2 do Regulamento.
+“Reservas de Caixa” São a Reserva de Amortização e a Reserva de
+Despesas denominadas em conjunto.
+“Reserva de Despesa” Reserva monetária a ser constituída pela
+Administradora para pagamento de despesas
+e encargos do Fundo, nos termos do item
+15.1 deste Regulamento.
+“Suplemento” Documento elaborado nos moldes do Anexo
+II e do Anexo III do Regulamento, contendo
+as informações de emissão de cada série de
+Cotas Sêniores ou de cada emissão de Cotas
+Subordinadas.
+34
+
+[PAGINA 35]
+“Taxa de Administração” Remuneração devida pelo Fundo aos
+prestadores de serviços contratados nos
+termos do item 7.2. do Regulamento.
+ANEXO II
+MODELO DE SUPLEMENTO DAS COTAS SENIORES
+SUPLEMENTO DAS COTAS SENIORES DA [X]ª SÉRIE
+O presente documento constitui o suplemento nº [x] (“Suplemento”) referente às Cotas Seniores
+da [x]ª Série (“Cotas Seniores da [x]ª Série”) do KATCH FUNDO DE INVESTIMENTO EM COTAS
+DE FUNDOS DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS, inscrito no
+CNPJ/MF sob o nº 31.368.739/0001-84 (“Fundo”), com seu regulamento registrado sob o nº [x],
+no [x]º Cartório de Registro de Títulos e Documentos da Cidade de São Paulo, Estado de São
+Paulo, do qual este Suplemento é parte integrante (“Regulamento”), administrado pela MASTER
+S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS, com sede na Cidade do Rio
+de Janeiro, Estado do Rio de Janeiro, na Praia de Botafogo, nº 228, Sala 1702 – Botafogo - CEP
+22250-906, inscrita no CNPJ/MF sob nº 33.886.862/0001-12 (“Administradora”).
+1. Quantidade: Serão emitidas, nos termos deste Suplemento e do Regulamento, no máximo [x]
+([x]) Cotas Seniores da [x]ª Série no mínimo 1 (uma) Cota Senior, no valor de R$1.000,00 (um
+mil reais) cada na data da primeira integralização de Cotas Seniores emitidas pelo Fundo (“Data
+de 1ª Integralização”).
+2. Prazo da Oferta: As Cotas Seniores desta [x]ª Série serão ofertadas com esforços restritos, nos
+termos da Instrução Normativa CVM nº 476 de 16 de janeiro de 2009 (“ICVM 476”), conforme
+alterada, respeitando o prazo para subscrição determinado em referida ICVM 476.
+3. Da Subscrição e Integralização das Cotas Seniores da [x]ª Série: Na subscrição das Cotas
+Seniores da [x]ª Série em data diversa da Data de 1ª Integralização será utilizado o valor da
+Cota Sênior em vigor no próprio dia da efetiva disponibilidade dos recursos confiados pelo
+investidor ao Fundo, conforme disposto no Regulamento.
+4. Distribuição: A distribuição das Cotas Seniores desta [x]ª Série será realizada em regime de
+melhores esforços de colocação, de acordo com o procedimento de distribuição previsto na
+Instrução CVM nº 476, de 16 de janeiro de 2009, conforme alterada.
+5. Distribuidor: MASTER S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS, com
+sede na Cidade do Rio de Janeiro, Estado do Rio de Janeiro, na Praia de Botafogo, nº 228, Sala
+1702 – Botafogo - CEP 22250-906, inscrita no CNPJ/MF sob nº 33.886.862/0001-12.
+35
+
+[PAGINA 36]
+6. Da amortização e resgate das Cotas Seniores da [x]ª Série: As Cotas Seniores da [x]ª
+Série poderão ser amortizadas, a qualquer tempo, mediante deliberação da Assembleia Geral de
+Cotistas e serão resgatadas com a amortização integral de seu valor ou quando da liquidação do
+Fundo, conforme disposto no Regulamento.
+7. Termos definidos utilizados neste Suplemento terão o mesmo significado atribuído no
+Regulamento.
+8. O presente Suplemento, uma vez assinado pela Administradora, constituirá parte integrante do
+Regulamento e por ele será regido, devendo prevalecer as disposições do Regulamento em caso
+de qualquer conflito ou controvérsia em relação às disposições deste Suplemento.
+São Paulo, [x] de [x] de [x].
+MASTER S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS
+36
+
+[PAGINA 37]
+ANEXO III
+MODELO DE SUPLEMENTO DAS COTAS SUBORDINADAS
+SUPLEMENTO DAS COTAS SUBORDINADAS DA [X]ª EMISSÃO
+O presente documento constitui o suplemento nº [x] (“Suplemento”) referente às Cotas
+Subordinadas (“Cotas Subordinadas da [x]ª Emissão”) do KATCH FUNDO DE INVESTIMENTO EM
+COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS CREDITÓRIOS NÃO PADRONIZADOS,
+inscrito no CNPJ/MF sob o nº 31.368.739/0001-84 (“Fundo”), com seu regulamento registrado
+sob o nº [x], no [x]º Cartório de Registro de Títulos e Documentos da Cidade de São Paulo,
+Estado de São Paulo, do qual este Suplemento é parte integrante (“Regulamento”), administrado
+pela MASTER S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS, com sede na
+Cidade do Rio de Janeiro, Estado do Rio de Janeiro, na Praia de Botafogo, nº 228, Sala 1702 –
+Botafogo - CEP 22250-906, inscrita no CNPJ/MF sob nº 33.886.862/0001-12 (“Administradora”).
+1. Quantidade: Serão emitidas, nos termos deste Suplemento e do Regulamento, no máximo [x]
+([x]) Cotas Subordinadas da [x]ª Emissão e no mínimo 1 (uma) Cota Subordinada, no valor de
+R$1.000,00 (um mil reais) cada na data da primeira integralização de Cotas Subordinadas
+emitidas pelo Fundo (“Data de 1ª Integralização”).
+2. Prazo da Oferta: As Cotas Subordinadas desta [x]ª emissão serão ofertadas com esforços
+restritos, nos termos da Instrução Normativa CVM nº 476 de 16 de janeiro de 2009 (“ICVM 476”),
+conforme alterada, respeitando o prazo para subscrição determinado em referida ICVM 476.
+3. Da Subscrição e Integralização das Cotas Subordinadas da [x]ª Emissão: Na subscrição
+das Cotas Subordinadas da [x]ª Emissão em data diversa da Data de 1ª Integralização será
+utilizado o valor da Cota Subordinada em vigor no próprio dia da efetiva disponibilidade dos
+recursos confiados pelo investidor ao Fundo, conforme disposto no Regulamento.
+4. Distribuição: A distribuição das Cotas Subordinadas da 1ª Emissão do Fundo será realizada em
+regime de melhores esforços de colocação, de acordo com o procedimento de distribuição
+previsto na Instrução CVM nº 476, de 16 de janeiro de 2009, conforme alterada.
+5. Distribuidor: MASTER S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS, com
+sede na Cidade do Rio de Janeiro, Estado do Rio de Janeiro, na Praia de Botafogo, nº 228, Sala
+1702 – Botafogo - CEP 22250-906, inscrita no CNPJ/MF sob nº 33.886.862/0001-12.
+6. Da amortização e resgate das Cotas Subordinadas da [x]ª Emissão: As Cotas
+37
+
+[PAGINA 38]
+Subordinadas da [x]ª Emissão poderão ser amortizadas, a qualquer tempo, mediante deliberação
+da Assembleia Geral de Cotistas e serão resgatadas com a amortização integral de seu valor ou
+quando da liquidação do Fundo, conforme disposto no Regulamento.
+7. Termos definidos utilizados neste Suplemento terão o mesmo significado atribuído no
+Regulamento.
+8. O presente Suplemento, uma vez assinado pela Administradora, constituirá parte integrante do
+Regulamento e por ele será regido, devendo prevalecer as disposições do Regulamento em caso
+de qualquer conflito ou controvérsia em relação às disposições deste Suplemento.
+São Paulo, [x] de [x] de [x].
+MASTER S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS
+Testemunhas:
+1. _______________________ 2. ____________________________
+Nome: Nome:
+RG: RG:
+C.P.F.: C.P.F.:
+38
+
+[PAGINA 39]
+ANEXO IV
+MODELO DE TERMO DE ADESÃO AO REGULAMENTO E CIÊNCIA DE RISCO DO KATCH
+FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS NÃO PADRONIZADOS
+NOME/RAZÃO SOCIAL DO COTISTA: CPF/CNPJ:
+[•] [•]
+Nº DO BANCO: Nº DA AGÊNCIA: Nº DA CONTA: VALOR (R$):
+[•] [•] [•] [•]
+E-mail para comunicações do Fundo: [•]
+Na qualidade de subscritor de cotas de emissão do Katch Fundo de Investimento em Cotas
+de Fundo de Investimento em Direitos Creditórios (“Fundo”), administrado por MASTER
+S.A. CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS, com sede na Cidade
+do Rio de Janeiro, Estado do Rio de Janeiro, na Praia de Botafogo, nº 228, Sala 1702 – Botafogo
+- CEP 22250-906, inscrita no CNPJ/MF sob nº 33.886.862/0001-12, devidamente autorizada à
+prestação dos serviços de administração de carteira de títulos e valores mobiliários por meio do
+Ato Declaratório nº 13.690, expedido em 04 de junho de 2014, para o exercício profissional de
+administração de carteira (“Administradora”), venho, por meio do presente Termo de Adesão ao
+Regulamento e Ciência de Risco, em atendimento ao disposto no artigo 23, parágrafo primeiro
+da Instrução n° 356, de 17 de dezembro de 2001, conforme alterada (“Instrução CVM nº
+356/01”), expedida pela Comissão de Valores Mobiliários (“CVM”) aderir, expressamente, aos
+termos do regulamento (“Regulamento”) do Fundo, cujo conteúdo declaro conhecer e aceitar
+integralmente. Adicionalmente venho declarar o quanto segue:
+1.1. Recebi, no ato da minha primeira subscrição de cotas do Fundo (“Cotas”), o regulamento do
+Fundo (“Regulamento”), tendo lido e entendido seu inteiro teor, sendo que, por meio deste,
+concordo e manifesto, expressamente, minha adesão, irrevogável e irretratável, sem quaisquer
+restrições, a todos os seus termos, cláusulas e condições;
+1.2. Sou investidor profissional para os fins de que trata a Instrução CVM nº 539/13, sendo
+elegível, portanto, para investir no Fundo, e tenho ciência da necessidade da manutenção da
+minha condição de investidor profissional para permanência no Fundo. Nesse sentido, assino a
+Declaração de Condição de Investidor Profissional, nos termos do artigo 9º-A da Instrução CVM
+nº 539/13, cujo modelo constitui o Anexo A deste Termo de Adesão. Ademais, comprometo‐me
+39
+
+[PAGINA 40]
+a comunicar à Administradora, imediatamente, qualquer alteração na minha condição de
+investidor profissional, durante o período em que permanecer como Cotista do Fundo;
+1.3. Tenho ciência e bom entendimento dos objetivos do Fundo, de sua Política de Investimento,
+da composição da Carteira de investimento do Fundo, da Taxa de Administração devida à
+Administradora, dos riscos aos quais o Fundo e, consequentemente, os meus investimentos estão
+sujeitos, bem como da possibilidade de perda de parte ou da totalidade do capital por mim
+investido e ocorrência de patrimônio líquido negativo do Fundo, quando terei a obrigação de
+aportar recursos adicionais no Fundo, mediante subscrição e integralização de novas cotas;
+1.4. A Política de Investimento do Fundo e os riscos aos quais o Fundo e os meus investimentos
+estão sujeitos estão de acordo com a minha situação financeira, o meu perfil de risco e a minha
+estratégia de investimento;
+1.5. Tenho ciência de que a existência de rentabilidade/desempenho de outros fundos de
+investimento em cotas de fundos de investimento em direitos creditórios não representam
+garantia de resultados futuros do Fundo;
+1.6. Tenho ciência de que o Fundo e suas cotas não possuem classificação de risco e que essas
+não poderão ser objeto de transferência ou negociação no mercado secundário, salvo nas
+exceções permitidas pela regulamentação em vigor;
+1.7. Tenho pleno conhecimento das disposições da Lei nº 9.613/98 e legislação complementar,
+estando ciente de que as aplicações em cotas de fundos de investimento estão sujeitas a controle
+do BACEN e da CVM, que podem solicitar informações sobre as movimentações de recursos
+realizadas pelos Cotistas de fundos de investimento;
+1.8. Obrigo‐me a manter minha documentação pessoal atualizada, de acordo com as regras
+vigentes, estando ciente de que a Administradora não poderá realizar o pagamento de
+resgates/amortizações de Cotas de minha titularidade, em caso de omissão ou irregularidade
+dessa documentação;
+1.9. Obrigo‐me a manter atualizados os meus dados cadastrais, necessários para as
+comunicações previstas no Regulamento;
+1.10. Obrigo‐me a prestar à Administradora quaisquer informações adicionais consideradas
+relevantes para justificar movimentações financeiras por mim solicitadas;
+1.11. Tenho ciência de que o objetivo do Fundo não representa garantia de rentabilidade;
+1.12. Certifico que os recursos que serão utilizados na integralização das Cotas não serão oriundos
+de quaisquer práticas que possam ser consideradas como crimes previstos na legislação relativa
+à política de prevenção e combate à lavagem de dinheiro;
+40
+
+[PAGINA 41]
+1.13. Tenho ciência e estou de acordo com o fato de que a carteira de investimentos do Fundo
+será gerida pela HARBOUR CAPITAL ADMINISTRADORA DE CARTEIRAS DE VALORES
+MOBILIÁRIOS LTDA.
+1.14. Tenho ciência de que poderá haver necessidade de aportes adicionais de recursos no Fundo
+mediante a subscrição e integralização de novas cotas;
+1.15. Tenho ciência de que as operações do Fundo não contam com a garantia da Administradora,
+da Gestora, do Custodiante, bem como de qualquer mecanismo de seguro ou, ainda, do Fundo
+Garantidor de Créditos – FGC;
+1.16. Tenho ciência da possibilidade de alteração do Regulamento em decorrência de normas
+legais ou regulamentares, ou de determinação da CVM, independentemente de realização de
+Assembleia Geral, nos termos do artigo 25, parágrafo único, da Instrução CVM 356/01;
+1.17. Tenho ciência de que as informações relevantes do Fundo serão divulgadas por meio de
+carta enviada aos Cotistas, com aviso de recebimento, ou correio eletrônico, sendo que tais
+informações deverão ser mantidas disponíveis para os Cotistas na sede da Administradora e nas
+instituições que coloquem Cotas do Fundo, se for o caso;
+1.18. Tenho ciência de que a Administradora, a Gestora e/ou o Custodiante do Fundo não se
+responsabilizarão por eventuais perdas que o Fundo venha a apresentar em decorrência de sua
+Política de Investimento, bem como em razão dos riscos inerentes à natureza do Fundo, inclusive
+aqueles descritos, de forma não taxativa, no Capítulo Onze do Regulamento;
+1.19. Reconheço a validade das ordens solicitadas via e‐mail;
+1.20. Reconheço minha inteira e exclusiva responsabilidade sobre as ordens via e‐mail, isentando
+desde já a Administradora de quaisquer responsabilidades, custos, encargos e despesas advindos
+de reclamações ou litígios de qualquer natureza, referentes ou decorrentes da execução das
+referidas ordens;
+1.21. Responsabilizo‐me pela veracidade das declarações aqui prestadas, bem como por ressarcir
+a Administradora de quaisquer prejuízos (incluindo perdas e danos) decorrentes de eventual
+falsidade, inexatidão ou imprecisão das referidas declarações; e
+1.22. Conforme disposto no artigo 60 da Instrução CVM 356/01, admito a utilização de correio
+eletrônico como forma de correspondência válida nas comunicações pela Administradora,
+autorizando o envio ao e-mail cadastrado acima.
+Todos os termos e expressões, em sua forma singular ou plural, utilizados no presente Termo de
+Adesão ao Regulamento e Ciência de Risco e nele não definidos têm o mesmo significado que
+lhes é atribuído no Regulamento.
+[Data e Local]
+41
+
+[PAGINA 42]
+Denominação social do Investidor:
+[nomes e cargos dos representantes legais]
+Anexo ao Termo de Adesão ao Regulamento e Ciência de Risco
+MODELO DE DECLARAÇÃO DA CONDIÇÃO DE INVESTIDOR PROFISSIONAL
+[NOME DO SUBSCRITOR PESSOA JURÍDICA], com sede na Cidade de [x], Estado de [x],
+na [x], inscrita no CNPJ/MF sob nº [x], neste ato representada nos termos do seu [Contrato
+Social/Estatuto Social] ou [NOME E QUALIFICAÇÃO DO SUBSCRITOR PESSOA FÍSICA], portador
+da Cédula de Identidade R.G. n° [x] [órgão expedidor], inscrito no CPF/MF sob n° [x], domiciliado
+na Cidade de [x], Estado de [x], na [x], ao assinar este termo, afirma(o) minha condição de
+investidor profissional nos termos do Artigo 9-A da Instrução da Comissão de Valores Mobiliários
+(“CVM”) nº 539, de 13 de novembro de 2013, conforme alterada (“Investidor Profissional”), e
+declara(o) possuir conhecimento sobre o mercado financeiro e de capitais suficiente para: (i) que
+não me sejam aplicáveis um conjunto de proteções legais e regulamentares conferidas aos
+demais investidores; e (ii) investir no Katch Fundo de Investimento em Cotas de Fundos de
+Investimento em Direitos Creditórios (“Fundo”). Como Investidor Profissional, atesto ser capaz
+de entender e ponderar os riscos financeiros relacionados à aplicação de meus recursos em
+valores mobiliários que só podem ser adquiridos por investidores profissionais.
+Como Investidor Profissional, atesto ser capaz de entender e ponderar os riscos financeiros
+relacionados à aplicação de meus recursos em valores mobiliários que só podem ser adquiridos
+por investidores profissionais.
+Declaro, sob as penas da lei, que sou instituição financeira autorizada a funcionar pelo
+BACEN.
+[Data e Local],
+Denominação social do Investidor:
+[nomes e cargos dos representantes legais]
+CNPJ
+42
+

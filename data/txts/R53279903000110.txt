@@ -1,0 +1,2128 @@
+[PAGINA 1]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+PARTE GERAL
+CAPÍTULO 1 – FUNDO
+1.1 CUMARI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+RESPONSABILIDADE LIMITADA (“FUNDO”), regido pela Lei nº 10.406, de 10 de
+janeiro de 2002, conforme alterada (“Código Civil”), pela parte geral e o Anexo
+Normativo II da Resolução nº 175, de 23 de dezembro de 2022, conforme alterada,
+da Comissão de Valores Mobiliários (respectivamente, “Resolução 175” e “CVM”),
+terá como principais características:
+Classe de Cotas Classe única.
+Prazo de Duração Indeterminado
+BTG Pactual Serviços Financeiros S.A. Distribuidora de
+Títulos e Valores Mobiliários, instituição financeira, com sede na
+Cidade e Estado do Rio de Janeiro, na Praia de Botafogo, nº 501,
+5º andar (parte), Torre Corcovado, Botafogo, CEP 22250-040,
+ADMINISTRADOR
+inscrita no CNPJ sob o nº 59.281.253/0001-23 e credenciada
+como administradora de carteira, de acordo com o Ato
+Declaratório CVM nº 8.695, de 20 de março de 2006
+(“ADMINISTRADOR”).
+Radix Portfolio Gestão de Investimentos Ltda., com sede na
+Cidade de São Paulo e Estado de São Paulo, localizado à Rua
+Cardeal Arcoverde 2365, Conjunto 71, Pinheiros, inscrita no CNPJ
+sob o nº 28.381.802/0001-08, devidamente autorizado à
+prestação dos serviços de administração de carteira de títulos e
+GESTOR
+valores mobiliários por meio do Ato Declaratório nº 18.419,
+expedido pela CVM em 9 de fevereiro de 2021, com sede na
+Cidade de São Paulo e Estado de São Paulo, na Rua Cardeal
+Arcoverde 2365, Conjunto 71, Pinheiros, (“GESTOR” e, quando
+referido conjuntamente e indistintamente com o
+ADMINISTRADOR, os “Prestadores de Serviços Essenciais”).
+Foro Aplicável Foro da Cidade de São Paulo, Estado de São Paulo.
+Encerramento do Último dia do mês de dezembro de cada ano.
+Exercício Social
+1.2 Este regulamento é composto por esta parte Geral, um ou mais anexos, conforme o
+número de classes aqui previsto (respectivamente, “Regulamento”, “Parte Geral” e
+“Anexos”).
+BTG Pactual
+1
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 2]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Denominação da Classe Anexo
+Cotas de Classe Única Anexo I
+1.3 O Anexo de cada classe de cotas, conforme aplicável, dispõe, sem prejuízo de outros
+requisitos e informações previstos na regulamentação, sobre as respectivas: (i)
+características gerais, incluindo a indicação dos demais prestadores de serviços; (ii)
+responsabilidade dos cotistas e regime de insolvência; (iii) condições de resgate e
+amortização; (iv) ordem de alocação de recursos; (v) Assembleia Especial de Cotistas
+e demais procedimentos aplicáveis às manifestações de vontade dos cotistas; (vi)
+remuneração dos prestadores de serviços; (vii) política de investimento e composição
+e diversificação da carteira; (viii) eventos de liquidação e liquidação antecipada da
+classe; (ix) origem dos direitos creditórios; (x) critérios de elegibilidade; (xi) custos
+referentes à defesa dos interesses de cada classe de cotas; e (xii) fatores de risco.
+CAPÍTULO 2 – RESPONSABILIDADE DOS PRESTADORES DE SERVIÇOS ESSENCIAIS
+E DEMAIS PRESTADORES DE SERVIÇOS DO FUNDO
+2.1 Os Prestadores de Serviços Essenciais e demais prestadores de serviços do FUNDO
+respondem perante a CVM, nas suas respectivas esferas de atuação, por seus
+próprios atos e omissões contrários à lei, ao Regulamento ou à regulamentação
+vigente, sem prejuízo do exercício do dever de fiscalizar, nas hipóteses previstas na
+regulamentação aplicável.
+2.1.1 Não obstante as atribuições previstas neste Regulamento e na regulamentação
+aplicável, cabe ao ADMINISTRADOR praticar os atos necessários à
+administração do FUNDO, o que inclui, mas não se limita à contratação, em
+nome do FUNDO ou de Classe, dos seguintes serviços: (a) registro de Direitos
+Creditórios; (b) guarda da documentação que constitui o lastro dos Direitos
+Creditórios; (c) liquidação física ou eletrônica e financeira dos Direitos
+Creditórios; (d) tesouraria, controle e processamento dos ativos; (e)
+escrituração das cotas; (f) auditoria independente; (g) custódia; e,
+eventualmente, (h) outros serviços em benefício do FUNDO ou da Classe.
+2.1.2 Não obstante as atribuições previstas neste Regulamento e na regulamentação
+aplicável, cabe ao GESTOR praticar os atos necessários à gestão da carteira
+de ativos do FUNDO, o que inclui mas não se limita à contratação, em nome do
+FUNDO ou da Classe, dos seguintes serviços: (a) intermediação de operações
+para carteira de ativos; (b) distribuição de cotas; (c) consultoria de
+investimentos; (d) classificação de risco por Agência Classificadora de Risco;
+(e) cogestão da carteira de ativos; (f) formador de mercado; e, eventualmente,
+(g) outros serviços em benefício do FUNDO ou da Classe.
+BTG Pactual
+2
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 3]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+2.1.3 Caso o prestador de serviço contratado pelos Prestadores de Serviços
+Essenciais não seja um participante de mercado regulado pela CVM, ou o
+serviço prestado ao FUNDO não se encontre dentro da esfera de atuação da
+CVM, o Prestador de Serviço Essencial, responsável pela sua contratação,
+deverá fiscalizar tal serviço. As atribuições e a responsabilidade pela prestação
+deste tipo de serviço perante o FUNDO e seus cotistas continuarão a exclusivo
+cargo do respectivo prestador de serviço ora contratado.
+2.2 Os Prestadores de Serviços Essenciais respondem, perante os cotistas, em suas
+respectivas esferas de atuação, por eventuais prejuízos causados em virtude de
+condutas contrárias a este Regulamento ou à regulamentação aplicável, comprovados
+em sentença judicial ou arbitral transitada em julgado.
+2.2.1 Os Prestadores de Serviços Essenciais não serão responsabilizados por
+prejuízos, danos ou perdas, inclusive de rentabilidade, que o FUNDO venha a
+sofrer em virtude da realização de suas operações.
+2.3 Não há solidariedade entre os prestadores de serviços do FUNDO, incluindo os
+Prestadores de Serviços Essenciais, e a contratação de outros prestadores de
+serviços não altera o regime de responsabilidade dos Prestadores de Serviços
+Essenciais e demais prestadores de serviço perante os cotistas, o FUNDO ou a CVM.
+2.4 Os investimentos no FUNDO e na Classe Única não são garantidos pelo
+ADMINISTRADOR, pelo GESTOR, pelo Custodiante e/ou pela Consultora, caso
+aplicável, por qualquer mecanismo de seguro ou pelo Fundo Garantidor de Crédito –
+FGC.
+CAPÍTULO 3 – ENCARGOS E RATEIO DE DESPESAS E CONTINGÊNCIAS DO FUNDO
+3.1 O FUNDO terá encargos que lhe poderão ser debitados diretamente, nos termos da
+parte geral da Resolução 175, sem prejuízo da existência de encargos adicionais
+previstos no anexo de classe restrita.
+3.2 As despesas não previstas neste Regulamento ou na regulamentação aplicável como
+Encargos devem correr por conta do Prestador de Serviço Essencial que o tiver
+contratado.
+CAPÍTULO 4 – ASSEMBLEIA GERAL DE COTISTAS
+4.1 A Assembleia Geral de Cotistas é responsável por deliberar sobre as matérias comuns
+a todas as Classes de Cotas, conforme aplicável, na forma prevista na Resolução 175,
+observado que as matérias específicas de cada Classe ou Subclasse de Cotas serão
+deliberadas em sede de Assembleia Especial de Cotistas, sem prejuízo de outros
+BTG Pactual
+3
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 4]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+requisitos e informações previstos na regulamentação vigente, sendo-lhe aplicáveis
+as mesmas disposições procedimentais da Assembleia Geral de Cotistas.
+4.1.1 Para os efeitos de cômputo de quórum e manifestações de voto, na Assembleia
+de Cotistas, a cada Cotista cabe uma quantidade de votos representativa de
+sua participação na Classe, no caso de Assembleia Geral de Cotistas, ou
+Subclasse, no caso de Assembleia Especial de Cotistas, exceto se de outro
+modo previsto no Anexo relativo à Classe destinada.
+4.1.2 A alteração do Regulamento no tocante a matéria que seja comum a todos os
+Cotistas deve ser deliberada pela Assembleia Geral de Cotistas.
+4.2 Este regulamento pode ser alterado, independentemente da assembleia geral de
+cotistas, nos casos previstos na Resolução 175. A convocação da Assembleia Geral
+de Cotistas deve ser feita com, no mínimo, 10 (dez) dias corridos de antecedência, e
+far-se-á por meio de correio eletrônico (e-mail) endereçado aos Cotistas, conforme
+dados cadastrais do Cotista junto ao ADMINISTRADOR e/ou ESCRITURADOR, ou
+conforme posteriormente informados ao prestador de serviço responsável pelo
+recebimento de tal informação.
+4.2.1 A presença da totalidade dos cotistas suprirá eventual ausência de convocação.
+4.3 As deliberações da Assembleia Geral de Cotistas poderão ser tomadas mediante
+processo de consulta formal, por meio eletrônico, dirigido pelo ADMINISTRADOR a
+cada Cotista, para resposta no prazo mínimo de 10 (dez) dias corridos contado da
+consulta, devendo constar da consulta todos os elementos informativos necessários
+ao exercício do direito de voto. A aprovação da matéria objeto da consulta formal
+obedecerá aos mesmos quóruns de aprovação previstos neste Regulamento,
+considerando-se presentes os Cotistas que tenham respondido a consulta.
+4.4 Exceto se previsto de forma diversa na regulamentação, toda e qualquer matéria
+submetida à deliberação dos Cotistas deverá ser aprovada por maioria dos votos dos
+presentes.
+4.4.1 As deliberações relativas às matérias elencadas nos incisos abaixo serão
+tomadas, em primeira convocação ou em segunda convocação, pelos votos dos
+titulares da maioria das Cotas em circulação, em sede Assembleia Geral de
+Cotistas ou de Assembleia Especial de Cotistas, conforme o caso:
+(i) substituição ou remoção do Prestador de Serviços Essenciais do
+FUNDO, ressalvada a possibilidade prevista no Art. 70, §1º, da Parte Geral da
+Resolução CVM 175;
+(ii) alterações nos quóruns de deliberação definidos neste Regulamento;
+BTG Pactual
+4
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 5]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(iii) redução da remuneração dos Prestadores de Serviço Essenciais;
+(iv) liquidação da Classe em Assembleia Especial de Cotistas especialmente
+convocada para este fim, exceto na ocorrência de quaisquer dos Eventos de
+Liquidação;
+(v) plano de resolução do Patrimônio Líquido negativo; e
+(vi) pedido de declaração judicial de insolvência da Classe.
+CAPÍTULO 5 – TRIBUTAÇÃO
+5.1 O GESTOR, na definição da composição da carteira de ativos, buscará perseguir o
+tratamento tributário de longo prazo segundo classificação definida para fundos de
+investimento pela regulamentação vigente.
+De acordo com a legislação vigente, as operações da carteira de
+Operações da ativos são isentas do Imposto sobre a Renda (“IR”) e estão
+carteira: sujeitas ao Imposto sobre Operações Financeiras, na
+modalidade TVM (“IOF/TVM”), à alíquota zero.
+Tributação na fonte dos rendimentos auferidos pelos cotistas:
+I. Imposto de Renda na Fonte (“IRF”):
+Os rendimentos auferidos pelos cotistas serão tributados pelo IR na fonte no resgate das
+cotas, conforme alíquota decrescente em função do prazo de aplicação descrita a seguir:
+Período da aplicação: Alíquota de Longo Prazo
+Até 180 dias 22,5%
+De 181 a 360 dias 20,0%
+De 361 a 720 dias 17,5%
+Acima de 720 dias 15,0%
+NÃO HÁ GARANTIA DE QUE ESTE FUNDO TERÁ O TRATAMENTO TRIBUTÁRIO
+PARA FUNDOS DE LONGO PRAZO (quando a composição da carteira de títulos tenha
+prazo médio igual ou superior a 365 (trezentos e sessenta e cinco) dias).
+BTG Pactual
+5
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 6]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Caso, por razões estratégicas e/ou operacionais decorrentes da busca do cumprimento
+da política de investimento, a Classe e/ou o Fundo, conforme aplicável, for classificado
+como de Curto Prazo, como tal entendendo-se aquela cuja composição de títulos tenha
+prazo médio igual ou inferior a 365 (trezentos e sessenta e cinco) dias, o imposto de renda
+será cobrado às seguintes alíquotas:
+Período de Aplicação Alíquota de Curto Prazo
+Até 180 dias 22,5%
+Acima de 180 dias 20,0%
+Na hipótese de resgate das cotas por ocasião do encerramento
+do prazo de duração da classe de cotas ou sua liquidação, o
+rendimento será constituído pela diferença positiva entre o valor
+de resgate e o custo de aquisição das cotas à alíquota aplicável
+Cobrança do IRF:
+com base no prazo médio dos títulos componentes da carteira e
+no prazo de aplicação no FUNDO pelo cotista. A cobrança do
+imposto será realizada pela retenção de parte do valor
+resgatado.
+O IRF deverá incidir sobre o valor que exceder o respectivo custo
+de aquisição, na proporção da parcela amortizada, à alíquota
+aplicável com base no prazo médio dos títulos componentes da
+Amortização de Cotas:
+carteira e no prazo de aplicação no FUNDO pelo cotista, às
+alíquotas regressivas descritas à hipótese de resgate das cotas,
+definidas em função do prazo do investimento do cotista
+respectivo.
+II. IOF/TVM:
+Alienações em prazo inferior a 30 (trinta) dias da data de aplicação na classe de cotas
+sofrerão tributação pelo IOF/TVM, conforme tabela decrescente em função do prazo. A
+partir do 30º (trigésimo) dia de aplicação não há incidência de IOF/TVM. Esse imposto é
+de 1% (um por cento) ao dia, sobre o valor da operação, limitado ao rendimento da
+aplicação em função do prazo de acordo com uma tabela regressiva. Ele começa limitado
+BTG Pactual
+6
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 7]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+a 96% (noventa e seis por cento) do rendimento para resgates no 1º (primeiro) dia útil
+subsequente ao da aplicação e chega a zero para resgates a partir do 30º (trigésimo) dia
+da data da aplicação.
+5.2 Aporte de ativos financeiros.
+5.2.1 O aporte de ativos financeiros na classe única de cotas será feito de acordo
+com a legislação em vigor, notadamente o Artigo 1º, da Lei nº 13.043 de 13 de
+novembro de 2014 e alterações posteriores, devendo ser realizado a valor de
+mercado e mediante a apresentação dos documentos e comprovações nele
+previstos.
+5.2.2 Por ocasião do aporte, o ADMINISTRADOR se reserva no direito de apurar
+eventuais tributos devidos e exigir, como condição para a efetivação da
+operação e a seu exclusivo critério, o prévio recebimento dos recursos
+necessários à quitação desses. Ainda, o ADMINISTRADOR se reserva no
+direito de reclassificar operações que, na essência, sejam equivalentes a
+aportes para a elas aplicar as exigências previstas neste item.
+5.3 O disposto neste Capítulo foi elaborado com base na legislação e regulamentação em
+vigor e tem por objetivo descrever de forma sumária o tratamento tributário aplicável
+em regra aos cotistas e ao FUNDO e não se aplica aos cotistas sujeitos a regras de
+tributação específicas, na forma da legislação e regulamentação em vigor.
+5.4 Há exceções (inclusive relativas à natureza ou ao domicílio do investidor) e tributos
+adicionais que podem ser aplicados, motivo pelo qual os cotistas devem consultar
+seus assessores jurídicos com relação à tributação aplicável nos investimentos
+realizados no FUNDO.
+CAPÍTULO 6 – DIVULGAÇÃO DE INFORMAÇÕES E SERVIÇO DE ATENDIMENTO AO
+COTISTA
+6.1 Os Prestadores de Serviços Essenciais disponibilizarão em suas páginas na rede
+mundial de computadores ou encaminharão de forma eletrônica as informações de
+envio obrigatório previstas na regulamentação aplicável.
+6.2 O ADMINISTRADOR mantém serviço de atendimento ao Cotista, responsável pelo
+esclarecimento de dúvidas e pelo recebimento de reclamações, que pode ser
+acessado nos meios abaixo:
+Website: www.btgpactual.com
+SAC: 0800 772 2827
+BTG Pactual
+7
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 8]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Ouvidoria: 0800 722 0048
+* * *
+BTG Pactual
+8
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 9]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+‘
+ANEXO I
+CLASSE DE INVESTIMENTO EM COTAS DO CUMARI FUNDO DE INVESTIMENTO
+EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA
+CAPÍTULO 1 – CARACTERÍSTICAS GERAIS
+1.1 Para fins do disposto neste Anexo e em seus Apêndices, os termos e expressões
+iniciados em letra maiúscula neste terão os significados a eles atribuídos no Glossário
+deste Anexo, exceto se de outro modo expressamente especificado.
+1.2 As principais características da classe única de cotas do FUNDO estão descritas
+abaixo:
+Tipo de Condomínio Fechado.
+Prazo de Duração Indeterminado
+Tipo “Outros”.
+Foco de atuação “Poder Público”.
+A CLASSE DE COTAS PODE INVESTIR EM CARTEIRA DE
+Classificação ANBIMA
+DIREITOS CREDITÓRIOS DIVERSIFICADA, COM
+NATUREZA E CARACTERÍSTICAS DISTINTAS. DESTA
+FORMA, O DESEMPENHO DA CARTEIRA PODE
+APRESENTAR COMPORTAMENTO DISTINTO AO
+LONGO DA EXISTÊNCIA DA CLASSE DE COTAS.
+O objetivo da classe é proporcionar aos seus Cotistas a
+valorização de suas Cotas por meio da aplicação de seu
+Patrimônio Líquido na aquisição de: (i) Direitos Creditórios
+representados por Cotas de que atendam aos Critérios de
+Elegibilidade, e (ii) Ativos Financeiros de Liquidez,
+observados todos os limites de composição e diversificação
+Objetivo
+da Carteira da Classe, estabelecidos neste Regulamento e
+na regulamentação aplicável.
+O objetivo da Classe não representa, sob qualquer hipótese,
+promessa, garantia ou sugestão do FUNDO, da Classe ou de
+seus Prestadores de Serviços Essenciais quanto à
+BTG Pactual
+1
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 10]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+segurança, rentabilidade e liquidez dos títulos componentes
+de sua carteira.
+Investidores Profissionais.
+Público-Alvo
+Banco BTG Pactual S.A., instituição financeira, com sede
+na Cidade e Estado do Rio de Janeiro, na Praia de Botafogo,
+nº 501, 5º andar (parte), Torre Corcovado, Botafogo, CEP
+Custódia
+22250-040, inscrita no CNPJ sob o nº 30.306.294/0001-45 e
+credenciado como custodiante, de acordo com o Ato
+Declaratório nº 7.204, de 25 de abril de 2003
+(“CUSTODIANTE”).
+Controladoria, ADMINISTRADOR.
+Escrituração e
+Tesouraria
+Única.
+Subclasses
+O valor de cada emissão de Cotas, volume e valor unitário
+da Cota, bem como o regime de distribuição seguirão o
+Emissão e Regime de
+disposto no instrumento que aprova a emissão de Cotas, que
+Distribuição de Cotas
+disporá acerca da eventual existência de direito de
+preferência dos Cotistas.
+As cotas poderão ser admitidas à negociação em bolsa de
+Negociação
+valores ou entidade de balcão organizado, conforme item
+6.13 abaixo deste Anexo.
+Encerrada a primeira emissão de Cotas, o
+ADMINISTRADOR poderá deliberar por realizar novas
+emissões, sem a necessidade de aprovação em Assembleia
+Capital Autorizado
+Especial de Cotistas, desde que limitadas ao montante total
+de R$ 500.000,00 (quinhentos mil reais), desde que referidas
+emissões sejam realizadas com o objetivo exclusivo de
+recompor os valores disponíveis na Reserva de Caixa.
+Cálculo do Valor da Cota Conforme Capítulo 7 deste Anexo.
+A distribuição de quaisquer ganhos e rendimentos da Classe
+Distribuição de
+aos Cotistas será feita exclusivamente mediante a
+Proventos
+Amortização e/ou o resgate de Cotas, observado o disposto
+no Regulamento.
+BTG Pactual
+2
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 11]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+O resgate e a amortização de cotas da Classe em Direitos
+Creditórios e Ativos Financeiros de Liquidez serão admitidas
+Utilização de Ativos
+na forma da regulamentação aplicável e mediante o
+Financeiros Direitos
+atendimento das condições do item 6.10 abaixo deste Anexo.
+Creditórios no Resgate e
+Não será admitida a utilização de Direitos Creditórios na
+Amortização
+integralização de Cotas.
+O GESTOR, em relação a esta Classe, adota política de
+Adoção de Política de
+exercício de direito de voto, disponível em sua página na rede
+Voto
+mundial de computadores.
+CAPÍTULO 2 – RESPONSABILIDADE DOS COTISTAS E REGIME DE INSOLVÊNCIA
+2.1 A responsabilidade do Cotista está limitada ao valor por ele subscrito.
+2.2 Caso o ADMINISTRADOR verifique que o Patrimônio Líquido da Classe está negativo,
+ou tenha ciência de pedido de declaração judicial de insolvência da Classe ou da
+declaração judicial de insolvência da Classe, deverá adotar as medidas aplicáveis
+previstas na Resolução 175.
+2.3 Serão aplicáveis as disposições da Resolução 175 no que se refere aos
+procedimentos a serem adotados pelo ADMINISTRADOR na hipótese de Patrimônio
+Líquido negativo da Classe.
+CAPÍTULO 3 – ENCARGOS DA CLASSE
+3.1 A Classe terá Encargos que lhe poderão ser debitados diretamente, sendo que
+quaisquer despesas que não constituam Encargos correm por conta do Prestador de
+Serviço Essencial que a tiver contratado. Além dos Encargos previstos no Art. 11 da
+Parte Geral da Resolução 175, a Classe possui ainda os seguintes Encargos:
+(i) Taxa de Performance;
+(ii) Taxa Máxima de Custódia;
+(iii) Despesas com registro ou depósito de Direitos Creditórios; e
+(iv) Despesas com serviços de originação, cobranças ordinária e/ou extraordinária
+dos Direitos Creditórios, e/ou verificação de lastro dos Direitos Creditórios,
+conforme aplicável.
+BTG Pactual
+3
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 12]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+3.1.2 Os regulamentos dos Fundos Alvo poderão prever a existência de encargos
+que não aqueles previstos nos Artigos 117 da parte geral da Resolução CVM
+175 e de seu Anexo Normativo II.
+3.2 A Classe manterá, em Ativos Financeiros e/ou disponibilidades de Caixa o valor
+mínimo de R$ 60.000,00 (sessenta mil reais) corrigidos semestralmente pelo IPCA,
+destinados ao pagamento de despesas fixas e periódicas da Classe (como, por
+exemplo, a remuneração dos Prestadores de Serviços Essenciais e seu contratados,
+bem como as taxas, impostos ou contribuições federais, estaduais, municipais ou
+autárquicas que recaiam ou venham a recair sobre os bens, direitos e obrigações da
+Classe), estimadas para um horizonte temporal de 12 (doze) meses (“Reserva de
+Caixa”).
+CAPÍTULO 4 – POLÍTICA DE INVESTIMENTOS E COMPOSIÇÃO DA CARTEIRA
+Características dos Direitos Creditórios
+4.1 A Classe adquirirá diretamente apenas aqueles Direitos Creditórios que sejam
+representados por Cotas de Fundos Alvo.
+4.2 As Cotas de Fundos Alvo serão mantidos pela Classe junto ao agente escriturador
+dos Fundos Alvo ou junto ao depositário central e/ou mercado organizado a que
+venham estar depositados e/ou admitidos à negociação, nos termos da
+regulamentação aplicável.
+4.3 Por serem os Direitos Creditórios Cotas de Fundos Alvo e, por natureza, valores
+mobiliários escriturais, os documentos comprobatórios relativos às Cotas de Fundos
+Alvo, necessários para o exercício das prerrogativas decorrentes da titularidade dos
+ativos, e capaz de comprovar a origem, a existência e a exigibilidade do direito
+creditório correspondem: (i) à documentação e às informações emitidas pelos agentes
+escrituradores, depositários centrais e mercados organizados, nos termos da
+regulamentação aplicável, conforme mantidas pelo Custodiante, nos termos da
+Resolução CVM 32; e (ii) aos instrumentos por meio dos quais a Classe adquire as
+Cotas de Fundos Alvo, tais como compromissos de investimento, boletins de
+subscrição, instrumentos de aceitação no âmbito de ofertas públicas realizadas nos
+termos da Resolução CVM 160, promessas, contratos e/ou termos de cessão que
+venham a ser celebrados pela Classe para subscrição e/ou aquisição de Cotas de
+Fundos Alvo.
+4.4 Tendo em vista: (i) a natureza dos Direitos Creditórios passíveis de aquisição pela
+Classe, e (ii) a amplitude da Política de Investimentos, não é possível precisar os
+processos de origem dos Direitos Creditórios. Os Direitos Creditórios serão adquiridos
+BTG Pactual
+4
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 13]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+pela Classe por meio: (i) de Contratos de Cessão firmados entre a Classe e os
+respectivos Cedentes, preferencialmente acompanhados de todos os direitos,
+privilégios, preferências, prerrogativas, ações e garantias assegurados aos seus
+titulares; (ii) negociação em mercado organizado; e/ou (iii) da subscrição de Cotas de
+Fundos Alvo, colocadas de forma privada ou ofertadas publicamente,
+independentemente do regime ou rito de distribuição, observada a Política de
+Investimentos e as demais disposições deste Regulamento e da legislação e
+regulamentação aplicáveis.
+4.5 As Cotas de Fundos Alvo serão adquiridas sempre de acordo com a Política de
+Investimentos, os Critérios de Elegibilidade e os critérios de composição de Carteira
+estabelecidos neste Regulamento e na regulamentação aplicável.
+4.6 Nos termos do Art. 42, §§ 1º e 2º, do Anexo Normativo II da Resolução CVM 175 e
+tendo-se em vista o Público Alvo da Classe, os Direitos Creditórios detidos pelos
+Fundos Alvo, poderão ser originados ou cedidos por, serem cedidos a, ou serem de
+responsabilidade ou contar com a coobrigação do Administrador, do Gestor e/ou de
+suas respectivas partes relacionadas, observadas as vedações previstas na
+Resolução nº 2.907 do Conselho Monetário Nacional, conforme se fizerem aplicáveis.
+Ativos Financeiros de Liquidez
+4.7 A parcela do Patrimônio Líquido que não estiver alocada em Direitos Creditórios será
+necessariamente alocada em Ativos Financeiros de Liquidez.
+4.7.1 Caberá exclusivamente ao GESTOR alocar os recursos e as disponibilidades
+de caixa da Classe em Ativos Financeiros de Liquidez.
+4.7.2 O GESTOR envidará seus melhores esforços para adquirir Direitos Creditórios
+e/ou Ativos Financeiros de Liquidez, conforme aplicável, cujos vencimentos
+propiciem à Carteira classificação de investimento de “longo prazo”, para fins
+de tributação do Cotista. Entretanto, não há garantia de que a Classe terá o
+tratamento tributário aplicável aos fundos de investimento de longo prazo, nos
+termos da legislação aplicável, de forma que o ADMINISTRADOR, o
+CUSTODIANTE e o GESTOR não assumem qualquer compromisso nesse
+sentido.
+4.7.3 É vedada à Classe a aplicação de recursos de seu Patrimônio Líquido na
+aquisição de Ativos Financeiros de Liquidez no exterior.
+BTG Pactual
+5
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 14]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Limites de Concentração
+4.8 Decorridos 180 (cento e oitenta) dias da Data da 1ª Integralização de Cotas, a Classe
+deverá manter alocado, no mínimo, 67% (sessenta e sete por cento) do seu
+Patrimônio Líquido em Cotas de Fundos Alvo.
+4.9 A Classe poderá investir a totalidade de seu Patrimônio Líquido em cotas de um
+mesmo Fundo Alvo, independentemente das características de tal Fundo Alvo, desde
+que observados os demais limites de concentração previstos neste Regulamento e
+atendidos, quando da aquisição de Cotas de Fundo Alvo, os Critérios de Elegibilidade.
+4.10 Considerando os Direitos Creditórios indiretamente detidos, Classe poderá ter até
+100% (cem por cento) do Patrimônio Líquido alocado em Direitos Creditórios e/ou
+Ativos Financeiros de Liquidez devidos por um mesmo Devedor, cedidos por um
+mesmo Cedente, oriundos de um mesmo emissor, e/ou do mesmo tipo, de forma que
+não necessariamente se observarão os limites de concentração por Devedor, emissor
+e tipo de Direito Creditório, conforme dispostos no Anexo Normativo II da Resolução
+CVM 175.
+4.11 A Classe poderá realizar operações com Ativos Financeiros de Liquidez nas quais o
+ADMINISTRADOR, o GESTOR, o CUSTODIANTE, suas partes relacionadas e/ou os
+fundos ou carteiras de investimento administrados e/ou geridos por eles, atuem como
+contraparte da Classe.
+4.12 Os Ativos Financeiros de Liquidez de emissão ou que contem com retenção de risco
+por parte do ADMINISTRADOR, GESTOR ou suas partes relacionadas poderão
+representar até 100% (cem por cento) do Patrimônio Líquido.
+4.13 A Classe poderá investir até 100% (cem por cento) do Patrimônio Líquido em Cotas
+de Fundos Alvo que contem com serviços do ADMINISTRADOR, GESTOR, e/ou outro
+prestador de serviço do Fundo e/ou da Classe, e de suas respectivas partes
+relacionadas
+Outras disposições relativas à Política de Investimentos
+4.14 A Classe poderá realizar aplicações que coloquem em risco parte ou a totalidade de
+seu patrimônio. Dentre os diversos riscos aos quais está sujeita a Carteira da Classe
+estão, exemplificativamente, os analisados no Capítulo 15 abaixo, o qual deve ser
+cuidadosamente lido pelo subscritor ou adquirente das Cotas.
+4.15 A Classe poderá utilizar instrumentos derivativos, desde que com o objetivo de
+proteção patrimonial, ou, desde que não resulte em exposição a risco de capital,
+BTG Pactual
+6
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 15]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+conforme definida no inciso XXIV do Art. 3º da parte geral da Resolução CVM 175,
+troca de indexador a que os ativos estão indexados.
+4.16 A Classe não realizará operações de day trade, assim consideradas aquelas iniciadas
+e encerradas no mesmo dia, independentemente de a Classe possuir estoque ou
+posição anterior do mesmo Ativo Financeiro.
+4.17 É vedada qualquer forma de antecipação de recursos às Cedentes para posterior
+reembolso pela Classe, seja pelo ADMINISTRADOR, GESTOR ou CUSTODIANTE.
+4.18 Exceto na medida em que eventualmente previsto nos Contratos de Cessão e/ou em
+instrumentos eventualmente celebrados entre a Classe e os Cedentes, os Cedentes
+não serão responsáveis em caso de eventual inadimplemento dos Direitos Creditórios
+por eles cedidos, sendo responsáveis, não obstante, apenas pela existência, dos
+Direitos Creditórios que cederem à Classe, nos termos da legislação aplicável.
+4.19 A Classe, o ADMINISTRADOR, o GESTOR, bem como seus respectivos
+controladores, sociedades coligadas, controladas ou sob controle comum, e/ou
+subsidiárias, não respondem pela certeza, liquidez, exigibilidade, conteúdo, exatidão,
+veracidade, legitimidade, validade e/ou correta formalização dos Direitos Creditórios
+adquiridos pela Classe ou pelos Fundos Alvo, conforme aplicável, tampouco pela
+solvência dos Devedores e/ou Cedentes dos respectivos Direitos Creditórios.
+4.20 As aplicações na Classe não contam com garantia: (i) do ADMINISTRADOR; (ii) do
+GESTOR; (iii) do Cedente; (iv) do CUSTODIANTE; (v) dos demais prestadores de
+serviço da Classe; (vii) de qualquer mecanismo de seguro; e/ou (viii) do Fundo
+Garantidor de Créditos – FGC.
+CAPÍTULO 5 – CRITÉRIOS DE ELEGIBILIDADE
+5.1 A Classe somente poderá adquirir os Direitos Creditórios que atendam
+cumulativamente aos seguintes Critérios de Elegibilidade, a serem verificados e
+validados pelo GESTOR, de forma individualizada, previamente à Data de Aquisição,
+de modo que apenas são passíveis de aquisição pela Classe os Direitos Creditórios
+que sejam representados por Cotas de Fundos Alvo.. Na hipótese de o Direito
+Creditório elegível deixar de atender a qualquer Critério de Elegibilidade após sua
+aquisição pela Classe tal fato não será entendido como um desenquadramento da
+Carteira, tampouco haverá direito de regresso contra o ADMINISTRADOR, o
+GESTOR, e/ou o CUSTODIANTE.
+BTG Pactual
+7
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 16]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+CAPÍTULO 6 – COMPOSIÇÃO DO PATRIMÔNIO DA CLASSE, CARACTERÍSTICAS E
+CONDIÇÕES DAS COTAS
+6.1 As características, os direitos e as condições de emissão, distribuição, subscrição,
+integralização, remuneração, amortização e resgate das Cotas estão descritos neste
+Capítulo.
+6.2 As Cotas são escriturais, nominativas e correspondem a frações ideais do patrimônio
+da Classe, cuja propriedade presume-se: (i) pelo registro do nome do Cotista no livro
+de registro de Cotistas, enquanto mantidas em conta de depósito mantidas junto ao
+Escriturador em nome dos respectivos Cotistas, nos termos do Art. 15 da Resolução
+CVM 175; (ii) pelos controles de titularidade mantidos pelo depositário central junto ao
+qual as Cotas estejam depositadas, nos termos do Art. 25 da Lei nº 12.810, de 15 de
+maio de 2013, conforme alterada.
+6.3 As Cotas poderão ser objeto de resgate antecipado apenas na hipótese de ocorrência
+de Evento de Liquidação, observado o disposto neste Regulamento.
+6.4 As Cotas possuem as seguintes características e atribuem os seguintes direitos e
+obrigações aos seus titulares:
+(i) conferem direito de voto em todas e quaisquer matérias objeto de deliberação
+nas Assembleias Gerais, sendo que a cada Cota corresponderá 1 (um) uma
+quantidade de votos representativa de sua participação na Classe;
+(ii) na Data da 1ª Integralização de Cotas, terão Valor Unitário de R$ 1.000,00 (mil
+reais), sendo que as Cotas distribuídas posteriormente terão seu Valor Unitário
+de Emissão calculado com base na alínea (iii) abaixo;
+(iii) seu Valor Unitário será calculado e divulgado no fechamento de todo Dia Útil,
+para efeito de definição de seu valor de integralização, Amortização ou resgate,
+observado que tal valor será equivalente ao resultado da divisão do valor do
+Patrimônio Líquido pelo número de Cotas em circulação; e
+(iv) os direitos dos titulares das Cotas contra o Patrimônio Líquido nos termos deste
+Regulamento, são pari passu entre si, não havendo qualquer tipo de
+preferência, prioridade ou subordinação entre os titulares de Cotas.
+Emissão, Subscrição e Integralização das Cotas
+6.5 A integralização das Cotas subscritas ocorrerá à vista, no ato da subscrição, em
+moeda corrente nacional, conforme os procedimentos estabelecidos no respectivo
+boletim de subscrição.
+BTG Pactual
+8
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 17]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+6.6 No ato de subscrição de Cotas, o Cotista, conforme aplicável, sem prejuízo de outros
+requisitos e informações previstos na regulamentação: (i) celebrará o respectivo
+boletim de subscrição, do qual deverá constar a quantidade de cotas e o montante
+total que o Cotista obriga-se a integralizar; (ii) deverá declarar sua condição de
+Investidor Profissional; (iii) deverá declarar, por meio da assinatura do Termo de
+Adesão, que está ciente: (a) das disposições contidas neste Regulamento, (b) de que
+as Cotas estão sujeitas à eventual restrição de negociação previstas neste
+Regulamento e na Resolução CVM 160, conforme o caso; (c) dos riscos inerentes ao
+investimento na Classe, conforme descritos neste Regulamento, inclusive da
+possibilidade de perda total do capital investido.
+6.7 As Cotas serão subscritas e integralizadas pelo respectivo Valor Unitário, nos termos
+deste Regulamento e conforme boletim de subscrição; sendo certo que, nas emissões
+de novas Cotas o Valor Unitário de integralização corresponderá ao Valor Unitário da
+Cota apurado no Dia Útil em que os recursos aportados pelo Cotista tornem-se
+efetivamente disponíveis à Classe.
+6.8 A integralização, Amortização e o resgate de Cotas serão efetuados por débito e
+crédito em conta corrente, documento de ordem de crédito, B3 ou outro mecanismo
+de transferência de recursos autorizado pelo BACEN, sendo vedada a integralização,
+Amortização e o resgate de Cotas em Direitos Creditórios, excetuada a hipótese de
+liquidação antecipada da Classe
+6.9 A ocorrência de qualquer descumprimento, total ou parcial, da obrigação dos Cotistas
+de aportar recursos na Classe, não sanada nos prazos previstos no item 65.10.1
+abaixo, resultará na suspensão dos direitos do Cotista inadimplente (“Cotista
+Inadimplente”) de: (a) voto nas Assembleias Gerais, (b) alienação ou transferência
+das suas Cotas; e (c) recebimento proporcional de todas e quaisquer amortizações e
+todos os valores que lhe caberiam por ocasião da liquidação da Classe.
+6.9.1 As consequências referidas no caput deste item somente poderão ser postas
+em prática pelo ADMINISTRADOR caso o descumprimento não seja sanado
+pelo Cotista Inadimplente no prazo de até 15 (quinze) Dias Úteis, a contar da
+data em que o aporte de recursos se torne devido.
+6.9.2 Qualquer débito em atraso do Cotista Inadimplente perante a Classe será
+atualizado, a partir da data em que se torne devido até a data da sua efetiva
+quitação, pela variação percentual acumulada do CDI, e acrescido de juros
+moratórios de 12% (doze por cento) ao ano, bem como de custos relacionados
+à cobrança.
+BTG Pactual
+9
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 18]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+6.9.3 Caso o Cotista Inadimplente venha a cumprir com suas obrigações após a
+suspensão de seus direitos, conforme indicado acima, tal Cotista Inadimplente
+passará a novamente usufruir de todos os direitos que tenham sido suspensos,
+inclusive tornando-se novamente elegível ao recebimento de ganhos e
+rendimentos da Classe, a título de Amortização de suas Cotas.
+6.9.4 Se o ADMINISTRADOR realizar Amortização de Cotas aos Cotistas enquanto
+o Cotista Inadimplente for titular de Cotas, os valores referentes à Amortização
+devida ao Cotista Inadimplente serão utilizados pelo ADMINISTRADOR para o
+pagamento dos débitos do Cotista Inadimplente perante a Classe. Eventuais
+saldos existentes, após a dedução de que trata este Item, serão entregues ao
+Cotista Inadimplente, a título de Amortização de suas Cotas.
+6.10 Admite-se o resgate e Amortização de Cotas em Direitos Creditórios, observadas as
+demais disposições deste Regulamento, desde que:
+(i) os Cotistas reunidos em Assembleia Geral de Cotistas aprovem o valor a ser
+atribuído aos Direitos Creditórios a serem cedidos em pagamento do resgate
+ou Amortização, conforme o caso, ou o critério específico para fixação de seu
+valor quando do resgate ou Amortização, conforme o caso; e
+(ii) o ADMINISTRADOR e o GESTOR entendam, a seu exclusivo critério, que o
+valor e/ou o critério referidos no item (i) acima não diferem substancialmente do
+valor do Direito Creditório atribuído nos termos do Capítulo 8 abaixo.
+Emissão de Novas Cotas
+6.11 Eventuais novas emissões de Cotas somente poderão ser realizadas com a
+aprovação de Assembleia Especial de Cotistas, sendo que o valor de emissão, o
+volume e demais características pertinentes à nova emissão corresponderão àquelas
+estabelecidas em referida Assembleia Especial de Cotistas, observado o disposto
+neste Regulamento.
+Colocação das Cotas
+6.12 As Cotas poderão ser objeto de Oferta a ser realizada nos termos da Resolução CVM
+160 e/ou poderão ser subscritas de forma privada, bem como segundo outros ritos
+que venham a ser previstos pela regulamentação.
+6.12.1 Os Cotistas não terão qualquer direito de preferência para subscrição de Cotas
+em novas emissões de Cotas, salvo se de outra forma deliberado pela
+Assembleia Geral de Cotistas e/ou pelo ato do ADMINISTRADOR que aprovar
+a emissão em questão.
+BTG Pactual
+10
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 19]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Negociação e Depósito das Cotas
+6.13 As Cotas poderão ser depositadas: (i) para distribuição no MDA; e (ii) para negociação
+no Fundos21.
+6.13.1 As Cotas podem ser transferidas, mediante termo de cessão e transferência,
+ou por meio de negociação em mercado organizado em que as Cotas sejam
+admitidas à negociação, bem como nas hipóteses previstas na Resolução 175
+e alterações posteriores.
+6.13.2 As Cotas somente poderão ser transferidas se estiverem integralizadas ou,
+caso não estejam, se o cessionário assumir, por escrito, solidariamente com o
+cedente, todas as obrigações deste perante a Classe no tocante à sua
+integralização.
+6.13.3 No caso de transferência de Cotas, o cessionário deverá comunicar o
+ADMINISTRADOR para que este tome as devidas providências para alteração
+da titularidade das Cotas, sem prejuízo do disposto no item seguinte, no prazo
+de 5 (cinco) Dias Úteis contados de referida comunicação.
+6.13.4 A transferência de titularidade das Cotas fica condicionada à verificação, pelo
+ADMINISTRADOR do atendimento das formalidades estabelecidas neste
+Regulamento, na Resolução 175 e alterações posteriores e demais
+regulamentações específicas.
+Amortização e Resgate Das Cotas
+6.14 A distribuição de quaisquer ganhos e rendimentos da Classe aos Cotistas será feita
+exclusivamente mediante a Amortização e/ou o resgate de Cotas, observado o
+disposto neste Capítulo.
+6.15 As Amortizações de Cotas serão realizadas: (i) mediante orientação do Gestor e sem
+necessidade de aprovação em Assembleia Geral de Cotistas ou Assembleia Especial
+de Cotista, sempre que houver, na Classe recursos disponíveis para distribuição, ; (ii)
+por deliberação de uma Assembleia de Cotistas, a qualquer tempo; e/ou (iii) no caso
+de liquidação antecipada da Classe.
+6.16 Quaisquer pagamentos aos Cotistas a título de Amortização deverão abranger,
+proporcionalmente e sem direito de preferência ou prioridade, todas as Cotas, em
+benefício de todos os respectivos titulares. Quando do pagamento de resgate de
+Cotas, as Cotas objeto de resgate serão canceladas.
+BTG Pactual
+11
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 20]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+6.17 Os pagamentos das parcelas de Amortização e/ou de resgate das Cotas serão
+efetuados, como regra geral, em moeda corrente nacional, por meio do Sistema de
+Pagamentos Brasileiro – SPB, observados os procedimentos do Agente Escriturador
+e do mercado organizado em que as Cotas estejam admitidas à negociação.
+6.18 Tendo em vista a responsabilidade do ADMINISTRADOR pela retenção de IR
+incidente sobre os rendimentos auferidos pelos Cotistas, nos termos da legislação em
+vigor, ao adquirir as Cotas da Classe no mercado secundário, o investidor fica ciente
+que a B3 realizará, caso aplicável, observadas suas restrições operacionais, o
+compartilhamento das informações de custo e data de aquisição das Cotas que
+tenham sido adquiridas no mercado secundário, preferencialmente de forma
+satisfatória ao Agente Escriturador, e este, repassará os dados ao ADMINISTRADOR,
+com o objetivo, único e exclusivo, de permitir a apuração da base de cálculo do IR
+aplicável. O não compartilhamento de informações nos referidos termos implica maior
+ônus tributário para o Cotista, uma vez que o ADMINISTRADOR não poderá aferir o
+custo e a data de aquisição das Cotas.
+6.19 O Cotista que não estiver sujeito à tributação do IR e/ou do IOF em razão de isenção,
+alíquota zero, imunidade e outros, poderá ser exigido pelo ADMINISTRADOR que
+apresente ao Agente Escriturador, documentação comprobatória de sua situação
+tributária sob pena de ter descontado da Amortização ou resgate os valores devidos,
+conforme o caso e nos termos da legislação em vigor.
+6.19.1 O Cotista que tenha apresentado documentação comprobatória de sua
+condição de imunidade ou isenção tributária que tiver essa condição alterada
+ou revogada por disposição normativa, seja por deixar de atender às condições
+e requisitos prescritos no dispositivo legal aplicável, ou por ter tal condição
+questionada por autoridade judicial, fiscal ou regulamentar competente, ou,
+ainda, por ter tal condição alterada e/ou revogada por qualquer outra razão que
+não as mencionadas acima, deverá comunicar esse fato, de forma detalhada e
+por escrito, ao ADMINISTRADOR, com cópia para o CUSTODIANTE, bem
+como prestar qualquer informação adicional em relação ao tema que lhe seja
+solicitada pelo ADMINISTRADOR e/ou pelo CUSTODIANTE.
+CAPÍTULO 7 – ORDEM DE ALOCAÇÃO DE RECURSOS
+7.1 O ADMINISTRADOR e o GESTOR obrigam-se a, a partir da Data da 1ª Integralização
+de Cotas até a liquidação integral das Obrigações do da Classe, utilizar os recursos
+disponíveis na Conta da Classe e/ou mantidos em Ativos Financeiros de Liquidez, em
+cada Dia Útil, de acordo com a seguinte ordem de prioridade de alocação de modo
+que cada item abaixo listado apenas será contemplado após o direcionamento do
+BTG Pactual
+12
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 21]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+montante total necessário para a satisfação dos itens anteriores, ressalvado, enquanto
+em curso um Evento de Liquidação, conforme abaixo::
+(i) Pagamento dos Encargos;
+(ii) Constituição e/ou recomposição da Reserva de Despesas de modo que esta,
+ao final de cada Dia Útil, seja equivalente ao montante estimado dos Encargos,
+a serem incorridos por, no mínimo, 6 (seis) meses calendário imediatamente
+subsequentes;
+(iii) Pagamento de resgate de Cotas aos Cotistas Dissidentes;
+(iv) Durante o Período de Investimento, aquisição pela Classe de Direitos
+Creditórios, observando-se a Política de Investimentos e os Critérios de
+Elegibilidade;
+(v) A qualquer momento durante o Prazo de Duração da Classe, aquisição de
+Ativos Financeiros de Liquidez, observando-se a Política de Investimentos;
+(vi) Após o Período de Investimento, pagamento de Amortização, se houver.
+CAPÍTULO 8 – ATRIBUIÇÃO DE RESULTADO ÀS COTAS E CÁLCULO DO VALOR
+UNITÁRIO
+8.1 As Cotas terão seu Valor Unitário calculado e divulgado pelo ADMINISTRADOR todo
+Dia Útil, no fechamento dos mercados, a partir do Dia Útil seguinte à Data da 1ª
+Integralização e até a data de resgate das Cotas ou na data de liquidação da Classe,
+conforme o caso. A primeira valorização ocorrerá no Dia Útil seguinte à respectiva
+Data da 1ª Integralização de Cotas, e a última na data de liquidação da Classe,
+conforme o caso.
+8.2 A partir da Data da 1ª Integralização de Cotas, o Valor Unitário, calculado no
+fechamento de cada Dia Útil, ao resultado da divisão do valor do Patrimônio Líquido
+apurado para o respectivo dia, pelo número de Cotas em circulação na respectiva data
+de cálculo.
+CAPÍTULO 9 – METODOLOGIA DE AVALIAÇÃO DOS ATIVOS DA CLASSE
+9.1 Os Direitos Creditórios e Ativos Financeiros de Liquidez que compõem a Carteira da
+Classe terão seus valores calculados todo Dia Útil conforme a metodologia de
+avaliação descrita no manual do ADMINISTRADOR ou, ainda, nos manuais do
+CUSTODIANTE, disponíveis nos seus respectivos websites, nos endereços
+https://www.btgpactual.com/asset-management/administracao-fiduciaria
+BTG Pactual
+13
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 22]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+9.2 As provisões para perdas e as perdas havidas com Direitos Creditórios ou com os
+Ativos Financeiros de Liquidez integrantes da Carteira serão, respectivamente,
+efetuadas ou reconhecidas nos termos da Instrução CVM 489. Desta forma, o valor
+do saldo dos Direitos Creditórios e/ou Ativos Financeiros de Liquidez será reduzido
+pelo valor da provisão efetuada ou perda reconhecida.
+9.2.1 O efeito de perda ou provisão para devedores duvidosos de Direitos Creditórios
+de um mesmo Devedor deverá ser mensurado levando-se em consideração o
+disposto no Art. 13 da Instrução CVM 489, sendo facultada a análise
+individualizada dos Direitos Creditórios, observada a metodologia de avaliação
+descrita no manual do ADMINISTRADOR ou, ainda, no manual do
+CUSTODIANTE.
+CAPÍTULO 10 – ASSEMBLEIA ESPECIAL DE COTISTAS
+10.1 Sem prejuízo de outros requisitos e informações previstos na regulamentação vigente,
+são aplicáveis à Assembleia Especial de Cotistas as mesmas disposições
+procedimentais da Assembleia Geral de Cotistas.
+10.2 A Assembleia Especial de Cotistas é responsável por deliberar sobre as matérias
+específicas da Classe de Cotas, sem prejuízo das demais disposições previstas na
+regulamentação aplicável, incluindo, mas não se limitando a:
+(i) deliberar sobre as demonstrações contábeis da Classe;
+(ii) deliberar sobre substituição de Prestadores de Serviços Essenciais;
+(iii) deliberar sobre elevação da Taxa de Administração e/ou Taxa de Performance,
+inclusive na hipótese de restabelecimento de taxa que tenha sido objeto de
+redução;
+(iv) deliberar sobre incorporação, fusão, cisão total ou parcial, a transformação ou
+liquidação da Classe;
+(v) alterações das características, vantagens, direitos e obrigações das Cotas;
+(vi) alterar critérios e procedimentos para Amortização e/ou resgate de Cotas
+mediante dação em pagamento de Direitos Creditórios;
+(vii) aprovar emissão de novas Cotas da Classe;
+(viii) deliberar sobre a eventual necessidade de aportes adicionais de recursos na
+Classe pelos Cotistas;
+(ix) alterações na Política de Investimentos;
+BTG Pactual
+14
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 23]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(x) alterações nos Critérios de Elegibilidade;
+(xi) alteração dos Eventos de Liquidação e/ou das consequências deles
+decorrentes em função do previsto neste Regulamento;
+(xii) plano de resolução do Patrimônio Líquido negativo da Classe, nos termos da
+Resolução 175; e
+(xiii) pedido de declaração judicial de insolvência da Classe.
+CAPÍTULO 11 – EVENTOS DE
+LIQUIDAÇÃO E PROCEDIMENTOS DE LIQUIDAÇÃO ANTECIPADA
+Eventos de Verificação de Patrimônio Líquido Negativo
+11.1 Os seguintes eventos obrigarão o ADMINISTRADOR a verificar se o Patrimônio
+Líquido da Classe está negativo:
+(i) qualquer pedido de declaração judicial de insolvência da Classe;
+(ii) pedido de recuperação extrajudicial, de recuperação judicial, ou de falência de
+Devedor e/ou emissor de ativos detidos pela Classe;
+(iii) condenação da Classe de natureza judicial e/ou arbitral e/ou administrativa e/ou
+outras similares ao pagamento de valor relevante de seu Patrimônio Líquido.
+Eventos de Liquidação
+11.2 As seguintes hipóteses são consideradas Eventos de Liquidação:
+(i) na hipótese de resilição do Contrato de Custódia ou renúncia do
+CUSTODIANTE, sem que tenha havido sua substituição por outra instituição,
+de acordo com os procedimentos estabelecidos neste Regulamento;
+(ii) renúncia do ADMINISTRADOR sem que a Assembleia Geral de Cotistas
+eficazmente nomeie instituição habilitada para substituí-lo, nos termos
+estabelecidos neste Regulamento;
+(iii) por determinação da CVM, em caso de violação de normas legais ou
+regulamentares;
+(iv) sempre que assim decidido pelos Cotistas em Assembleia Geral de Cotistas
+especialmente convocada para tal fim;
+(v) intervenção ou liquidação extrajudicial do CUSTODIANTE, ADMINISTRADOR,
+ou GESTOR, sem a sua efetiva substituição nos termos deste Regulamento;
+BTG Pactual
+15
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 24]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(vi) se, após 90 (noventa) dias do início das atividades da Classe, o Patrimônio
+Líquido diário inferior da Classe for inferior a R$ 1.000.000,00 (um milhão de
+reais) pelo período de 90 (noventa) dias consecutivos.
+Procedimentos de Liquidação Antecipada
+11.3 Verificado quaisquer dos Eventos de Liquidação, o ADMINISTRADOR deverá dar
+início aos procedimentos de liquidação antecipada da Classe, definidos nos itens a
+seguir.
+11.3.1 Na hipótese prevista no item 11.3 acima, o ADMINISTRADOR deverá: (i)
+interromper os procedimentos de aquisição de novos Direitos Creditórios e, se
+aplicável, de Amortização e resgate das Cotas; e (ii) convocar imediatamente
+uma Assembleia Geral de Cotistas, a fim de que os Cotistas deliberem sobre
+os procedimentos que serão adotados para preservar seus direitos, interesses
+e prerrogativas, assegurando-se, no caso de decisão assemblear pela
+interrupção dos procedimentos de liquidação antecipada da Classe, que os
+Cotistas Dissidentes solicitem o resgate de suas respectivas Cotas por seu
+respectivo Valor Unitário e de acordo com os prazos previstos neste
+Regulamento.
+11.3.2 Caso a Assembleia Geral de Cotistas referida no item 11.3.1 acima não seja
+instalada em segunda convocação, em virtude do não comparecimento de
+quaisquer Cotistas, o ADMINISTRADOR convocará nova Assembleia Geral de
+Cotistas; após o que, caso novamente não seja instalada em segunda
+convocação a referida Assembleia Geral de Cotistas, o ADMINISTRADOR
+poderá adotar os procedimentos descritos no item 11.3.3 abaixo.
+11.3.3 Exceto se a Assembleia Geral de Cotistas referida no item 11.3.1 acima
+determinar a não liquidação antecipada da Classe, a Classe resgatará todas as
+Cotas. O resgate das Cotas será realizado ao mesmo tempo, observados os
+seguintes procedimentos:
+O ADMINISTRADOR (i) liquidará todos os investimentos e aplicações detidas pela
+Classe, e (ii) transferirá todos os recursos recebidos à Conta da Classe;
+(i) todos os recursos decorrentes do recebimento, pela Classe, dos valores
+dos Direitos Creditórios, serão imediatamente destinados à Conta da
+Classe; e
+(ii) observada a ordem de alocação dos recursos definida no Capítulo 7
+acima, o ADMINISTRADOR debitará a Conta da Classe e procederá ao
+resgate antecipado das Cotas até o limite dos recursos disponíveis.
+BTG Pactual
+16
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 25]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+11.3.4 Na hipótese de insuficiência de recursos para o pagamento integral das Cotas,
+o ADMINISTRADOR poderá convocar Assembleia Geral de Cotistas para
+deliberar sobre a possibilidade do resgate dessas Cotas em Direitos Creditórios
+e/ou Ativos Financeiros de Liquidez, nos termos e condições constantes da
+legislação em vigor, que deverá observar a ordem de alocação dos recursos
+definida no Capítulo 7 acima.
+11.3.5 Qualquer entrega de Direitos Creditórios e/ou Ativos Financeiros de Liquidez,
+para fins de pagamento de resgate aos Cotistas, deverá ser realizada mediante
+a utilização de procedimento de rateio, considerando a proporção do número
+de Cotas detido por cada um dos Cotistas no momento do rateio em relação ao
+Patrimônio Líquido, fora do âmbito da B3.
+11.3.6 A Assembleia Geral de Cotistas deverá deliberar sobre os procedimentos de
+entrega dos Direitos Creditórios e Ativos Financeiros de Liquidez integrantes da
+Carteira como pagamento aos Cotistas pelo resgate de suas Cotas, observado
+o quórum de deliberação de que trata este Regulamento e a regulamentação
+aplicável.
+11.3.7 Caso a Assembleia Geral de Cotistas referida no item 11.3.6 acima não seja
+instalada em segunda convocação, em virtude do não comparecimento de
+quaisquer Cotistas, o ADMINISTRADOR convocará nova Assembleia Geral de
+Cotistas; após o que, caso novamente não seja instalada em segunda
+convocação a referida Assembleia Geral de Cotistas, o ADMINISTRADOR
+poderá adotar os procedimentos descritos no item 11.4 abaixo.
+11.4 Na hipótese do item 11.3.7 acima ou na hipótese de a Assembleia Geral de Cotistas
+referida no item 11.3.6 acima não chegar a acordo comum referente aos
+procedimentos de entrega dos Direitos Creditórios e/ou Ativos Financeiros de Liquidez
+integrantes da Carteira como pagamento aos Cotistas pelo resgate de suas Cotas, o
+ADMINISTRADOR – desde já investida pelos Cotistas dos bastantes poderes para
+tanto – entregará aos Cotistas, a título de resgate de suas Cotas, os Direitos
+Creditórios e/ou os Ativos Financeiros de Liquidez integrantes da Carteira mediante a
+constituição de um condomínio civil, nos termos do Art. 1.314 do Código Civil, o qual
+sucederá a Classe em todos os seus direitos e obrigações, sendo que o quinhão que
+caberá a cada Cotista será calculado de acordo com a proporção de Cotas detidas
+frente ao Patrimônio Líquido quando da constituição da efetiva liquidação da Classe.
+Após a constituição do condomínio acima referido, o ADMINISTRADOR estará
+desobrigada em relação às responsabilidades estabelecidas neste Regulamento,
+ficando autorizada a liquidar a Classe perante as autoridades competentes.
+BTG Pactual
+17
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 26]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+11.4.1 O ADMINISTRADOR deverá notificar os Cotistas, por meio (i) de carta
+endereçada a cada um dos Cotistas e/ou (ii) correio eletrônico endereçado a
+cada um dos Cotistas, conforme disposto neste Regulamento, para que os
+mesmos elejam um administrador para o referido condomínio de Direitos
+Creditórios e Ativos Financeiros de Liquidez, na forma do Art. 1.323 do Código
+Civil, informando a proporção de Direitos Creditórios e Ativos Financeiros de
+Liquidez a que cada Cotista faz jus, sem que isso represente qualquer
+responsabilidade do ADMINISTRADOR perante os Cotistas após a constituição
+do condomínio.
+11.4.2 Caso os titulares das Cotas não procedam à eleição do administrador do
+condomínio dentro do prazo de 30 (trinta) dias contados da notificação acima
+referida, essa função será exercida pelo titular de Cotas que detenha a maioria
+das Cotas.
+CAPÍTULO 12 – PRESTADORES DE SERVIÇOS
+Administração
+12.1 A Classe será administrada pelo ADMINISTRADOR. Observadas as limitações
+estabelecidas neste Regulamento e nas demais disposições legais e regulamentares
+vigentes, o ADMINISTRADOR tem poderes para praticar todos os atos necessários à
+administração da Classe, observadas as competências inerentes ao GESTOR.
+12.2 Incluem-se entre as obrigações do ADMINISTRADOR, contratar, em nome da Classe,
+se necessário, com terceiros devidamente habilitados e autorizados, os seguintes
+serviços: (i) tesouraria, controle e processamento dos ativos; (ii) escrituração das
+Cotas; e (iii) auditoria independente, nos termos do Art. 69 da Resolução CVM 175.
+12.3 Incumbe, ainda, ao ADMINISTRADOR as seguintes atividades:
+(i) sem prejuízo da observância dos procedimentos relativos às demonstrações
+contábeis, manter, separadamente, registros com informações completas sobre
+toda e qualquer modalidade de negociação realizada entre o
+ADMINISTRADOR, GESTOR, CUSTODIANTE, entidade registradora, e
+respectivas partes relacionadas, de um lado; e a Classe, de outro;
+(ii) encaminhar, ao Sistema de Informações de Créditos do BACEN – SCR,
+mensalmente, no prazo de até 10 (dez) Dias úteis após o mês a que se
+referirem, documento composto pelos dados individualizados de risco de
+crédito referentes a cada operação de crédito, conforme modelos disponíveis
+na página do BACEN na rede mundial de computadores;
+BTG Pactual
+18
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 27]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(iii) obter autorização específica do Devedor, passível de comprovação, para fins
+de consulta às informações constantes do SCR; e
+(iv) no que se refere à classe que adquira os precatórios federais, monitorar e
+informar, imediatamente, via comunicado ao mercado ou fato relevante, a
+depender da relevância, sobre quaisquer eventos de reavaliação do ativo.
+12.4 Incluem-se entre as obrigações do ADMINISTRADOR, sem prejuízo de outras
+previstas na regulamentação:
+(i) diligenciar para que sejam mantidos, às suas expensas, atualizados e em
+perfeita ordem:
+(a) o registro de Cotistas;
+(b) o livro de atas das Assembleias de Cotistas;
+(c) o livro ou lista de presença de Cotistas;
+(d) os pareceres do Auditor Independente; e
+(e) os registros contábeis referentes às operações e ao patrimônio da
+Classe;
+(ii) solicitar, se for o caso, a admissão à negociação das Cotas em mercado
+organizado;
+(iii) pagar a multa cominatória às suas expensas, nos termos da legislação vigente,
+por cada dia de atraso no cumprimento dos prazos previstos na regulamentação
+aplicável;
+(iv) elaborar e divulgar as informações periódicas e eventuais da Classe;
+(v) manter atualizada junto à CVM a lista de todos os prestadores de serviços
+contratados pela Classe, inclusive os Prestadores de Serviços Essenciais, bem
+como as demais informações cadastrais da Classe;
+(vi) manter serviço de atendimento ao Cotista, responsável pelo esclarecimento de
+dúvidas e pelo recebimento de reclamações;
+(vii) monitorar as hipóteses de Liquidação Antecipada;
+(viii) observar as disposições constantes do Regulamento; e
+(ix) cumprir as deliberações da Assembleia de Cotistas.
+12.5 É vedado ao ADMINISTRADOR, praticar os seguintes atos em nome da Classe:
+BTG Pactual
+19
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 28]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(i) contrair ou efetuar empréstimos inclusive na situação de empréstimo contraído
+para fazer frente ao inadimplemento de Cotistas que deixem de integralizar as
+Cotas que subscrevem;
+(ii) vender Cotas à prestação, sem prejuízo da possibilidade de integralização a
+prazo de Cotas Subscritas;
+(iii) garantir rendimento predeterminado aos Cotistas;
+(iv) utilizar recursos da classe para pagamento de seguro contra perdas financeiras
+de Cotistas; e
+(v) praticar qualquer ato de liberalidade.
+12.6 É vedado ao ADMINISTRADOR receber ou orientar o recebimento de depósito em
+conta corrente que não seja de titularidade da Classe ou seja conta-vinculada.
+12.7 É vedado ao ADMINISTRADOR, em nome da Classe: (a) prestar fiança, aval, aceite
+ou coobrigar-se sob qualquer outra forma; (b) realizar operações e negociar com
+ativos financeiros ou modalidades de investimento não previstos neste Regulamento;
+(c) aplicar recursos diretamente no exterior; (d) adquirir Cotas; (e) pagar ou ressarcir-
+se de multas impostas em razão do descumprimento de normas previstas neste
+Regulamento; (f) vender Cotas a prestação; (g) vender Cotas a instituições financeiras
+e sociedades de arrendamento mercantil cedentes de direitos creditórios, exceto
+quando se tratar de Cotas cuja subclasse subordine-se às demais para efeito de
+resgate; (h) prometer rendimento predeterminado aos Cotistas; (i) fazer, em sua
+propaganda ou em outros documentos apresentados aos investidores, promessas de
+retiradas ou de rendimentos, com base em seu próprio desempenho, no desempenho
+alheio ou no de ativos financeiros ou modalidades de investimento disponíveis no
+âmbito do mercado financeiro; (j) delegar poderes de gestão da Carteira; (k) obter ou
+conceder empréstimos; e (l) efetuar locação, empréstimo, penhor ou caução dos
+direitos e demais ativos integrantes da Carteira. O ADMINISTRADOR dispõe de
+regras e procedimentos adequados, por escrito e passíveis de verificação, que lhe
+permitem verificar o cumprimento, pelos prestadores de serviços contratos da Classe
+das funções para os quais foram contratados, sendo certo que tais regras e
+procedimentos disponibilizados e mantidos atualizados em seu website, no endereço
+www.btgpactual.com/asset-management/administracao-fiduciaria.
+BTG Pactual
+20
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 29]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Gestão
+12.8 O GESTOR, observadas as limitações legais e as previstas na regulamentação
+aplicável, tem poderes para praticar os atos necessários à gestão da Carteira de
+ativos, na sua respectiva esfera de atuação.
+12.9 Compete ao GESTOR negociar os Ativos da Carteira, bem como firmar, quando for o
+caso, todo e qualquer contrato ou documento relativo à negociação de Ativos,
+qualquer que seja a sua natureza, representando a Classe para essa finalidade.
+12.9.1 Sem prejuízo de outras atribuições impostas pela regulamentação aplicável, o
+GESTOR será responsável pelas seguintes atividades, de acordo com os
+termos deste Regulamento:
+(i) estruturar a Classe;
+(ii) adquirir, em nome da Classe, Direitos Creditórios e Ativos Financeiros de
+Liquidez, nos termos deste Regulamento, observados os termos e condições
+aplicáveis à referida aquisição (incluindo, mas não se limitando, a Política de
+Investimento e os Critérios de Elegibilidade , conforme aplicável);
+(iii) gerir os Direitos Creditórios e Ativos Financeiros de Liquidez integrantes
+da Carteira, em nome da Classe;
+(iv) executar a Política de Investimento e adotar todas as demais medidas
+relacionadas à gestão da Carteira, observadas a legislação e a regulamentação
+aplicáveis;
+(v) efetuar a correta formalização dos documentos relativos à cessão dos
+Direitos Creditórios; e
+(vi) registrar os Direitos Creditórios na entidade registradora da Classe ou
+entregá-los ao CUSTODIANTE ou ADMINISTRADOR, conforme o caso.
+12.10 Incluem-se entre as obrigações do GESTOR:
+(i) informar ao ADMINISTRADOR, de imediato, caso ocorra qualquer alteração em
+prestador de serviço por ela contratado;
+(ii) providenciar a elaboração do material de divulgação da classe para utilização
+pelos distribuidores, às suas expensas; e
+(iii) diligenciar para manter atualizada e em perfeita ordem, às suas expensas, a
+documentação relativa às operações da Classe.
+BTG Pactual
+21
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 30]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+12.11 No âmbito das diligências relacionadas à aquisição de Direitos Creditórios, o GESTOR
+deve verificar a possibilidade de ineficácia da cessão à classe em virtude de riscos de
+natureza fiscal, alcançando Direitos Creditórios que tenham Representatividade no
+patrimônio da classe, assim como dar ciência do risco, caso existente, no Termo de
+Adesão e no material de divulgação.
+12.12 É vedado ao GESTOR receber ou orientar o recebimento de depósito em conta
+corrente que não seja de titularidade da Classe ou seja conta-vinculada.
+12.13 É vedado ao GESTOR, em sua respectiva esfera de atuação, aceitar que as garantias
+em favor da classe sejam formalizadas em nome de terceiros que não representem a
+Classe, ressalvada a possibilidade de formalização de garantias em favor do
+ADMINISTRADOR, GESTOR ou terceiros que representem a Classe como titular da
+garantia, que devem diligenciar para segregá-las adequadamente dos seus próprios
+patrimônios.
+Não-Verificação do Lastro quando da Aquisição de Direitos Creditórios
+12.14 Esclarece-se que, tendo em vista que (i) os Direitos Creditórios detidos diretamente
+pela Classe são representadas, exclusivamente, por Cotas de Fundos Alvo, (ii) as
+Cotas de Fundos Alvo, correspondem aos direitos creditórios descritos no Art. 2º,
+inciso XII, alínea “d”, do Anexo Normativo II da Resolução CVM 175, (iii) os deveres
+de verificação da existência, integridade e titularidade do lastro previstos no Art. 36 do
+Anexo Normativo II da Resolução CVM 175 referem-se apenas aos títulos
+representativos de crédito, referidos na alínea “a” do inciso XII do art. 2º do Anexo
+Normativo II da Resolução CVM 175; não há obrigação do GESTOR de verificação do
+lastro nos termos do referido Art. 36, sem prejuízo dos deveres de diligência do
+GESTOR com relação às aquisições de Direitos Creditórios e aos instrumentos que
+celebrar, bem como das obrigações do CUSTODIANTE, conforme a regulamentação
+aplicável.
+Custódia
+12.15 Os serviços de custódia qualificada dos Direitos Creditórios e dos Ativos Financeiros
+de Liquidez serão prestados pelo CUSTODIANTE.
+12.16 São atribuições do CUSTODIANTE, observado o disposto neste Regulamento e na
+regulamentação aplicável:
+(i) realizar a liquidação física ou eletrônica e financeira relativas às Cotas de
+Fundos Alvo e Ativos Financeiros de Liquidez detidos pelos Fundo;
+BTG Pactual
+22
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 31]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(ii) cobrar e receber, em nome da classe, pagamentos, resgate de títulos ou
+qualquer outro rendimento relativo aos ativos da Carteira, depositando os
+valores recebidos diretamente em conta de titularidade da classe ou, se for o
+caso, em conta-vinculada; e
+12.17 O CUSTODIANTE poderá subcontratar prestadores de serviços para a prestação de
+determinados serviços à Classe, na forma da regulamentação aplicável, observado
+que os prestadores de serviços eventualmente subcontratados não podem ser, em
+relação à Classe, o originador, cedente, o GESTOR, consultoria especializada ou
+partes a eles relacionadas.
+CAPÍTULO 13 – TAXAS DE ADMINISTRAÇÃO, GESTÃO, PERFORMANCE E MÁXIMA DE
+CUSTÓDIA
+Taxa de Administração
+13.1 Pelos serviços de administração, controladoria e escrituração, a Classe pagará à
+Administradora, mensalmente, a Taxa de Administração no valor fixo e certo de R$
+4.000,00 (quatro mil reais), anualmente corrigida pelo Índice Geral de Preços –
+Mercado –(IGP-M) em janeiro de cada ano.
+13.1.1 Na hipótese de extinção do IGP-M, não divulgação ou impossibilidade de sua
+utilização, será utilizado o IPCA.
+13.1.2 A Taxa de Administração será calculada e provisionada todo Dia Útil à razão de
+1/252 (um inteiro e duzentos e cinquenta e dois avos) com base no valor do
+Patrimônio Líquido do Dia Útil anterior e paga mensalmente até o 5º Dia Útil de
+cada mês.
+13.1.3 A Taxa de Administração será paga mensalmente ao ADMINISTRADOR,
+observado o disposto no item 13.2 abaixo, por período vencido, no quinto Dia
+Útil do mês subsequente à prestação dos serviços, a partir do mês em que se
+der a Data de 1ª Integralização.
+13.2 O ADMINISTRADOR poderá estabelecer que parcelas da Taxa de Administração
+sejam pagas diretamente pela Classe aos prestadores de serviços contratados, desde
+que o somatório dessas parcelas não exceda o montante total da Taxa de
+Administração.
+13.3 Não serão cobradas da Classe ou dos Cotistas taxas de performance, ingresso ou de
+saída.
+13.4 Taxa de Gestão
+BTG Pactual
+23
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 32]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Pelos serviços de gestão, a Classe pagará a Taxa de Gestão equivalente a 0% (zero por
+cento) ao ano.
+Taxa Máxima de Custódia
+13.5 Pelos serviços de custódia qualificada dos Direitos Creditórios e dos Ativos
+Financeiros de Liquidez não será devida nenhuma remuneração ao CUSTODIANTE,
+de modo que taxa máxima de custódia a ser paga pela Classe ao CUSTODIANTE
+corresponde a 0% (zero por cento) ao ano.
+CAPÍTULO 14 – CUSTOS REFERENTES À DEFESA DOS INTERESSES DA CLASSE
+14.1 Caso a Classe não possua recursos disponíveis, em moeda corrente nacional,
+suficientes para a adoção e manutenção, direta ou indireta, dos procedimentos
+judiciais e extrajudiciais necessários à cobrança dos Direitos Creditórios e dos Ativos
+Financeiros de Liquidez de titularidade da Classe e à defesa dos direitos, interesses
+e prerrogativas da Classe, a maioria dos titulares das Cotas, reunidos em Assembleia
+Especial de Cotistas, poderá aprovar o aporte de recursos à Classe, por meio da
+integralização de novas Cotas, a ser realizada por todos os titulares das Cotas para
+assegurar, se for o caso, a adoção e manutenção dos procedimentos acima referidos.
+14.2 Todos os custos e despesas referidos neste Capítulo, inclusive para salvaguarda de
+direitos e prerrogativas da Classe e/ou com a cobrança judicial e/ou extrajudicial de
+Direitos Creditórios Inadimplidos ou Direitos Creditórios a Performar, serão de inteira
+responsabilidade da Classe, não estando o ADMINISTRADOR, o GESTOR, os
+Cedentes, os Devedores, o CUSTODIANTE e quaisquer de suas respectivas pessoas
+controladoras, sociedades por estes direta ou indiretamente controladas, a estes
+coligadas ou outras sociedades sob controle comum, em conjunto ou isoladamente,
+obrigados pelo adiantamento ou pagamento de valores relacionados aos
+procedimentos referidos neste Capítulo.
+14.3 A realização de despesas ou a assunção de obrigações, por conta e ordem da Classe,
+nos termos deste Capítulo, deverá ser previamente aprovada pelos titulares da
+maioria das Cotas reunidos na Assembleia Especial de Cotistas. Caso a realização
+das referidas despesas ou a assunção de obrigações seja aprovada na forma deste
+Capítulo, os Cotistas deverão definir na referida Assembleia Especial de Cotistas o
+cronograma de integralização das novas Cotas, as quais deverão ser integralizadas
+pelos titulares das Cotas, em moeda corrente nacional, na medida em que os recursos
+se façam necessários à realização dos procedimentos deliberados na referida
+Assembleia Especial de Cotistas, sendo vedada qualquer forma de compensação
+pelos Cotistas.
+BTG Pactual
+24
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 33]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+14.4 Na hipótese do item 14.1, nenhuma medida judicial ou extrajudicial será iniciada ou
+mantida pelo ADMINISTRADOR antes do recebimento integral do adiantamento a que
+se refere este Capítulo e da assunção pelos titulares das Cotas do compromisso de
+prover, na proporção de seus respectivos créditos, os recursos necessários ao
+pagamento de verba de sucumbência a que a Classe venha a ser eventualmente
+condenada.
+14.5 O ADMINISTRADOR, o GESTOR e o CUSTODIANTE, seus administradores,
+empregados e demais prepostos não são responsáveis por eventuais danos ou
+prejuízos, de qualquer natureza, sofridos pela Classe e pelos titulares das Cotas em
+decorrência da não propositura (ou prosseguimento) de medidas judiciais ou
+extrajudiciais necessárias à salvaguarda de seus direitos, garantias e prerrogativas,
+caso os referidos Cotistas não aportem os recursos suficientes para tanto, na forma
+prevista acima.
+14.6 Todos os valores aportados pelos Cotistas à Classe, nos termos deste Capítulo,
+deverão ser realizados em moeda corrente nacional, livres e desembaraçados de
+quaisquer taxas, impostos, contribuições ou encargos, presentes ou futuros, que
+incidam ou venham a incidir sobre tais pagamentos, incluindo as despesas
+decorrentes de tributos ou de contribuições incidentes sobre os pagamentos
+intermediários, independentemente de quem seja o contribuinte, de forma que a
+Classe receba as verbas devidas pelos seus valores integrais, acrescidos dos
+montantes necessários para que o mesmo possa honrar integralmente suas
+obrigações, nas respectivas datas de pagamento, sem qualquer desconto ou
+dedução, sendo expressamente vedada qualquer forma de compensação pelos
+Cotistas.
+CAPÍTULO 15 – FATORES DE RISCO
+15.1 A Carteira e, por consequência, seu patrimônio, estão submetidos a diversos riscos,
+incluindo, mas não se limitando, aos riscos abaixo relacionados. Antes de adquirir
+Cotas, o investidor deve ler cuidadosamente este Capítulo.
+15.1.1 Riscos de Crédito:
+(i) Risco de crédito relativo aos Direitos Creditórios. Decorre da capacidade
+dos Devedores e/ou coobrigados, conforme aplicável, de honrarem seus
+compromissos pontual e integralmente, conforme contratados. A Classe
+sofrerá o impacto do inadimplemento dos Direitos Creditórios detidos em
+Carteira ou via Fundos Alvo que estejam vencidos e não pagos e do não
+cumprimento, pelos Devedores e/ou coobrigados, conforme aplicável, de suas
+obrigações nos termos dos respectivos instrumentos. A Classe somente
+BTG Pactual
+25
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 34]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+procederá a amortização das Cotas em moeda corrente nacional na medida
+em que os Direitos Creditórios sejam pagos pelos Devedores e/ou
+coobrigados, conforme aplicável, e desde que os respectivos valores sejam
+transferidos à Classe, não havendo garantia de que o pagamento das Cotas
+ocorrerá integralmente conforme estabelecido neste Regulamento e demais
+documentos que o integrem, conforme aplicável. Nessas hipóteses, não será
+devido pela Classe, pelo ADMINISTRADOR, pelo GESTOR, e/ou pelo
+CUSTODIANTE, qualquer multa ou penalidade, de qualquer natureza.
+Em caso de instauração de pedido de falência, recuperação judicial, de plano
+de recuperação extrajudicial ou qualquer outro procedimento de insolvência
+dos Devedores e/ou coobrigados, conforme aplicável, a Classe poderá não
+receber os pagamentos dos Direitos Creditórios que compõem sua Carteira, o
+que poderá afetar adversamente os resultados da Classe.
+(ii) Risco de crédito decorrente do investimento em Direitos Creditórios
+vencidos. Consiste no risco dos Direitos Creditórios adquiridos após o
+respectivo vencimento não serem pagos ou serem quitados parcialmente, em
+virtude do insucesso das ações de cobrança e/ou de limitações na capacidade
+financeira dos Devedores. Não é possível garantir em que medida ou em que
+data os Direitos Creditórios vencidos e não pagos serão adimplidos. O não
+pagamento, o pagamento parcial, ou mesmo a demora no pagamento de
+referidos Direitos Creditórios podem provocar perdas aos Fundos Alvo,
+conforme aplicável, à Classe e aos Cotistas.
+(iii) Risco de crédito relativo aos Ativos Financeiros de Liquidez. Decorre da
+capacidade de pagamento dos devedores e/ou emissores dos Ativos
+Financeiros de Liquidez e/ou das contrapartes da Classe em operações com
+tais ativos. Alterações no cenário macroeconômico que possam comprometer
+a capacidade de pagamento, bem como alterações nas condições financeiras
+dos emissores dos referidos Ativos Financeiros de Liquidez e/ou na percepção
+do mercado acerca de tais emissores ou da qualidade dos créditos, podem
+trazer impactos significativos aos preços e liquidez dos Ativos Financeiros de
+Liquidez emitidos por esses emissores, provocando perdas para a Classe e
+para os Cotistas. Ademais, a falta de capacidade e/ou disposição de
+pagamento de qualquer dos emissores dos Ativos Financeiros de Liquidez ou
+das contrapartes nas operações integrantes da Carteira acarretará perdas para
+a Classe, podendo este, inclusive, incorrer em custos com o fim de recuperar
+os seus créditos.
+BTG Pactual
+26
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 35]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(iv) Riscos de invalidade ou ineficácia da cessão de Direitos Creditórios. A
+cessão de Direitos Creditórios aos Fundos Alvo pode ser invalidada ou tornar-
+se ineficaz por decisão judicial e/ou administrativa. Assim, a Classe poderá
+incorrer no risco de os Direitos Creditórios integrantes da Carteira, direta ou
+indiretamente, serem alcançados por obrigações assumidas pelo Cedente e/ou
+por um Devedor, os recursos decorrentes de seus pagamentos serem
+bloqueados e/ou redirecionados para pagamentos de outras dívidas por
+obrigações do Cedente e/ou de um Devedor, inclusive em decorrência de
+pedidos de intervenção, recuperação judicial, recuperação extrajudicial,
+falência, liquidação extrajudicial ou regimes especiais, conforme o caso, do
+Cedente e/ou de um Devedor, ou em outro procedimento de natureza similar,
+conforme aplicável. Os Direitos Creditórios adquiridos pela Classe, direta ou
+indiretamente, poderão ainda ser afetados e ter seu pagamento prejudicado
+caso venham a ser propostos ou requeridos pedidos de recuperação judicial,
+de falência, de liquidação ou de procedimentos de natureza similar contra os
+Devedores ou, quando houver coobrigação, os Cedentes. Além disso, o
+mercado para negociação de Direitos Creditórios é não necessariamente
+utiliza de infraestruturas comuns tal como mercados organizados e
+registradoras de direitos creditórios e, desse modo, poderá não ser
+evidenciado previamente caso os Direitos Creditórios a serem adquiridos pelos
+Fundos Alvo tenham sido cedidos para diversas pessoas antes ou após a
+cessão para os Fundos Alvo. Os principais eventos que podem afetar
+consumar tais riscos consistem: (i) na revogação da cessão dos Direitos
+Creditórios à Classe ou aos Fundos Alvo na hipótese de falência dos
+respectivos Cedentes; (ii) na existência de garantias reais sobre os Direitos
+Creditórios, constituídas antes da sua cessão à Classe ou aos Fundos Alvo e
+omitidas por seus respectivos Cedentes ou Devedores; (iii) na penhora ou
+outra forma de constrição judicial sobre os Direitos Creditórios; (iv) na
+verificação, em processo judicial, de fraude contra credores ou fraude à
+execução praticadas pelos Cedentes de tais Direitos Creditórios; e/ou (v) na
+possibilidade de pagamento de apenas parte do valor dos Direitos Creditórios,
+e em condições diferentes das originalmente pactuadas, em caso de
+recuperação judicial ou extrajudicial, falência ou liquidação dos Devedores.
+(v) Os Cedentes não necessariamente garantem a solvência dos seus
+respectivos Devedores. Como regra geral, os Cedentes dos Direitos
+Creditórios não assumirão responsabilidade pelo seu pagamento ou pela
+solvência dos respectivos Devedores. A Classe sofrerá o impacto do
+BTG Pactual
+27
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 36]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+inadimplemento dos Direitos Creditórios vencidos e não pagos pelos Cedentes
+e/ou pelos respectivos Devedores.
+(vi) Alteração na Forma de Pagamento de Direitos Creditórios em face de Entes
+Públicos. Em relação aos Direitos Creditórios que sejam consubstanciados em
+precatórios e direitos de crédito em face de entes públicos, assim como ocorreu
+com a Emenda Constitucional n.º 30, que permitiu a prorrogação dos
+pagamentos dos débitos judiciais pelo seu valor real, em moeda corrente,
+acrescido de juros legais, em prestações anuais, iguais e sucessivas, pelo
+prazo máximo de dez anos bem como com as Emendas Constitucionais 113 e
+114, que inseriram limite para pagamento de precatórios pela União Federal
+até 2026, não há garantia de que não seja promulgada uma nova emenda à
+Constituição Federal alterando as condições de pagamento de precatórios.
+Qualquer alteração nas condições de pagamento de precatórios poderá afetar
+negativamente o desempenho dos Fundos Alvo e, consequentemente, a
+rentabilidade das Cotas.
+(vii) Não Inclusão dos Pagamentos dos Direitos Creditórios no Orçamento
+do Devedor. Em relação aos Direitos Creditórios que sejam consubstanciados
+em precatórios e direitos de crédito em face de entes públicos, a Constituição
+Federal prevê que o valor das obrigações decorrentes de sentenças judiciais
+transitadas em julgado, em que o Devedor seja condenado, esteja previsto na
+Lei Orçamentária Anual. Caso haja alguma falha na elaboração do projeto de
+referida lei, ou caso não haja aprovação de referida lei, ou ainda, por qualquer
+motivo, o referido diploma legal seja aprovado sem a previsão de pagamento
+do Direito Creditório, poderá ocorrer atraso no pagamento de Direitos
+Creditórios, além do entrave burocrático que terá de ser superado para que
+efetivamente seja quitado o débito. Caso isso ocorra com relação a um Direito
+Creditório integrante da carteira dos Fundos Alvo, o desempenho da Classe
+poderá ser impactado de forma negativa, assim como o investimento realizado
+pelos Cotistas.
+(viii) Inexistência de descrição dos processos de origem dos Direitos
+Creditórios e das políticas de concessão de crédito pelos Cedentes. Tendo em
+vista que os Fundos Alvo buscarão adquirir, de tempos em tempos, Direitos
+Creditórios originados por Cedentes distintos, e que cada Direito Creditório terá
+sido objeto de processos de origem e de políticas de concessão de crédito
+distintos, não é possível pré-estabelecer, e, portanto, não está contida no
+Regulamento descrição dos processos de origem e das políticas de concessão
+dos Direitos Creditórios que serão adquiridos pelos Fundos Alvo e,
+BTG Pactual
+28
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 37]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+indiretamente pela Classe, tampouco descrição dos fatores de risco
+específicos associados a tais processos e políticas. Dessa forma, os Direitos
+Creditórios que vierem a ser adquiridos pelos Fundos Alvo poderão ser
+originados com base em políticas de concessão de crédito que não assegurem
+a ausência de eventuais vícios na sua originação e/ou formalização, o que
+poderá dificultar ou até mesmo inviabilizar a recuperação de parte ou da
+totalidade dos pagamentos referentes aos referidos Direitos Creditórios
+integrantes da Carteira pela Classe.
+(ix) Possibilidade de aquisição de Direitos Creditórios cedidos por Cedentes
+e/ou devidos por Devedores cujas demonstrações financeiras não sejam
+auditadas. A Classe, desde que sejam respeitados os limites de concentração
+previstos neste Regulamento, poderá manter a qualquer tempo em sua
+Carteira, Direitos Creditórios cedidos por Cedentes e/ou devidos por
+Devedores cujas demonstrações financeiras não sejam auditadas por Auditor
+Independente registrado na CVM. Nesse sentido, não haverá verificação
+independente sobre tais demonstrações financeiras que afirme se estas
+representam adequadamente, em todos os aspectos relevantes, as
+respectivas posições patrimoniais e financeiras, os resultados de suas
+operações, as mutações de seus respectivos patrimônios líquidos tampouco
+as origens e aplicações de seus recursos.
+15.1.2 Riscos de Mercado:
+(i) Efeitos da política econômica do Governo Federal. A Classe, os Ativos
+Financeiros de Liquidez, os Fundos Alvo, os Cedentes, quando aplicável, e os
+Devedores estão sujeitos aos efeitos da política econômica praticada pelo
+Governo Federal. O Governo Federal intervém frequentemente na política
+monetária, fiscal e cambial e, consequentemente, na economia do País. As
+medidas que podem vir a ser adotadas pelo Governo Federal para estabilizar
+a economia e controlar a inflação compreendem controle de salários e preços,
+desvalorização cambial, controle de capitais e limitações no comércio exterior,
+entre outras. O negócio, a condição financeira e os resultados dos Cedentes e
+Devedores, os setores econômicos específicos em que atuam, os Ativos
+Financeiros de Liquidez da Classe, bem como a originação e pagamento dos
+Direitos Creditórios podem ser adversamente afetados por mudanças nas
+políticas governamentais, bem como por: (i) flutuações das taxas de câmbio;
+(ii) alterações na inflação; (iii) alterações nas taxas de juros; (iv) alterações na
+política fiscal; e (v) outros eventos políticos, diplomáticos, sociais e econômicos
+que possam afetar o Brasil, ou os mercados internacionais.
+BTG Pactual
+29
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 38]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Dessa forma, as oscilações acima referidas podem impactar negativamente o
+patrimônio da Classe e a rentabilidade das Cotas. Medidas do Governo Federal
+para manter a estabilidade econômica, bem como a especulação sobre
+eventuais atos futuros do governo, podem gerar incertezas sobre a economia
+brasileira e uma maior volatilidade no mercado de capitais nacional, afetando
+adversamente os negócios, a condição financeira e os resultados dos
+Cedentes e Devedores, bem como a liquidação dos Direitos Creditórios pelos
+respectivos Devedores.
+(ii) Flutuação dos Ativos Financeiros de Liquidez. O valor dos Ativos
+Financeiros de Liquidez que integram a Carteira pode aumentar ou diminuir de
+acordo com as flutuações de preços e cotações de mercado. Em caso de
+queda do valor dos ativos, o patrimônio da Classe pode ser afetado. Não há
+garantia de que a queda nos preços dos ativos integrantes da Carteira não irá
+se estender por períodos longos e/ou indeterminados.
+15.1.3 Riscos de Liquidez:
+(i) Liquidez relativa aos Direitos Creditórios. Em decorrência da iliquidez dos
+Direitos Creditórios a serem adquiridos pelos Fundos Alvo, principalmente
+considerando o foco predominante de investimento da Classe, existe a
+possibilidade de a Classe não estar apta a efetuar pagamentos relativos a
+amortizações de Cotas nas datas esperadas pelos Cotistas. O
+ADMINISTRADOR, o CUSTODIANTE e o GESTOR não podem assegurar que
+as amortizações das Cotas ocorrerão em recursos disponíveis nas datas em
+que forem esperadas, não sendo devido, pela Classe ou qualquer outra
+pessoa, incluindo o ADMINISTRADOR e o GESTOR, qualquer multa ou
+penalidade, de qualquer natureza, na hipótese de atraso ou falta de pagamento
+dos resgates em virtude de inexistência de recursos suficientes na Classe.
+(ii) Baixa liquidez para os Direitos Creditórios no mercado secundário. O
+investimento da Classe em Direitos Creditórios apresenta peculiaridades em
+relação às aplicações usuais da maioria dos fundos de investimento brasileiros,
+haja vista que não existe, no Brasil, mercado secundário com liquidez para os
+Direitos Creditórios. Caso a Classe precise vender os Direitos Creditórios,
+poderá não haver mercado comprador ou o preço de alienação de tais Direitos
+Creditórios poderá refletir essa falta de liquidez, causando perdas à Classe e,
+por conseguinte, aos seus Cotistas.
+(iii) Classe fechada e restrições à negociação das Cotas. A Classe é
+constituída sob a forma de condomínio fechado, de modo que as Cotas
+somente serão resgatadas em virtude da liquidação da Classe. Até que se
+BTG Pactual
+30
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 39]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+encerre o Prazo de Duração, o Cotista titular das Cotas não terá liquidez em
+seu investimento na Classe, exceto (a) por ocasião das amortizações e dos
+resgates, nos termos deste Regulamento; (b) por meio da alienação de suas
+Cotas no mercado secundário; ou (c) na liquidação antecipada do FUNDO ou
+da Classe.
+Além disso, atualmente, o mercado secundário de cotas de fundos de
+investimento, e em especial de fundos de investimento em Direitos Creditórios
+não padronizados, apresenta baixa liquidez, o que pode dificultar a venda das
+Cotas ou ocasionar a obtenção de um preço de venda que cause perda de
+patrimônio ao Cotista. Não há qualquer garantia do ADMINISTRADOR, do
+GESTOR, ou do CUSTODIANTE em relação à possibilidade de venda das
+Cotas no mercado secundário ou ao preço obtido por elas, ou mesmo garantia
+de saída ao Cotista.
+(iv) Liquidez relativa aos Ativos Financeiros de Liquidez. Diversos motivos
+podem ocasionar a falta de liquidez dos mercados nos quais os títulos e valores
+mobiliários integrantes da Carteira são negociados, incluindo quaisquer
+condições atípicas de mercado. Caso isso ocorra, a Classe estará sujeita a
+riscos de liquidez dos Ativos Financeiros de Liquidez detidos em Carteira,
+situação em que a Classe poderá não estar apta a efetuar pagamentos
+relativos a resgates de suas Cotas e/ou poderá ser obrigado a se desfazer de
+tais Ativos Financeiros de Liquidez em condições menos favoráveis do que se
+não houvesse a referida situação de falta de liquidez.
+(v) Liquidação antecipada do FUNDO ou da Classe. Observado o disposto
+neste Regulamento, o FUNDO ou a Classe poderão ser liquidados
+antecipadamente, caso ocorra qualquer Evento de Liquidação, ou se assim
+deliberado pelos Cotistas reunidos em Assembleia Geral de Cotistas. Por este
+motivo, os Cotistas poderão ter seu horizonte original de investimento reduzido
+e poderão não conseguir reinvestir os recursos recebidos com a mesma
+remuneração buscada pela Classe, não sendo devida pela Classe, pelo
+ADMINISTRADOR, pelo GESTOR ou pelo CUSTODIANTE qualquer multa ou
+penalidade, a qualquer título, em decorrência desse fato. Adicionalmente,
+ocorrendo qualquer uma das hipóteses de liquidação antecipada do FUNDO
+ou da Classe, poderá não haver recursos disponíveis em moeda corrente
+nacional para realizar o pagamento aos Cotistas, que poderão ser pagos com
+os Direitos Creditórios e Ativos Financeiros de Liquidez detidos em Carteira,
+os quais estão sujeitos aos riscos apontados nos itens (iii) e (iv) acima.
+BTG Pactual
+31
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 40]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(vi) Amortização condicionada das Cotas. A única fonte de recursos da
+Classe para efetuar o pagamento de resgate ou amortização das Cotas,
+conforme o caso, é a liquidação: (i) dos Direitos Creditórios, pelos respectivos
+Devedores; e (ii) dos Ativos Financeiros de Liquidez, pelas respectivas
+contrapartes. Após o recebimento desses recursos e, se for o caso, depois de
+esgotados todos os meios cabíveis para a cobrança, extrajudicial ou judicial,
+dos referidos ativos, a Classe não disporá de quaisquer outras verbas para
+efetuar o resgate ou amortização das Cotas, conforme o caso, o que poderá
+acarretar prejuízo aos Cotistas.
+Ademais, a Classe está exposta a determinados riscos inerentes aos Direitos
+Creditórios e Ativos Financeiros de Liquidez e aos mercados em que são
+negociados, incluindo a eventual impossibilidade de alienar ativos em caso de
+necessidade, especialmente os Direitos Creditórios, devido à inexistência de
+um mercado secundário ativo e organizado para a negociação dessa espécie
+de ativo. Considerando-se a sujeição do resgate das Cotas à liquidação dos
+Direitos Creditórios e/ou dos Ativos Financeiros de Liquidez, conforme descrito
+acima, tanto o ADMINISTRADOR quanto o GESTOR e o CUSTODIANTE
+estão impossibilitados de assegurar que os resgates das Cotas ocorrerão nas
+datas originalmente previstas, não sendo devido, nesta hipótese, pela Classe
+ou qualquer outra pessoa, incluindo o ADMINISTRADOR, o GESTOR e o
+CUSTODIANTE, qualquer multa ou penalidade, de qualquer natureza.
+15.1.4 Riscos Operacionais:
+(i) Risco de sistemas. Dada a complexidade operacional própria dos fundos
+de investimento em Direitos Creditórios, não há garantia de que as trocas de
+informações entre os sistemas eletrônicos do CUSTODIANTE, do
+ADMINISTRADOR, do GESTOR, da Classe e, quando aplicável, dos
+Cedentes, dos Devedores e/ou coobrigados, conforme aplicável, se darão
+livres de erros. Caso qualquer desses riscos venha a se materializar, a
+aquisição, cobrança ou realização dos Direitos Creditórios poderá ser
+adversamente afetada, prejudicando o desempenho da Classe.
+(ii) Risco de Fungibilidade. Em seu curso normal, os Direitos Creditórios a
+serem adquiridos pela Classe serão cobrados pelo CUSTODIANTE e pagos
+diretamente na Conta da Classe ou em Conta Vinculada de titularidade do
+Cedente. Recursos eventualmente recebidos em outras contas, por equívoco,
+devem ser devidamente repassados à Classe. Desse modo, eventualmente,
+uma vez que os valores referentes aos Direitos Creditórios poderão transitar
+por contas bancárias de outra instituição até o seu recebimento pela Classe,
+BTG Pactual
+32
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 41]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+há o risco de que tais recursos não sejam repassados à Classe nos prazos
+estabelecidos neste Regulamento, por razão, exemplificativamente, de
+intervenção administrativa, erros operacionais, indisponibilidade de recursos,
+ou, ainda, em decorrência, ações judiciais, pedidos de recuperação judicial ou
+de falência, ou planos de recuperação extrajudicial, ou em outro procedimento
+de natureza similar. Apesar da obrigação dos Cedentes de, quando os
+recursos forem equivocadamente depositados em contas de sua titularidade,
+realizarem as transferências de tais recursos para a Conta da Classe, a
+rentabilidade das Cotas pode ser negativamente afetada, causando prejuízo à
+Classe e aos Cotistas, caso haja inadimplemento pelos Cedentes ou
+Devedores, no cumprimento de sua referida obrigação, inclusive em razão de
+falhas operacionais no processamento e na transferência dos recursos para a
+Conta da Classe.
+(iii) Risco de conciliação de recursos recebidos extra cobrança. Existe a
+possibilidade de chegada de recursos em contas de cobrança da Classe por
+outros meios de pagamento que não a cobrança bancária. Atrasos nessa
+conciliação em razão de dificuldades de identificação dos recursos pode afetar
+adversamente o Patrimônio Líquido causando prejuízo à Classe e aos Cotistas.
+15.1.5 Outros Riscos:
+(i) Cobrança judicial ou extrajudicial dos Direitos Creditórios. No caso de os
+Devedores inadimplirem as obrigações dos pagamentos dos Direitos
+Creditórios de titularidade da Classe, poderá haver cobrança judicial e/ou
+extrajudicial dos valores devidos. Neste caso, além da Classe incorrer em
+maiores custos relacionados à cobrança dos Direitos Creditórios Inadimplidos,
+nada garante que referidas cobranças atingirão os resultados almejados, qual
+seja, a recuperação do valor integral dos Direitos Creditórios Inadimplidos.
+Nesta hipótese, a rentabilidade da Classe será afetada negativamente.
+(ii) Risco de concentração. O risco da aplicação na Classe possui forte
+correlação com a concentração da Carteira, sendo que, quanto maior for a
+concentração da Carteira, maior será a chance de a Classe sofrer perda
+patrimonial significativa que afete negativamente a rentabilidade das Cotas. A
+Classe não possui limite de concentração por Devedor ou originador dos
+Direitos Creditórios, exceto por aqueles previstos na Resolução CVM 175,
+razão pela qual a Classe poderá estar exposto a significativa
+concentração por Devedor. Não é possível garantir que os limites de
+concentração contidos na Política de Investimentos, ainda que atendidos,
+BTG Pactual
+33
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 42]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+serão suficientes que o Patrimônio Líquido não sofra perdas que possam afetar
+a rentabilidade das Cotas.
+(iii) Possibilidade de conflito de interesses entre Cotistas. As Cotas poderão
+ser adquiridas por investidores que sejam sociedades coligadas, controladas
+ou controladoras, diretas ou indiretas, dos Devedores. Nessa hipótese, poderá
+haver situações em que haja conflito entre os interesses dessas sociedades e
+o interesse dos demais Cotistas, podendo qualquer dessas sociedades,
+inclusive, aprovar deliberações contrárias aos interesses dos demais Cotistas
+caso sejam titulares da maioria das Cotas presentes às Assembleias Gerais.
+(iv) Risco de ausência de registro dos Contratos de Cessão ou termos de
+cessão. para que o Contrato de Cessão e/ou seus respectivos termos de
+cessão firmados pelos Fundos Alvo possuam efeitos perante terceiros eles
+devem, necessariamente, ser registrados em Cartório de Registro de Títulos e
+Documentos do domicílio do Cedente e do cessionário. O Contrato de Cessão
+e os termos de cessão poderão não ser levados a registro nos referidos
+cartórios do domicílio dos Fundos Alvo e dos Cedentes, o que irá ocasionar a
+ineficácia de tais cessões em relação a terceiros. A não realização do registro
+poderá impossibilitar os Fundos Alvo de cobrar ou recuperar os Direitos
+Creditórios em determinadas situações, como, por exemplo, nos casos de
+dupla cessão, constrição judicial e falência ou liquidação extrajudicial dos
+Cedentes. Eventuais questionamentos à eficácia da cessão dos Direitos
+Creditórios poderão acarretar perdas à Classe e aos Cotistas.
+(v) Risco de descontinuidade. Os Devedores podem, nos termos dos
+instrumentos por meio dos quais foram constituídos os respectivos Direitos
+Creditórios, possuir o direito de proceder ao pagamento antecipado de tais
+Direitos Creditórios. Este evento poderá prejudicar o atendimento, pela Classe,
+de seus objetivos e/ou afetar sua capacidade de atender aos índices,
+parâmetros e indicadores definidos neste Regulamento.
+Este Regulamento estabelece algumas hipóteses nas quais os Cotistas,
+reunidos em Assembleia Geral de Cotistas, poderão optar pela liquidação
+antecipada do FUNDO ou da Classe, além de outras hipóteses em que o
+resgate ou amortização das Cotas, conforme o caso, poderá ser realizado
+mediante a entrega de Direitos Creditórios e Ativos Financeiros de Liquidez.
+Nessas situações, os Cotistas poderão encontrar dificuldades (i) para vender
+os Direitos Creditórios e Ativos Financeiros de Liquidez recebidos quando do
+vencimento antecipado da Classe ou (ii) cobrar os valores devidos pelos
+Devedores dos Direitos Creditórios.
+BTG Pactual
+34
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 43]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+(vi) Riscos e custos de cobrança. Os custos incorridos com os procedimentos
+judiciais ou extrajudiciais necessários à cobrança dos Direitos Creditórios e dos
+demais ativos integrantes da Carteira e dos Fundos Alvo e à salvaguarda dos
+direitos, interesses ou garantias dos Cotistas são de inteira e exclusiva
+responsabilidade da Classe, sempre observado o que seja deliberado pelos
+Cotistas em Assembleia de Cotistas. Caso a Classe não disponha de recursos
+suficientes, o ADMINISTRADOR, o GESTOR, o CUSTODIANTE e/ou
+quaisquer de suas respectivas pessoas controladoras, as sociedades por estes
+direta ou indiretamente controladas e coligadas ou outras sociedades sob
+controle comum, não são responsáveis, seja em conjunto ou isoladamente,
+pela adoção ou manutenção dos referidos procedimentos. O ingresso em juízo
+submete, ainda, a Classe à discricionariedade e ao convencimento dos
+julgadores das ações.
+Nestas hipóteses, a Assembleia Geral de Cotistas também poderá deliberar
+por maioria das Cotas emitidas, sobre a emissão de novas Cotas para aporte
+pelos Cotistas, de recursos para que a Classe possa arcar com os
+compromissos assumidos. Assim, ao aplicar na Classe o Cotista está sujeito
+ao risco de perda de parte ou da totalidade de seu patrimônio investido,
+podendo ser, inclusive, chamado a aportar recursos adicionais.
+(vii) Limitação do gerenciamento de riscos. A realização de investimentos na
+Classe expõe o investidor a riscos a que a Classe está sujeita, os quais
+poderão acarretar perdas para os Cotistas. Não há qualquer garantia de
+completa eliminação da possibilidade de perdas para a Classe e para os
+Cotistas. Em condições adversas de mercado, esses sistemas de
+gerenciamento de riscos poderão ter sua eficiência reduzida.
+(viii) Risco decorrente da precificação dos ativos. Os ativos integrantes da
+Carteira serão avaliados de acordo com critérios e procedimentos
+estabelecidos para registro e avaliação conforme regulamentação em vigor.
+Referidos critérios, tais como os de marcação a mercado dos Ativos
+Financeiros de Liquidez (mark-to-market), poderão causar variações nos
+valores dos ativos integrantes da Carteira, resultando em aumento ou redução
+do valor das Cotas.
+(ix) Inexistência de garantia de rentabilidade. O ADMINISTRADOR, o
+CUSTODIANTE e o GESTOR não garantem nem se responsabilizam pela
+rentabilidade da Classe. Caso os ativos da Classe, incluindo os Direitos
+Creditórios, não constituam patrimônio suficiente para a valorização das Cotas,
+a rentabilidade das Cotas poderá ser reduzida, inexistente ou, ainda, negativa.
+BTG Pactual
+35
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 44]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Dessa forma, existe a possibilidade de a Classe não possuir caixa suficiente
+para pagamento de suas despesas, caso em que os Cotistas poderão ser
+chamados para realizar novos aportes na Classe. Dados de rentabilidade
+verificados no passado com relação a qualquer fundo de investimento em
+direitos creditórios no mercado, ou à própria Classe, não representam garantia
+de rentabilidade futura.
+(x) Risco de descaracterização do regime tributário aplicável à Classe. O
+GESTOR buscará compor a Carteira com Ativos Financeiros de Liquidez e
+Direitos Creditórios, conforme aplicável, que sejam compatíveis com a
+classificação do FUNDO ou da Classe como um fundo de investimento de
+longo prazo para fins tributários, considerando-se como tal um fundo de
+investimento que possui uma carteira de ativos com prazo médio superior a
+365 (trezentos e sessenta e cinco) dias, nos termos da legislação aplicável.
+Todavia, não é possível garantir que tais ativos serão efetivamente adquiridos
+e, portanto, não há garantia de que a Classe seja classificável como
+investimento de longo prazo para fins de aplicação do regime tributário a seus
+Cotistas.
+(xi) Risco de intervenção ou liquidação judicial do ADMINISTRADOR. A
+Classe está sujeito ao risco dos efeitos de decretação de intervenção ou de
+liquidação judicial do ADMINISTRADOR e/ou do CUSTODIANTE, nos termos
+da Lei nº 6.024, de 13 de março de 1974, conforme alterada.
+(xii) Possibilidade de eventuais restrições de natureza legal ou regulatória. A
+Classe também poderá estar sujeito a outros riscos, exógenos ao controle do
+ADMINISTRADOR ou dos demais prestadores de serviços da Classe,
+advindos de eventuais restrições futuras de natureza legal e/ou regulatória que
+podem afetar a validade da constituição e/ou da cessão dos Direitos
+Creditórios para a Classe. Na hipótese de tais restrições ocorrerem, o fluxo de
+cessões de Direitos Creditórios à Classe poderá ser interrompido, podendo
+desta forma comprometer a continuidade da Classe e o horizonte de
+investimento dos Cotistas. Além disso, os Direitos Creditórios já integrantes da
+Carteira podem ter sua validade questionada, podendo acarretar, desta forma,
+prejuízos aos Cotistas.
+(xiii) Risco de governança. Caso a Classe venha a emitir novas Cotas, seja
+mediante deliberação em Assembleia de Cotistas e/ou por ato unilateral do
+ADMINISTRADOR, nos termos deste Regulamento, a proporção da
+participação então detida pelos Cotistas na Classe poderá ser alterada de
+modo que os novos Cotistas podem modificar a relação de poderes para
+BTG Pactual
+36
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 45]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+aprovação de alterações a este Regulamento e demais matérias de
+competência da Assembleia Geral de Cotistas.
+(xiv) Risco Regulatório e Judicial. Eventuais alterações ou novas normas ou
+leis aplicáveis à Classe, seus ativos e a eventuais Fundos Alvo, incluindo, mas
+não se limitando àquelas referentes a tributos, bem como decisões judiciais ou
+jurisprudência aplicando as regulamentações existentes ou interpretando
+novas regulamentações, podem causar um efeito adverso relevante no preço
+dos ativos e/ou na performance das posições financeiras adquiridas pela
+Classe e/ou pelos Fundos Alvo. Ainda, nesse sentido, poderão ocorrer
+interferências de autoridades governamentais e órgãos reguladores na
+regulação dos mercados, bem como alterações das políticas monetária e
+cambial. Tais eventos poderão impactar de maneira adversa o valor das Cotas.
+(xv) Ausência de garantia. As aplicações realizadas na Classe não contam
+com garantia do Cedente, do ADMINISTRADOR, do GESTOR, do
+CUSTODIANTE ou da Classe Garantidor de Créditos – FGC, de modo que é
+possível a perda total do capital investido pelos Cotistas ou mesmo a
+necessidade de os Cotistas realizarem aportes adicionais de recursos para a
+cobertura de eventuais prejuízos.
+(xvi) Riscos Relacionados ao Investimento nos Fundos Alvo e Direitos
+Creditórios Não Padronizados: Em função do foco predominante de
+investimento em Fundos Alvo, que por sua vez focará em Direitos Creditórios
+Não-Padronizados, a classe estará sujeita aos fatores de risco descritos nos
+regulamentos de cada um dos Fundos Alvo, os quais poderão afetar
+negativamente a rentabilidade dos Cotistas;
+(xvii) Riscos Relacionados à possibilidade de deterioração dos Direitos
+Creditórios: Os Direitos Creditórios adquiridos pelos Fundos Alvo estão sujeitos
+aos mais variados processos de deterioração, por qualquer motivo, não
+havendo no âmbito dos Fundos Alvo ou de seus prestadores de serviço
+qualquer obrigação de recomposição dos Direitos Creditórios e/ou reforço das
+garantias relacionadas aos direitos creditórios, situação em que a Classe e os
+Cotistas poderão sofrer perdas.
+15.2 A Classe também poderá estar sujeito a outros riscos advindos de motivos alheios ou
+exógenos ao controle do ADMINISTRADOR, tais como moratória, inadimplemento de
+pagamentos, mudança nas regras aplicáveis aos Direitos Creditórios e Ativos
+Financeiros de Liquidez, alteração na política monetária, alteração da política fiscal
+BTG Pactual
+37
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 46]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+aplicável à Classe, os quais poderão causar prejuízos para a Classe e para os
+Cotistas.
+BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DISTRIBUIDORA DE TÍTULOS E
+VALORES MOBILIÁRIOS
+BTG Pactual
+38
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 47]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+GLOSSÁRIO PARA O ANEXO I
+“ADMINISTRADOR”: BTG Pactual Serviços Financeiros S.A. Distribuidora de Títulos e
+Valores Mobiliários, instituição com sede no Município do Rio de Janeiro, Estado do Rio de
+Janeiro, à Praia de Botafogo, nº 501, 5º andar – parte, inscrita no CNPJ sob o nº
+59.281.253/0001-23, autorizada a funcionar pelo BACEN e autorizada pela CVM para a
+atividade de administração de carteiras de valores mobiliários, de acordo com o Ato
+Declaratório nº 8.695, de 20 de março de 2006, ou seu sucessor a qualquer título;
+“Agente Escriturador”: O ADMINISTRADOR, o qual se encontra devidamente habilitado
+pela CVM para prestar os serviços de escrituração das Cotas, ou seu sucessor a qualquer
+título;
+“Amortização”: significa cada uma das amortizações de Cotas realizadas conforme disposto
+no item 6.15 deste Anexo I
+“Anexos”: tem o significado atribuído no Art. 3, inciso IV, da Resolução CVM 175, Parte
+Geral;
+“Assembleia de Cotistas”: significa a Assembleia Geral de Cotistas ou a Assembleia
+Especial de Cotistas, realizadas nos termos do CAPÍTULO 4 da Parte Geral ou do Capítulo
+109 do Anexo I, ambos deste Regulamento;
+“Assembleia Especial de Cotistas”: significa a assembleia de Cotistas para a qual serão
+convocados apenas cotistas de uma Classe, conforme aplicável;
+“Assembleia Geral de Cotistas”: significa a assembleia de Cotistas para a qual serão
+convocados todos os Cotistas;
+“Ativos Financeiros de Liquidez”: significam (a) moeda corrente nacional; (b) títulos
+públicos federais; (c) ativos financeiros de renda fixa de emissão ou coobrigação de
+instituições financeiras; (d) operações compromissadas, desde que lastreadas nos títulos
+mencionados nas alíneas (b) e (c) acima; e (e) cotas de classes que invistam exclusivamente
+nos ativos das alíneas (b) e (c) acima, incluindo cotas de fundos de investimento
+classificados como “Fundos de Investimento Renda Fixa Referenciados” (conforme
+definidos na regulamentação aplicável) que sejam administrados por instituição autorizada
+pela CVM, incluindo fundos geridos e/ou administrados pelo ADMINISTRADOR, pelo
+CUSTODIANTE e/ou pelo GESTOR;
+“Auditor Independente”: É a empresa de auditoria independente contratada pelo
+ADMINISTRADOR, nos termos deste Regulamento, ou seu sucessor a qualquer título,
+encarregada da revisão das demonstrações financeiras, das contas do FUNDO ou da
+BTG Pactual
+39
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 48]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+Classe, conforme aplicável, e da análise de sua situação e da atuação do
+ADMINISTRADOR;
+“B3”: é a B3 S.A. – Brasil, Bolsa, Balcão, sociedade com sede na cidade de São Paulo,
+Estado de São Paulo, na Praça Antônio Prado, nº 48, 7º andar, inscrita no CNPJ sob o nº
+09.346.601/0001-25;
+“BACEN”: o Banco Central do Brasil;
+“Capital Autorizado”: tem o significado constante no quadro preambular do item 1.2 do
+Anexo da Classe.
+“Capital Integralizado”: o somatório de todos os valores integralizados relativos às Cotas;
+“Carteira”: a carteira de investimentos da Classe, formada por Direitos Creditórios e Ativos
+Financeiros de Liquidez;
+“CDI”: as taxas médias diárias dos DI - Depósitos Interfinanceiros de um dia, over extra
+grupo, expressas na forma percentual ao ano, base 252 (duzentos e cinquenta e dois) Dias
+Úteis, calculadas e divulgadas pela B3, no informativo diário disponível em sua página na
+internet (www.b3.com.br);
+“Classe”: é a classe única de cotas do FUNDO;
+“CNPJ”: Cadastro Nacional da Pessoa Jurídica;
+“Código Civil”: a Lei nº 10.406, de 10 de janeiro de 2002, conforme alterada;
+“Código de Processo Civil”: a Lei nº 13.105, de 16 de março de 2015, conforme alterada;
+"Conta da Classe": a conta corrente de titularidade da Classe utilizada para todas as
+movimentações de recursos pela Classe, inclusive para pagamento das Obrigações da
+Classe;
+“Contratos de Cessão”: os contratos de cessão de créditos ou de compra e venda de Cotas
+dos Fundos Alvo que serão celebrados entre a Classe cada um dos Cedentes, nas hipóteses
+em que os Direitos Creditórios forem adquiridos por meio da cessão de créditos ou de
+compra e venda de cotas;
+“Cotas”: as cotas de emissão da Classe as quais possuem as mesmas características e
+conferem a seus titulares iguais direitos e obrigações, nos termos deste Regulamento;
+“Cotas de Fundos Alvo”: são os Direitos Creditórios representados por cotas de emissão
+de Fundos Alvo, as quais, por sua natureza, são considerados valores mobiliários;
+BTG Pactual
+40
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 49]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+“Cotistas Dissidentes”: os Cotistas dissidentes da decisão assemblear pela interrupção dos
+procedimentos de liquidação antecipada do FUNDO ou da Classe, conforme aplicável, que
+solicitem o resgate de suas respectivas Cotas, nos termos do item 11.3.1 deste Anexo I;
+“Cotista Inadimplente”: tem o significado atribuído no item 6.9 do Anexo I deste
+Regulamento;
+“Cotistas”: os titulares das Cotas, sendo que a condição de Cotista caracteriza-se pela
+abertura, pelo Agente Escriturador, de conta de depósito em nome do Cotista;
+“Critérios de Elegibilidade”: os critérios de elegibilidade descritos no Capítulo 5 deste
+Anexo I;
+“CUSTODIANTE”: o Banco BTG Pactual S.A., instituição financeira, com sede na Cidade
+e Estado do Rio de Janeiro, localizada à Praia de Botafogo, nº 501, 5º andar (parte), Torre
+Corcovado, Botafogo, CEP 22250-040, Brasil, e inscrita no CNPJ sob o nº 30.306.294/0001-
+45, o qual se encontra devidamente habilitado pela CVM para prestar os serviços de custódia
+qualificada dos Direitos Creditórios e demais ativos do Fundo, por meio do Ato Declaratório
+nº 7.204, de 25 de abril de 2003;
+“CVM”: a Comissão de Valores Mobiliários;
+“Data da 1ª Integralização”: significa a data da 1ª integralização das Cotas em que os
+recursos são efetivamente colocados à disposição da Classe pelos Cotistas;
+“Data de Amortização”: cada data em que houver pagamento de Amortização
+Extraordinária e/ou Amortização Programada das Cotas, conforme o disposto neste
+Regulamento e nos cronogramas de Amortização Programada previstos em cada um dos
+Suplementos, conforme aplicável;
+“Data de Aquisição”: é cada uma das datas em que a Classe subscrever ou adquirir um
+Direito Creditório;
+“Devedores”: os devedores dos Direitos Creditórios investidos ou a serem investidos pelos
+Fundos Alvo, incluindo dos Direitos Creditórios Não-Padronizados, incluindo, sem se limitar
+a, a União Federal, Estados, Municípios, pessoas jurídicas de direito público ou privado, e
+pessoas físicas;
+“Dia Útil”: é qualquer dia exceto: (i) sábados, domingos ou feriados nacionais, no Estado ou
+na Cidade de São Paulo; e (ii) aqueles sem expediente na B3;
+“Direitos Creditórios Não-Padronizados”: Direitos Creditórios que resultem de ações
+judiciais ou procedimentos arbitrais em curso, constituam seu objeto de litígio, incluindo
+notadamente, mas não se limitando a, precatórios federais, estaduais e municipais;
+BTG Pactual
+41
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 50]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+excetuados os Direitos Creditórios representados por precatórios federais que atendam ao
+Art. 2º, §1º, do Anexo Normativo II da Resolução CVM 175;
+“Direitos Creditórios”: (i) quando referindo-se aos ativos detidos diretamente pelo Fundo,
+as Cotas de Fundos Alvo, assim consideradas por equiparação, nos termos do Art. 2º, inciso
+XII, alínea “d”, do Anexo Normativo II da Resolução CVM 175; e (ii) quando referindo-se aos
+ativos direta ou indiretamente detidos pelos Fundos Alvo, direitos creditórios de modo geral,
+incluindo decorrentes de ação judicial em face da União Federal, Estados ou Munícipios ou
+particulares, precatórios federais, estaduais ou municipais, direitos e títulos representativos
+de crédito, valores mobiliários representativos de crédito, certificados de recebíveis e outros
+valores mobiliários representativos de operações de securitização lastreados nos direitos
+creditórios acima descritos, e por equiparação cotas de fundos de investimento em direitos
+creditórios, incluindo notadamente, mas não se limitando a, Direitos Creditórios Não-
+Padronizados
+“Encargos”: os encargos do FUNDO ou da Classe, conforme aplicável, previstos no
+CAPÍTULO 3 da Parte Geral e no Capítulo 3 do Anexo I, ambos deste Regulamento;
+“Eventos de Liquidação”: os eventos de liquidação descritos no item 11.2 deste Anexo I;
+“FUNDO”: significa o CUMARI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS
+RESPONSABILIDADE LIMITADA;
+“Fundos Alvo”: as classes de fundos de investimento em direitos creditórios constituídas,
+nos termos da Resolução CVM 175, e/ou os fundos de investimento em direitos creditórios
+e fundos de investimento em cotas de fundos de investimento em direitos creditórios,
+constituídos, conforme o caso, nos termos da Instrução CVM 356 e/ou da Instrução CVM
+444, incluindo, sem limitar-se a, Fundos Alvo que façam uso das dispensas, previstas na
+regulamentação aplicável, próprias para os fundos de investimento ou classes de fundos de
+investimento destinadas apenas a investidores qualificados ou profissionais, e/ou quando
+caracterizado interesse único e indissociável;
+“Fundos21”: é o Fundos21 – Módulo de fundos, ambiente de negociação secundária de
+cotas de fundos de investimento, administrado e operacionalizado pela B3;
+“GESTOR”: Radix Portfolio Gestão de Investimentos Ltda., com sede na Cidade de São
+Paulo e Estado de São Paulo, localizado à Rua Cardeal Arcoverde 2365, Conjunto 71,
+Pinheiros, inscrito inscrita no CNPJ sob o nº 28.381.802/0001-08, devidamente autorizado à
+prestação dos serviços de administração de carteira de títulos e valores mobiliários por meio
+do Ato Declaratório nº 18.419, expedido pela CVM em 9 de fevereiro de 2021;
+“IGP-M”: o Índice Geral de Preços – Mercado, divulgado pela Fundação Getúlio Vargas;
+BTG Pactual
+42
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 51]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+“Instrução CVM 356”: Instrução nº 356 da CVM, de 17 de dezembro de 2001, conforme
+alterada;
+“Instrução CVM 444”: Instrução nº 444 da CVM, de 8 de dezembro de 2006, conforme
+alterada;
+“Instrução CVM 489”: Instrução nº 489 da CVM, de 14 de janeiro de 2011, conforme
+alterada;
+“Investidores Profissionais”: os investidores considerados profissionais, nos termos do Art.
+11 da Resolução CVM 30;
+“MDA”: é o Módulo de Distribuição de Ativos, ambiente de distribuição primária de títulos e
+valores mobiliários, administrado e operacionalizado pela B3;
+“Obrigações”: são todas as obrigações do FUNDO ou da Classe previstas neste
+Regulamento, na legislação e na regulamentação aplicáveis, incluindo, mas não se limitando
+a, o pagamento dos Encargos, das Amortizações e do resgate das Cotas e as obrigações
+decorrentes das operações do FUNDO ou da Classe e de condenações judiciais, se houver;
+“Oferta Privada”: é toda e qualquer distribuição pública de Cotas durante o Prazo de
+Duração do FUNDO não sujeita a regulamentação ofertas de valores mobiliários, dispensada
+de registro perante a CVM, nos termos da Resolução CVM 160 e demais regulações
+aplicáveis;
+“Oferta Pública Registrada”: é toda e qualquer distribuição pública de Cotas, não
+dispensada de registro, que venha a ser realizada durante o Prazo de Duração do FUNDO,
+nos termos da Resolução CVM 160, de forma direta e/ou por meio do mecanismo de
+distribuição por conta e ordem, conforme previstos na regulamentação em vigor,
+intermediadas por instituições integrantes do sistema de distribuição de valores mobiliários;
+“Patrimônio Líquido”: a soma algébrica do caixa disponível com o valor dos Direitos
+Creditórios e Ativos Financeiros de Liquidez de titularidade da Classe e eventuais valores a
+receber, subtraídas as exigibilidades referentes aos Encargos e as provisões realizadas pelo
+ADMINISTRADOR, nos termos deste Anexo I e da regulamentação aplicável;
+“Política de Investimentos”: as regras de aplicação dos recursos da Classe em Direitos
+Creditórios, conforme previstas neste Anexo, as quais foram incialmente estabelecidas pelo
+GESTOR, nos termos do Art. 33, §1º, da Resolução CVM 175, Anexo Normativo II, não
+obstante as eventuais alterações do Regulamento por deliberação da Assembleia Geral e/ou
+por ato do ADMINISTRADOR, nos termos do Art. 52, inciso I, da Resolução CVM 175;
+BTG Pactual
+43
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+
+[PAGINA 52]
+Regulamento
+CUMARI FUNDO DE INVESTIMENTO EM DIREITOS
+CREDITÓRIOS RESPONSABILIDADE LIMITADA
+“Prazo de Duração”: conforme aplicável, é o prazo de duração do FUNDO que, para fins de
+esclarecimento, é indeterminado, ou o prazo de duração da Classe, conforme o Capítulo I
+deste Anexo I;
+“Prestadores de Serviços Essenciais”: Significa o ADMINISTRADOR e o GESTOR;
+“Regulamento”: significa este regulamento do FUNDO, incluindo sua Parte Geral, eventuais
+Anexos, Apêndices, Suplementos e demais documentos que o integrem;
+“Reserva de Caixa”: Tem o significado constante no item 3.2 do Anexo I;
+“Reserva de Despesas”: é a parcela do Patrimônio Líquido a ser retida e destinada
+exclusivamente para pagamento dos Encargos, nos termos do item 7.1(ii) deste Anexo I, e
+mantida exclusivamente em Ativos Financeiros de Liquidez;
+“Resolução CVM 160”: Resolução CVM nº 160, de 13 de julho de 2022, conforme alterada;
+“Resolução CVM 175”: Resolução CVM nº 175, de 23 de dezembro de 2022, conforme
+alterada;
+“Resolução CVM 30”: Resolução CVM nº 30, de 11 de maio de 2021, conforme alterada;
+“SELIC”: Sistema Especial de Liquidação e Custódia;
+“Semestre Civil”: os períodos compreendidos entre: (a) o 1º (primeiro) Dia Útil do mês de
+janeiro, inclusive, e o último Dia Útil do mês de junho, inclusive; e (b) o 1º (primeiro) Dia Útil
+do mês de julho, inclusive, e o último Dia Útil do mês de dezembro, inclusive;
+“Taxa de Administração”: a taxa mensal que é devida ao ADMINISTRADOR, nos termos
+do item 13.1 deste Anexo I;
+“Taxa de Gestão”: a taxa mensal que é devida ao GESTOR, nos termos do item 0 deste
+Anexo I;
+“Taxa Máxima de Custódia”: a remuneração paga pela Classe ao CUSTODIANTE pela
+prestação dos serviços de custódia, nos termos do item 13.5;
+“Termo de Adesão”: documento elaborado nos termos do Art. 29 da Resolução CVM 175,
+por meio do qual o Cotista adere a este Regulamento e que deve ser firmado quando de seu
+ingresso no FUNDO, declarando, inclusive, sem se limitar a, ter pleno conhecimento dos
+riscos envolvidos na operação, inclusive da possibilidade de perda total do capital investido,
+e da ausência de classificação de risco das Cotas subscritas;
+“Valor Unitário”: o valor individual das Cotas, calculado segundo a periodicidade estipulado
+no respectivo Anexo, para efeito da definição de seu valor de integralização, amortização
+e/ou resgate.
+BTG Pactual
+44
+SAC: 0800 772 28 27 - Ouvidoria: 0800 722 00 48 - btgpactual.com
+

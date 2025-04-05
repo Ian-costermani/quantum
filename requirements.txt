@@ -1,0 +1,6 @@
+json
+os
+pathlib
+pdfplumber
+re
+typing

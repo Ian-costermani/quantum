@@ -1,0 +1,36 @@
+{
+  "regulamento": {
+    "pagina_inicio": 1,
+    "pagina_fim": 1,
+    "titulo_parte": "REGULAMENTO DO LOGÍSTICA BR I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE ILIMITADA – LONGO PRAZO CNPJ/MF Nº 54.246.795/0001-41"
+  },
+  "anexos": [
+    {
+      "pagina_inicio": 2,
+      "pagina_fim": 2,
+      "titulo_parte": "ANEXO I ........................................................................................................................................................ 22"
+    },
+    {
+      "pagina_inicio": 22,
+      "pagina_fim": 37,
+      "titulo_parte": "ANEXO I"
+    }
+  ],
+  "apendices": [
+    {
+      "pagina_inicio": 3,
+      "pagina_fim": 21,
+      "titulo_parte": "APÊNDICE DAS COTAS SENIORES ................................................................................................ 38"
+    },
+    {
+      "pagina_inicio": 38,
+      "pagina_fim": 42,
+      "titulo_parte": "APÊNDICE DAS COTAS SENIORES DA CLASSE ÚNICA DO LOGÍSTICA BR I -"
+    },
+    {
+      "pagina_inicio": 43,
+      "pagina_fim": 46,
+      "titulo_parte": "APÊNDICE DAS COTAS SUBORDINADAS DA CLASSE ÚNICA DO"
+    }
+  ]
+}

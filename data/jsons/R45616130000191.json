@@ -1,0 +1,31 @@
+{
+  "regulamento": {
+    "pagina_inicio": 1,
+    "pagina_fim": 1,
+    "titulo_parte": "EDANBANK CAPITAL FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS CREDITÓRIOS"
+  },
+  "anexos": [
+    {
+      "pagina_inicio": 2,
+      "pagina_fim": 21,
+      "titulo_parte": "ANEXO I ........................................................................................................................................... 22"
+    },
+    {
+      "pagina_inicio": 22,
+      "pagina_fim": 39,
+      "titulo_parte": "ANEXO I"
+    }
+  ],
+  "apendices": [
+    {
+      "pagina_inicio": 40,
+      "pagina_fim": 45,
+      "titulo_parte": "APÊNDICE DAS COTAS SENIORES"
+    },
+    {
+      "pagina_inicio": 46,
+      "pagina_fim": 50,
+      "titulo_parte": "APÊNDICE DAS COTAS SUBORDINADAS DA CLASSE ÚNICA DO"
+    }
+  ]
+}

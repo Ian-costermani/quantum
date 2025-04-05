@@ -1,0 +1,30 @@
+{
+  "regulamento": {
+    "pagina_inicio": 1,
+    "pagina_fim": 2,
+    "titulo_parte": "BLACK FUNDO DE INVESTIMENTO MULTIMERCADO CRÉDITO PRIVADO INVESTIMENTO NO EXTERIOR LONGO PRAZO"
+  },
+  "anexos": [
+    {
+      "pagina_inicio": 3,
+      "pagina_fim": 4,
+      "titulo_parte": "ANEXO II"
+    },
+    {
+      "pagina_inicio": 5,
+      "pagina_fim": 20,
+      "titulo_parte": "ANEXO I – DEFINIÇÕES ............................................................................................................................................................................... 21"
+    },
+    {
+      "pagina_inicio": 21,
+      "pagina_fim": 23,
+      "titulo_parte": "ANEXO I – DEFINIÇÕES"
+    },
+    {
+      "pagina_inicio": 24,
+      "pagina_fim": 78,
+      "titulo_parte": "ANEXO II – CLASSE A DO BLACK I FUNDO DE INVESTIMENTO EM DIREITOS"
+    }
+  ],
+  "apendices": []
+}

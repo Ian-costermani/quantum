@@ -1,0 +1,590 @@
+[PAGINA 1]
+INSTRUMENTO PARTICULAR DE DELIBERAÇÃO CONJUNTA DE CONSTITUIÇÃO DO
+RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO
+Por este instrumento particular (“Instrumento de Deliberação Conjunta”), as partes abaixo
+nomeadas e devidamente qualificadas, a saber BTG PACTUAL SERVIÇOS FINANCEIROS S.A.
+DTVM, instituição financeira com sede na Cidade e Estado do Rio de Janeiro, na Praia de
+Botafogo, 501, 5º andar, (parte), Torre Corcovado, Botafogo, inscrita no Cadastro Nacional de
+Pessoas Jurídicas do Ministério da Fazenda (“CNPJ/MF”) sob nº 59.281.253/0001-23,
+devidamente credenciada pela Comissão de Valores Mobiliários (“CVM”) para operar como
+administrador de carteira de títulos e valores mobiliários, nos termos do Ato Declaratório CVM nº
+8.695, de 20 de março de 2006, aqui representado nos termos do seu estatuto, doravante
+denominado (“Administradora”), mediante o consentimento formalizado em plataforma eletrônica
+da Administradora pela BTG PACTUAL WM GESTÃO DE RECURSOS LTDA., sociedade
+limitada, com sede na Cidade de São Paulo e Estado de São Paulo, na Avenida Brigadeiro Faria
+Lima, 3.477, 14º andar, Itaim Bibi, CEP 04538-133, inscrito no CNPJ sob o nº 60.451.242/0001-
+23, autorizado à prestação dos serviços de administração de carteira de títulos e valores
+mobiliários de acordo com o Ato Declaratório nº 7.065, de 12 de dezembro de 2002 (“Gestora”),
+atuando, Administradora e Gestora, na qualidade de prestadores de serviço essenciais
+responsáveis, respectivamente pela administração fiduciária e pela gestão de carteira
+(“Prestadores de Serviços Essenciais”), RESOLVEM:
+(i) Constituir um Fundo de Investimento Financeiro, tipificado, nos termos da legislação
+aplicável, como “Classe de Investimento em Cotas de Fundos de Investimento
+Multimercado”, sob a forma de condomínio aberto, nos termos do Anexo I da Resolução
+da CVM nº 175, de 23 de dezembro de 2022 (“Resolução CVM 175”), denominado RPA
+CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO, bem como sua classe única de cotas, denominada CLASSE ÚNICA
+DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS
+DE INVESTIMENTO MULTIMERCADO LONGO PRAZO - CRÉDITO PRIVADO
+(“Fundo” e “Classe Única”);
+(ii) Aprovar o regulamento do Fundo e o anexo da Classe Única, que seguem consolidados
+na forma de anexo ao presente Instrumento Particular de Deliberação Conjunta de
+Constituição (“Regulamento”);
+(iii) Designar o Sr. GUSTAVO COTTA PIERSANTI, brasileiro, administrador, portador da
+carteira de identidade n. 020.424.005-5, e inscrito no CPF sob o n.º 016.697.087-56, com
+endereço na Cidade de São Paulo, Estado de São Paulo, na Avenida Brigadeiro Faria
+Lima, n.º 3.477, 12º andar, como diretor da Administradora responsável pelas operações
+Internal Use Only
+
+[PAGINA 2]
+do Fundo, para responder civil e criminalmente pela gestão, supervisão e
+acompanhamento do Fundo, bem como pela prestação de informações relativas ao
+Fundo, no âmbito das atribuições da ADMINISTRADORA;
+(iv) Designar o Sr. RAFAEL DE ALMEIDA MAZZER, brasileiro, casado, engenheiro,
+portador da carteira de identidade n. 25.230.888-8, e inscrito no CPF sob o
+n.º 299.468.348-20, com endereço na Cidade e Estado de São Paulo, na Avenida
+Brigadeiro Faria Lima, 3.477, 14º andar - parte, como diretor da Gestora responsável
+pelas operações do Fundo, para responder civil e criminalmente pela gestão, supervisão
+e acompanhamento do Fundo, no âmbito das suas atribuições como diretor responsável
+pela Gestão do Fundo;
+Em atenção ao Art.10, II da Resolução CVM 175, os Prestadores de Serviços Essenciais
+declaram que o Regulamento do Fundo está plenamente aderente à legislação vigente.
+Fica desde já estabelecido, na forma da regulamentação aplicável que o Fundo e a Classe
+Única terão seu número de CNPJ atribuído pela Comissão de Valores Mobiliários quando de
+seu registro na página mundial de computadores da mesma. O número estará disponível na
+ficha de cadastro do Fundo e da Classe Única disponível ao público no sistema SGF da CVM.
+Estando assim firmado este Instrumento Particular de Deliberação Conjunta de Constituição,
+vai o presente assinado em 1 (uma) via.
+Rio de Janeiro, 16 de julho de 2024.
+BTG PACTUAL SERVIÇOS FINANCEIROS S.A. DTVM
+Administradora
+Internal Use Only
+
+[PAGINA 3]
+Regulamento
+RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO
+CAPÍTULO 1 – FUNDO
+1.1 RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO (“FUNDO”), regido pela Lei nº 10.406, de 10 de janeiro de 2002, conforme alterada
+(Código Civil), e pela parte geral e o Anexo Normativo I da Resolução nº 175, de 23 de dezembro de
+2022, conforme alterada, da Comissão de Valores Mobiliários (respectivamente, “CVM” e “Resolução
+175”), terá como principais características:
+Classe de Cotas Classe única.
+Prazo de Duração Indeterminado.
+BTG Pactual Serviços Financeiros S.A. DTVM, instituição financeira, com
+sede na Cidade e Estado do Rio de Janeiro, na Praia de Botafogo, nº 501, 5º
+ADMINISTRADOR andar (parte), Torre Corcovado, Botafogo, CEP 22250-040, inscrita no CNPJ sob
+o nº 59.281.253/0001-23 e credenciada como administradora de carteira, de
+acordo com o Ato Declaratório CVM nº 8.695, de 20 de março de 2006
+(“ADMINISTRADOR”, ou “Prestador de Serviço Essencial”).
+BTG Pactual WM Gestão de Recursos Ltda., sociedade limitada, com
+sede na Cidade de São Paulo e Estado de São Paulo, na Avenida
+Brigadeiro Faria Lima, 3.477, 14º andar, Itaim Bibi, CEP 04538-133, inscrito
+GESTOR no CNPJ sob o nº 60.451.242/0001-23, autorizado à prestação dos serviços
+de administração de carteira de títulos e valores mobiliários de acordo com
+o Ato Declaratório nº 7.065, de 12 de dezembro de 2002 (“GESTOR” ou
+“Prestador de Serviço Essencial” e, quando referido conjuntamente com o
+ADMINISTRADOR, os “Prestadores de Serviços Essenciais”).
+Foro Aplicável Foro da Cidade de São Paulo, Estado de São Paulo.
+Encerramento do
+Exercício Social Último dia útil do mês de dezembro de cada ano.
+Denominação da Classe Anexo
+Cotas de Classe Única Anexo I
+1.2 O Anexo de cada classe de cotas, conforme aplicável, dispõe, sem prejuízo de outros requisitos e
+informações previstos na regulamentação, sobre as respectivas: (i) características gerais, incluindo a
+indicação dos demais prestadores de serviços; (ii) responsabilidade dos cotistas e regime de
+insolvência; (iii) aplicação e resgate; (iv) assembleia especial de cotistas e demais procedimentos
+aplicáveis às manifestações de vontade dos cotistas; (v) remuneração; (vi) política de investimento e
+composição e diversificação da carteira; e (vii) fatores de risco.
+CAPÍTULO 2 – RESPONSABILIDADE DOS PRESTADORES DE SERVIÇOS ESSENCIAIS
+2.1 Os Prestadores de Serviços Essenciais e demais prestadores de serviços do FUNDO respondem
+perante a CVM, nas suas respectivas esferas de atuação, por seus próprios atos e omissões contrários
+à lei, ao regulamento do FUNDO ou à regulamentação vigente, sem prejuízo do exercício do dever de
+fiscalizar, nas hipóteses previstas na regulamentação aplicável.
+2.1.1 Não obstante as atribuições previstas neste regulamento e na regulamentação aplicável, cabe
+ao ADMINISTRADOR praticar os atos necessários à administração do FUNDO, o que inclui,
+mas não se limita à contratação, em nome do FUNDO ou de classe de cotas, dos seguintes
+serviços: (a) tesouraria, controle e processamento dos ativos; (b) escrituração das cotas; (c)
+auditoria independente; (d) custódia; e, eventualmente, (e) outros serviços em benefício do
+FUNDO ou da classe de cotas.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 1 de 5
+
+[PAGINA 4]
+Regulamento
+RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO
+2.1.2 Não obstante as atribuições previstas neste regulamento e na regulamentação aplicável, cabe
+ao GESTOR praticar os atos necessários à gestão da carteira de ativos do FUNDO, o que inclui
+mas não se limita à contratação, em nome do FUNDO ou da classe de cotas, dos seguintes
+serviços: (a) intermediação de operações para carteira de ativos; (b) distribuição de cotas; (c)
+consultoria de investimentos; (d) classificação de risco por agência de classificação de risco de
+crédito; (e) formador de mercado de classe fechada; (f) cogestão da carteira de ativos; e,
+eventualmente, (g) outros serviços em benefício do FUNDO ou da classe de cotas.
+2.1.3 Caso o prestador de serviço contratado pelos Prestadores de Serviços Essenciais não seja um
+participante de mercado regulado pela CVM, ou o serviço prestado ao FUNDO não se encontre
+dentro da esfera de atuação da CVM, os Prestadores de Serviços Essenciais serão
+responsáveis apenas pela fiscalização de tal serviço. As atribuições e a responsabilidade pela
+prestação deste tipo de serviço perante o FUNDO e seus cotistas continuarão a exclusivo cargo
+do respectivo prestador de serviço ora contratado.
+2.2 Os Prestadores de Serviços Essenciais respondem, perante os cotistas, em suas respectivas esferas
+de atuação, por eventuais prejuízos causados em virtude de condutas contrárias a este regulamento
+ou à regulamentação aplicável, comprovados em sentença judicial ou arbitral transitada em julgado.
+2.2.1 Os Prestadores de Serviços Essenciais não serão responsabilizados por prejuízos, danos ou
+perdas, inclusive de rentabilidade, que o FUNDO venha a sofrer em virtude da realização de
+suas operações.
+2.3 Não há solidariedade entre os prestadores de serviços do FUNDO, incluindo os Prestadores de
+Serviços Essenciais, e a contratação de outros prestadores de serviços não altera o regime de
+responsabilidade dos Prestadores de Serviços Essenciais e demais prestadores de serviço perante os
+cotistas, o FUNDO ou a CVM.
+2.4 Os investimentos no FUNDO não são garantidos pelo ADMINISTRADOR, pelo GESTOR, por qualquer
+mecanismo de seguro ou pelo Fundo Garantidor de Crédito – FGC.
+CAPÍTULO 3 – ENCARGOS E RATEIO DE DESPESAS E CONTINGÊNCIAS DO FUNDO
+3.1 O FUNDO terá encargos que lhe poderão ser debitados diretamente, nos termos da Resolução 175, e
+quaisquer despesas que não constituam encargos correm por conta do Prestador de Serviço Essencial
+que a tiver contratado.
+CAPÍTULO 4 – ASSEMBLEIA GERAL DE COTISTAS
+4.1 A assembleia geral de cotistas é responsável por deliberar sobre as matérias comuns à classe de cotas,
+na forma prevista na Resolução 175 e alterações posteriores.
+4.1.1 A convocação ocorrerá, no mínimo, com 10 (dez) dias de antecedência da data da realização
+da assembleia, exclusivamente por meio eletrônico.
+4.1.2 A instalação ocorrerá com a presença de qualquer número de cotistas.
+4.1.3 A presença da totalidade dos cotistas suprirá eventual ausência de convocação.
+4.1.4 Serão utilizados quaisquer meios ou canais, conforme especificados no respectivo aviso de
+convocação, para a coleta das manifestações dos cotistas.
+4.1.5 A cada cotista cabe uma quantidade de votos representativa de sua participação na classe de
+cotas.
+4.1.6 O quórum para aprovação é de maioria simples dos votos dos presentes, independentemente
+da matéria.
+4.1.7 As deliberações relativas exclusivamente às demonstrações contábeis que não contiverem
+opinião modificada podem ser consideradas automaticamente aprovadas caso a assembleia
+correspondente não seja instalada em virtude do não comparecimento de quaisquer cotistas.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 2 de 5
+
+[PAGINA 5]
+Regulamento
+RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO
+4.2 As deliberações privativas de assembleia de cotistas poderão ser adotadas em consulta formal, por
+meio eletrônico, dirigido pelo ADMINISTRADOR a cada cotista, para resposta no prazo mínimo de 10
+(dez) dias corridos contado da consulta. O quórum de deliberação da consulta formal é de maioria
+simples, independentemente da matéria.
+4.3 Este regulamento pode ser alterado, independentemente da assembleia geral de cotistas, nos casos
+previstos na Resolução 175.
+CAPÍTULO 5 – TRIBUTAÇÃO
+5.1 O GESTOR, na definição da composição da carteira do FUNDO, buscará perseguir o tratamento
+tributário de longo prazo segundo classificação definida para fundos de investimento pela
+regulamentação vigente.
+De acordo com a legislação vigente, as operações da carteira do
+FUNDO são isentas do Imposto sobre a Renda (“IR”) e estão sujeitas
+Operações da carteira:
+ao Imposto sobre Operações Financeiras, na modalidade TVM
+(“IOF/TVM”), à alíquota zero.
+Tributação na fonte dos rendimentos auferidos pelos cotistas:
+I. Imposto de Renda na Fonte (“IRF”):
+Os rendimentos auferidos pelos cotistas serão tributados pelo IRF no último dia útil dos meses de
+maio e novembro no caso de cobrança semestral (“Come-Cotas”) e no resgate das cotas, conforme
+as seguintes alíquotas regressivas em função do prazo de aplicação:
+Período da aplicação: Alíquotas de Longo Prazo
+Até 180 dias 22,5%
+De 181 a 360 dias 20,0%
+De 361 a 720 dias 17,5%
+Acima de 720 dias 15,0%
+Come-Cotas 15,0%
+NÃO HÁ GARANTIA DE QUE ESTE FUNDO TERÁ O TRATAMENTO TRIBUTÁRIO PARA
+FUNDOS DE LONGO PRAZO quando a composição da carteira de títulos tenha prazo médio igual
+ou superior a 365 (trezentos e sessenta e cinco) dias.
+Caso, por razões estratégicas e/ou operacionais decorrentes da busca do cumprimento da política
+de investimento, a carteira do FUNDO for classificada como de Curto Prazo, como tal entendendo-
+se aquela cuja composição de títulos tenha prazo médio igual ou inferior a 365 (trezentos e
+sessenta e cinco) dias, o IRF será cobrado às seguintes alíquotas:
+Período da aplicação: Alíquotas de Curto Prazo
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 3 de 5
+
+[PAGINA 6]
+Regulamento
+RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO
+MULTIMERCADO
+Até 180 dias 22,5%
+Acima de 180 dias 20,0%
+Come-Cotas 20,0%
+A cobrança do imposto será realizada pela retenção de parte do valor
+resgatado ou, no caso da cobrança de come-cotas, por meio da redução
+da quantidade de cotas detidas pelo cotista.
+Cobrança do IRF:
+Por ocasião de cada resgate de cotas, será apurada e aplicada alíquota
+complementar de IRF entre aquela utilizada na modalidade "come-
+cotas" e aquela aplicável segundo o período de aplicação.
+II. IOF/TVM:
+Resgates e alienações ocorridos em prazo inferior a 30 (trinta) dias da data de aplicação na classe
+de cotas sofrerão tributação pelo IOF/TVM, conforme tabela decrescente em função do prazo. A
+partir do 30º (trigésimo) dia de aplicação não há incidência de IOF/TVM. Esse imposto é de 1% (um
+por cento) ao dia, sobre o valor do resgate, limitado ao rendimento da aplicação em função do prazo
+de acordo com uma tabela regressiva. Ele começa limitado a 96% (noventa e seis por cento) do
+rendimento para resgates no 1º (primeiro) dia útil subsequente ao da aplicação e chega a zero para
+resgates a partir do 30º (trigésimo) dia da data da aplicação.
+CAPÍTULO 6 – DIVULGAÇÃO DE INFORMAÇÕES E SERVIÇO DE ATENDIMENTO AO COTISTA
+6.1 Os Prestadores de Serviços Essenciais disponibilizarão em suas páginas na rede mundial de
+computadores ou encaminharão de forma eletrônica as informações de envio obrigatório previstas na
+regulamentação aplicável.
+6.2 O ADMINISTRADOR mantém serviço de atendimento ao cotista, responsável pelo esclarecimento de
+dúvidas e pelo recebimento de reclamações, que pode ser acessado nos meios abaixo:
+Website: www.btgpactual.com
+SAC: 0800 772 2827
+Ouvidoria: 0800 722 0048
+* * *
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 4 de 5
+
+[PAGINA 7]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE
+FUNDOS DE INVESTIMENTO MULTIMERCADO - CRÉDITO PRIVADO
+ANEXO I
+CLASSE ÚNICA DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE
+FUNDOS DE INVESTIMENTO MULTIMERCADO LONGO PRAZO - CRÉDITO PRIVADO
+CAPÍTULO 1 – CARACTERÍSTICAS GERAIS
+1.1 As principais características da classe de cotas do FUNDO estão descritas abaixo:
+Regime de Classes As cotas do FUNDO são de classe única.
+Tipo de Condomínio Aberto.
+Prazo de Duração Indeterminado.
+Categoria Fundo de investimento financeiro.
+Classe de Investimento em Cotas de Fundos de Investimento
+Tipo
+Multimercado.
+O objetivo da classe é obter ganhos de capital mediante operações nos
+mercados de juros, câmbio, ações, commodities e dívida, utilizando-se dos
+instrumentos disponíveis tanto nos mercados à vista quanto nos mercados
+de derivativos. A Classe poderá se utilizar, entre outros, de mecanismos de
+hedge, operações de arbitragem e alavancagem para alcançar seus
+objetivos. A exposição do da Classe dependerá, entre outros fatores, da
+Objetivo
+liquidez e volatilidade dos mercados em que estiver atuando.
+O objetivo da classe de cotas não representa, sob qualquer hipótese,
+garantia do FUNDO ou de seus Prestadores de Serviços Essenciais
+quanto à segurança, rentabilidade e liquidez dos títulos componentes de
+sua carteira.
+Público-Alvo Investidor qualificado.
+Banco BTG Pactual S.A., instituição financeira, com sede na Cidade e
+Estado do Rio de Janeiro, na Praia de Botafogo, nº 501, 5º andar (parte),
+Custódia e Tesouraria
+Torre Corcovado, Botafogo, CEP 22250-040, inscrita no CNPJ sob o nº
+30.306.294/0001-45 e credenciado como custodiante, de acordo com o
+Ato Declaratório nº 7.204, de 25 de abril de 2003 (“CUSTODIANTE”).
+Controladoria e Escrituração ADMINISTRADOR.
+As cotas não poderão ser admitidas à negociação em bolsa de valores ou
+Negociação
+entidade de balcão organizado.
+As cotas não podem ser objeto de cessão ou transferência, salvo pelas
+Transferência
+hipóteses previstas na Resolução 175 e alterações posteriores.
+As cotas terão o seu valor calculado diariamente.
+Cálculo do Valor da Cota
+O valor da cota do dia é resultante da divisão do valor do patrimônio
+líquido pelo número de cotas, apurados, ambos, no encerramento do dia.
+Em feriados de âmbito nacional, a classe de cotas não possui cota, não
+Feriados
+recebe aplicações e nem realiza resgates, sendo certo que estas datas
+não serão consideradas dias úteis para fins de contagem de prazo de
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 1 de 7
+
+[PAGINA 8]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE
+FUNDOS DE INVESTIMENTO MULTIMERCADO - CRÉDITO PRIVADO
+conversão de cotas e pagamento de resgates. Nos feriados estaduais e
+municipais a classe de cotas possui cota, recebe aplicações e realiza
+resgates.
+A classe de cotas incorporará ao seu patrimônio líquido os juros sobre
+Distribuição de Proventos
+capital próprio ou outros rendimentos porventura advindos de ativos que
+integrem a sua carteira.
+Para a integralização e resgate, serão utilizados ativos financeiros,
+devendo ser analisados e aprovados para aporte/resgate pelos
+Utilização de Ativos Financeiros Prestadores de Serviços Essenciais, débito e crédito em conta corrente
+na Aplicação e Resgate ou qualquer outro sistema de liquidação que venha a ser criado,
+legalmente reconhecido e admitido pelos Prestadores de Serviços
+Essenciais.
+O GESTOR, em relação a esta classe de cotas, adota política de exercício
+Adoção de Política de Voto
+de direito de voto, disponível em sua página na rede mundial de
+computadores.
+CAPÍTULO 2 – RESPONSABILIDADE DOS COTISTAS E REGIME DE INSOLVÊNCIA
+2.1 A responsabilidade do cotista não está limitada ao valor por ele detido, de modo que os cotistas
+respondem por eventual patrimônio líquido negativo da classe de cotas, sem prejuízo da
+responsabilidade do ADMINISTRADOR e do GESTOR em caso de inobservância da política de
+investimento ou de seus deveres, nos termos deste regulamento e da regulamentação aplicável.
+2.2 Os cotistas estão cientes da ausência de limitação de responsabilidade, pelo que assinarão no ato de
+aquisição de suas cotas “Termo de Ciência e Assunção de Responsabilidade Ilimitada”.
+2.3 Eventuais prejuízos decorrentes dos investimentos realizados pelo FUNDO serão rateados entre os
+cotistas, na proporção de suas cotas, sendo certo que, as aplicações realizadas pelos cotistas no
+FUNDO não contam com garantia do ADMINISTRADOR, do GESTOR ou de qualquer instituição
+pertencente ao mesmo conglomerado financeiro.
+CAPÍTULO 3 – DA EMISSÃO, APLICAÇÃO E RESGATE DE COTAS
+3.1 Os termos e condições para aplicação e resgate observarão o disposto abaixo e na regulamentação
+aplicável:
+Valor da Cota para Aplicação D+1 Útil
+Carência Para Resgate As cotas da classe podem ser resgatadas a qualquer tempo com
+rendimento.
+Conversão: D+90 Corrido a partir da solicitação (“Data da Conversão”).
+Resgate
+Pagamento: D+2 Útil da Data da Conversão.
+Os valores mínimos e máximos de aplicação e os valores mínimos de
+Valores Mínimos e Máximos
+resgate e de manutenção de saldo das aplicações na classe, obedecerão
+para Aplicação e Resgate
+aos valores que estarão disponíveis para consulta no site do
+ADMINISTRADOR.
+3.2 A classe poderá realizar resgates compulsórios de cotas, desde que as condições sejam definidas e
+aprovadas em assembleia geral de cotistas. O referido resgate ocorrerá de forma equânime, simultânea
+e proporcional entre todos os cotistas e não terá incidência de cobrança de taxa de saída.
+3.3 Caso, após o atendimento da solicitação de resgate na Data da Conversão, a quantidade residual de
+cotas resultar em montante inferior ao valor mínimo de manutenção na classe, as cotas serão
+automaticamente resgatadas em sua totalidade.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 2 de 7
+
+[PAGINA 9]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE
+FUNDOS DE INVESTIMENTO MULTIMERCADO - CRÉDITO PRIVADO
+3.4 A assembleia especial de cotistas poderá deliberar, a qualquer tempo, sobre a liquidação antecipada
+da classe de cotas, bem como sobre a forma de pagamento dos valores devidos aos cotistas,
+observado que caso a liquidação antecipada seja aprovada, o ADMINISTRADOR deverá promover a
+divisão do patrimônio da classe entre os cotistas desta classe de cotas, na proporção de suas cotas,
+no prazo máximo de 30 (trinta) dias, a contar da data de realização da referida assembleia.
+3.5 O GESTOR e/ou o ADMINISTRADOR podem, a seu exclusivo critério, declarar o fechamento da classe
+de cotas para a realização de resgates no caso de fechamento dos mercados e em casos excepcionais
+de iliquidez dos ativos componentes da carteira da classe de cotas, inclusive em decorrência de pedidos
+de resgates incompatíveis com a liquidez existente, ou que possam implicar alteração do tratamento
+tributário do FUNDO ou dos cotistas, aplicando-se, em tal situação, o disposto na regulamentação
+aplicável.
+3.6 Alternativamente à convocação de assembleia especial de cotistas para deliberar sobre determinadas
+possibilidades, em caso de fechamento da classe de cotas para a realização de resgates, nos termos
+da regulamentação aplicável, o GESTOR poderá, a seu critério, e sob sua responsabilidade, cindir do
+patrimônio da classe de cotas os ativos excepcionalmente ilíquidos, para sua utilização na
+integralização de cotas de uma nova classe fechada ou de uma nova subclasse fechada já existente,
+observadas as disposições da regulamentação aplicável.
+CAPÍTULO 4 – ASSEMBLEIA ESPECIAL DE COTISTAS E DEMAIS PROCEDIMENTOS
+APLICÁVEIS ÀS MANIFESTAÇÕES DAS VONTADES DOS COTISTAS
+4.1 A assembleia especial de cotistas desta classe, se aplicável, é responsável por deliberar sobre as
+matérias específicas da referida classe de cotas, na forma da Resolução 175 e alterações posteriores.
+4.1.1 A convocação ocorrerá, no mínimo, com 10 (dez) dias de antecedência da data da realização
+da assembleia, exclusivamente por meio eletrônico.
+4.1.2 A instalação ocorrerá com a presença de qualquer número de cotistas.
+4.1.3 A presença da totalidade dos cotistas suprirá eventual ausência de convocação.
+4.1.4 Serão utilizados quaisquer meios ou canais, conforme especificados no respectivo aviso de
+convocação, para a coleta das manifestações dos cotistas.
+4.1.5 A cada cotista cabe uma quantidade de votos representativa de sua participação na classe de
+cotas.
+4.1.6 O quórum para aprovação é de maioria simples dos votos dos presentes, independentemente
+da matéria.
+4.1.7 As deliberações relativas, exclusivamente, às demonstrações contábeis que não contiverem
+opinião modificada podem ser consideradas automaticamente aprovadas caso a assembleia
+correspondente não seja instalada em virtude do não comparecimento de quaisquer cotistas.
+4.2 As deliberações privativas de assembleia de cotistas poderão ser adotadas em consulta formal, por
+meio eletrônico, dirigido pelo ADMINISTRADOR a cada cotista, para resposta no prazo mínimo de 10
+(dez) dias corridos contado da consulta. O quórum de deliberação da consulta formal é de maioria
+simples, independentemente da matéria
+4.3 Este Anexo pode ser alterado, independentemente da assembleia especial de cotistas, nos casos
+previstos na Resolução 175.
+CAPÍTULO 5 – REMUNERAÇÃO
+5.1 As seguintes remunerações serão devidas pela classe de cotas para remunerar os seus prestadores
+de serviços (base 252 dias):
+Taxa Base de cálculo e percentual
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 3 de 7
+
+[PAGINA 10]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE
+FUNDOS DE INVESTIMENTO MULTIMERCADO - CRÉDITO PRIVADO
+Taxa de Administração e Gestão 1,00% (um por cento) ao ano, apropriada diariamente e paga
+mensalmente, incidente sobre o patrimônio líquido da classe,
+podendo ser acrescida da taxa de administração dos fundos de
+investimento ou fundos de investimento em cotas de fundo de
+investimento em que a classe invista, atingindo, contudo, no máximo,
+o percentual anual de 3,00% (três por cento).
+Remuneração mínima mensal: R$ 6.500,00 (seis mil e quinhentos
+reais), podendo ser corrigida anualmente, em janeiro de cada ano,
+pelo IGP-M, a critério do ADMINISTRADOR ("Mínimo Mensal”).
+O Mínimo Mensal será excepcionalmente equivalente a R$ 3.250,00
+(três mil e duzentos e cinquenta reais) durante os primeiros 6 (seis)
+meses de funcionamento da classe, contados da data da primeira
+integralização de cotas.
+Taxa Máxima de Custódia 0,00% (zero por cento) ao ano, incidente sobre o patrimônio líquido
+da classe.
+Taxa de Performance Não aplicável.
+Taxa de Ingresso Não há.
+Taxa de Saída Não há
+5.2 A descrição completa da Taxa de Administração e Gestão aplicável ao FUNDO e sua respectiva
+segregação podem ser encontradas no link: https://www.btgpactual.com/asset-
+management/administracao-fiduciaria
+CAPÍTULO 6 – POLÍTICA DE INVESTIMENTO E COMPOSIÇÃO E DIVERSIFICAÇÃO DA
+CARTEIRA
+6.1 A classe de investimento em cotas aplicará, no mínimo, 95% (noventa e cinco por cento) de seu
+patrimônio líquido em cotas de fundos de investimento financeiro, podendo aplicar a totalidade de seu
+patrimônio líquido em ativos financeiros de um mesmo emissor, observado o disposto neste Anexo e na
+regulamentação aplicável, e poderá investir indiretamente em ativos financeiros no exterior, na hipótese
+de as classes investidas adquirirem ativos de tal natureza.
+6.1.1 Não obstante os limites abaixo, a eventual parcela remanescente de 5% (cinco por cento) do
+patrimônio líquido da classe de investimento em cotas poderá ser aplicada nos ativos
+financeiros elencados pela Resolução 175, observados os limites regulamentares de
+concentração por emissor e modalidade de ativo financeiro nela dispostos.
+6.2 A política de investimento e limites para composição e diversificação da carteira da classe de investimento
+em cotas seguem dispostos nas tabelas a seguir:
+6.2.1 Limites de Concentração Máxima
+PERCENTUAL PERCENTUAL
+INDIVIDUAL (em CONJUNTO (em
+EMISSOR relação ao patrimônio relação ao patrimônio
+líquido da classe de líquido da classe de
+cotas) cotas)
+a) Fundos de Investimento Sem Limites Sem Limites
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 4 de 7
+
+[PAGINA 11]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE
+FUNDOS DE INVESTIMENTO MULTIMERCADO - CRÉDITO PRIVADO
+b) Ativos financeiros de emissão do GESTOR e
+Até 20%
+companhias integrantes de seu grupo econômico
+c) Ações de emissão do GESTOR e de companhias
+integrantes de seu grupo econômico, contanto
+Até 20%
+Até 20%
+que integrem índice IBOVESPA
+d) Ações de emissão do GESTOR e de companhias
+Vedado
+integrantes de seu grupo econômico
+e) Cotas de fundos de investimento administrados
+Até 100% Até 100%
+pelo GESTOR ou partes relacionadas
+6.2.2 Limites de Investimento em Classes de Cotas
+PERCENTUAL PERCENTUAL EM
+ATIVO
+INDIVIDUAL CONJUNTO
+a) Cotas de fundos de investimento financeiro
+Sem Limites Sem Limites
+destinados ao público em geral
+b) Cotas de fundos de investimento financeiro
+destinados exclusivamente a investidores Sem Limites Sem Limites
+qualificados
+c) Cotas de fundos de investimento financeiro
+destinados exclusivamente a investidores
+Até 10%
+profissionais, administrados pelo
+ADMINISTRADOR
+d) Cotas de fundos de investimento em direitos
+Até 40%
+creditórios – FIDC
+e) Cotas de fundos de investimento imobiliário - Até 40%
+Até 40%
+FII
+f) Cotas de fundos de investimento em direitos
+creditórios cuja política de investimentos
+admita a aplicação em direitos creditórios não- Até 10%
+padronizados, conforme definidos na
+Resolução 175
+g) Cotas de fundos de investimento em
+participações – FIP, classificados como Até 30%
+“entidade de investimento”
+h) Cotas de fundos de investimento nas cadeias
+Até 30% Até 30%
+produtivas agroindustriais – FIAGRO
+i) Cotas de FIAGRO cujas políticas de
+investimento admitam a aquisição de direitos Até 10%
+creditórios não-padronizados
+j) Cotas de fundos de investimento em índices -
+Sem Limites Sem Limites
+ETF
+6.3 É vedado direta ou indiretamente a aplicação pela classe nos ativos listados abaixo:
+6.3.1 Ativos Financeiros Vedados
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 5 de 7
+
+[PAGINA 12]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE
+FUNDOS DE INVESTIMENTO MULTIMERCADO - CRÉDITO PRIVADO
+PERCENTUAL PERCENTUAL EM
+ATIVO
+INDIVIDUAL CONJUNTO
+a) Ativos, perfeitamente fungíveis de uma única
+emissão de valores mobiliários, desde que
+essa aplicação em específico constitua a
+Vedado Vedado
+política de investimento da classe e os ativos
+tenham sido emitidas por companhias abertas
+e objeto de oferta pública
+b) Títulos e contratos de investimento coletivo Vedado Vedado
+c) Criptoativos Vedado Vedado
+d) Valores mobiliários emitidos por meio de
+plataformas eletrônicas de investimento
+participativo, desde que sejam objeto de Vedado Vedado
+escrituração realizada por escriturador
+autorizado pela CVM
+e) CBIO e créditos de carbono Vedado Vedado
+6.4 A classe de cotas e classe investida respeitarão cumulativamente ainda os seguintes limites:
+Características Adicionais Aplicáveis à Carteira
+PERCENTUAL (em relação ao patrimônio líquido
+da classe de cotas) OU LIMITAÇÃO
+a) OPERAÇÕES EM MERCADO DE
+SEM LIMITES PRÉ-ESTABELECIDOS
+DERIVATIVOS
+b) ATIVOS FINANCEIROS CLASSIFICADOS
+PODERÁ MAIS DE 50%
+COMO CRÉDITO PRIVADO
+c) ATIVOS FINANCEIROS NEGOCIADOS NO
+ATÉ 40%
+EXTERIOR
+d) OPERAÇÕES QUE GEREM
+SIM
+ALAVANCAGEM AO FUNDO
+e) MARGEM ATÉ 70%
+f) Emprestar ativos financeiros Até 100%
+g) Tomar ativos financeiros em empréstimo Até 100%
+6.5 A classe de cotas poderá, a critério do GESTOR, contratar quaisquer operações onde figurem como
+contraparte direta ou indiretamente o ADMINISTRADOR, o GESTOR ou as suas empresas
+controladoras, controladas, coligadas e/ou subsidiárias sob controle comum, bem como quaisquer
+carteiras, fundos de investimento e/ou clubes de investimento administrados pelo ADMINISTRADOR,
+GESTOR, ou pelas demais pessoas acima referidas.
+CAPÍTULO 7 – FATORES DE RISCO E POLÍTICA DE ADMINISTRAÇÃO DE RISCOS
+7.1 A carteira da classe de cotas está sujeita às flutuações de preços e/ou cotações do mercado, conforme
+o caso, aos riscos de crédito e liquidez e às variações de preços e cotações inerentes aos seus ativos
+financeiros, o que pode acarretar perda patrimonial à classe de cotas e aos cotistas.
+7.2 Os fatores de risco ora descritos levam em consideração a carteira da classe de cotas, bem como a
+carteira de eventuais fundos investidos, e podem ser consultados no link do website descrito adiante.
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 6 de 7
+
+[PAGINA 13]
+Anexo I ao Regulamento
+CLASSE ÚNICA DE COTAS DO RPA CRÉDITO FUNDO DE INVESTIMENTO EM COTAS DE
+FUNDOS DE INVESTIMENTO MULTIMERCADO - CRÉDITO PRIVADO
+7.3 O GESTOR e o ADMINISTRADOR podem utilizar métricas para aferir o nível de exposição da classe
+de cotas aos riscos, conforme mencionados no link do website descrito adiante.
+7.3.1 Os métodos utilizados para o gerenciamento dos riscos a que a classe de cotas se encontra
+sujeita não constituem garantia contra eventuais perdas patrimoniais que possam ser incorridas
+pela classe de cotas.
+7.4 Dentre os fatores de risco a que a classe de cotas está sujeita, incluem-se, sem limitação:
+Risco de Mercado, Risco Relacionado a Fatores Macroeconômicos e à Política Governamental,
+Risco Regulatório e Judicial, Risco de Concentração, Risco Decorrente de Investimento em
+Fundos Estruturados, Dependência do GESTOR, Risco de Crédito, Risco de Liquidez, Risco de
+Mercado Externo, Risco Proveniente do Uso de Derivativos, Risco Proveniente da Alavancagem
+da Classe, Risco de Patrimônio Negativo, Risco Decorrente de Investimento em Fundos
+Estruturados.
+Outros Riscos: Não há garantia de que a classe de cotas seja capaz de gerar retornos para os cotistas.
+Não há garantia de que os cotistas receberão qualquer distribuição da classe de cotas.
+Consequentemente, investimentos na classe de cotas somente devem ser realizados por investidores
+que possam lidar com a possibilidade de perda da totalidade dos recursos investidos.
+* * *
+BTG Pactual
+SAC: 0800 772 2827 | Ouvidoria: 0800 722 0048 | btgpactual.com 7 de 7
+
