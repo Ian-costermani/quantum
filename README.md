@@ -41,13 +41,23 @@ Antes de executar o projeto, certifique-se de ter o Python instalado em seu ambi
 
 A seguir, detalhamos as possíveis estratégias utilizadas para cada etapa do projeto:
 
+----
+
 #### 3.1. Etapa 1: Separação do Documento e Extração de Títulos
 
 Foram adotadsas 2 estrategias para lidar com a extracao de texto dos documentos. Tendo em vista que os PDFs variam em sua estrutura e formatação, uma vez que dados textuais vindos de diferentes fontes não necessariamente seguem o mesmo padrão, foram testadas duas abordagens para verificar a extração correta do conteúdo. Como não foi encontrada uma solução única que funcionasse para todos os documentos, seguimos testando com as abordagens buscando fucnionar para determinado grupo de documentos:
 
 estrategia 1: utilizando a pdfplumber, extraindo o texto de cada página, e verificando se no início do texto extraído continha uma string contendo "regulamento", "anexo" ou "apêndice". Caso não fosse encontrado, seria informado que não foram encontradas as partes esperadas do documento. Essa estratégia claramente apresenta limitações, devido à precária verificação de título da parte para o respectivo regulamento, anexo ou apêndice. Entretanto, buscou-se utilizar essa estratégia para os documentos de forma a ter dados para passar para a próxima etapa, mesmo que de forma limitada, tendo em vista que apresentou resultados satisfatórios para as paginas inicias e finais. Assim, foi passada para a próxima etapa um dicionário contendo informações de cada parte encontrada para o documento, com o título e as páginas inicial e final. Além disso, foi passada tambem uma lista com o texto extraído de cada página.
 
-estrategia 2: utilizando a biblioteca pymupdf4llm, foram extraídos os textos do documento em formato markdown, buscando encontrar o título de cada parte do documento utilizando o uso de negrito e maiusculo (verificando strings que continham "REGULAMENTO", "ANEXO" ou "APÊNDICE"). Essa estratégia, no entanto, apresentava uma limitação para encontrar a página respectiva de cada parte ao qual estava associado o texto.
+estrategia 2: Para esta etapa, utilizou-se um Jupyter Notebook com a biblioteca `pdfplumber` para realizar a extração de texto dos arquivos PDF. A estratégia adotada seguiu as seguintes etapas:
+
+- **Extração do texto página por página:** Cada página do PDF foi convertida em texto usando o `pdfplumber`, preservando a numeração explícita das páginas para garantir fácil rastreabilidade.
+
+- **Identificação Automática de Segmentos:** Foram aplicadas expressões regulares e análise do texto extraído para identificar automaticamente as seções principais do documento ("REGULAMENTO", "ANEXO" e "APÊNDICE"). Os títulos das seções foram reconhecidos por padrões específicos como letras maiúsculas e presença das palavras-chave "ANEXO" ou "APÊNDICE".
+
+- **Delimitação das Páginas:** Com base nos títulos identificados, o algoritmo determinou automaticamente as páginas inicial e final de cada segmento (regulamento, anexos, apêndices).
+
+- **Saída estruturada:** A saída desta etapa é estruturada em formato JSON, contendo o título identificado para cada parte, bem como o intervalo de páginas correspondente. Essa estrutura permitiu uma análise simplificada e eficiente nas etapas subsequentes do projeto.
 
 
 *   **Separação do Documento:**
@@ -65,11 +75,22 @@ estrategia 2: utilizando a biblioteca pymupdf4llm, foram extraídos os textos do
     *   Para identificar os principais assuntos/tópicos, podem ter sido utilizadas técnicas de Processamento de Linguagem Natural (PLN).
     *   Uma estratégia pode envolver a tokenização do texto de cada parte, a remoção de stopwords (palavras comuns sem muito significado) e a contagem da frequência das palavras restantes. Os termos mais frequentes poderiam ser considerados como tópicos principais [6].
     *   Modelos de Machine Learning para análise de texto, como a identificação de entidades nomeadas ou a aplicação de algoritmos de agrupamento (clustering) de palavras, também poderiam ter sido utilizados (embora não explicitamente listados em `requirements.txt`, outras ferramentas são permitidas [3]).
-    *   A API do GPT (com a chave fornecida) [3] poderia ser utilizada para resumir o conteúdo de cada seção e extrair os principais tópicos. Instruções específicas seriam fornecidas à API para identificar os 5 principais assuntos.
-*   **Seleção dos Top 5:**
-    *   A seleção dos 5 principais tópicos pode ser baseada na frequência dos termos ou na relevância identificada por modelos de PLN ou pela API do GPT.
+    *   A seleção dos 5 principais tópicos pode ser baseada na frequência dos termos ou na relevância identificada por modelos de PLN.
 *   **Formato de Saída:**
     *   A saída desta etapa é novamente um JSON, estendendo a estrutura da Etapa 1 para incluir uma lista dos 5 principais tópicos identificados para cada parte do documento [7-9].
+    ---
+    #### Etapa 2: Identificação de Assuntos/Tópicos (Estratégia 1)
+
+    Nesta etapa, o conteúdo textual extraído e segmentado na Etapa 1 foi analisado utilizando técnicas de Processamento de Linguagem Natural (PLN):
+
+    - **Tokenização e TF-IDF:** Para identificar as palavras mais relevantes em cada segmento, utilizou-se a técnica TF-IDF (`TfidfVectorizer`) com a remoção de stopwords em português, obtidas através do pacote `nltk`.
+
+    - **Redução de Dimensionalidade:** Com a aplicação de `TruncatedSVD`, foi possível reduzir a dimensionalidade dos dados textuais, destacando assim os tópicos mais relevantes para cada parte do documento.
+
+    - **Seleção dos tópicos principais:** Para cada segmento (regulamento, anexos, apêndices), foram extraídas automaticamente as 5 palavras mais significativas que representam os principais tópicos ou assuntos tratados na parte analisada.
+
+    - **Saída estruturada:** O resultado dessa análise foi incorporado ao JSON produzido na Etapa 1, formando uma saída final estruturada, que incluiu a identificação dos tópicos mais relevantes para cada parte do documento, facilitando a etapa seguinte de leitura de campos específicos. **Entretanto, a saída não está 100% correta, visto que a segmentação de cada parte é feita com base na presença de um título, em maíusculo, onde nem sempre é o caso nesses documentos. 
+
 
 #### 3.3. Etapa 3: Leitura de Campos Específicos
 
