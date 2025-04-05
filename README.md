@@ -62,30 +62,32 @@ estrategia 2: Para esta etapa, utilizou-se um Jupyter Notebook com a biblioteca 
 
 
 *   **Separação do Documento:**
-    *   Utilizamos a biblioteca `pdfplumber` como ferramenta para leitura e manipulação de arquivos PDF. A estratégia pode envolver a análise da estrutura do PDF (por exemplo, através da identificação de quebras de página ou de padrões visuais) para delimitar as diferentes partes do documento: o regulamento principal, os anexos e os apêndices [4].
+    *   Utilizamos a biblioteca `pdfplumber` como ferramenta para leitura e manipulação de arquivos PDF. A estratégia pode envolver a análise da estrutura do PDF (por exemplo, através da identificação de quebras de página ou de padrões visuais) para delimitar as diferentes partes do documento: o regulamento principal, os anexos e os apêndices.
     *   Outra abordagem pode ser a busca por palavras-chave ou seções específicas (por exemplo, "ANEXO", "APÊNDICE") para identificar o início de cada parte.
 *   **Extração de Títulos:**
-    *   Após a separação das partes, a estratégia para extrair o título pode envolver a leitura do texto no início de cada seção. Poderiam ser utilizados padrões (como texto em tamanho de fonte maior, em negrito, ou centralizado) para identificar o título de cada parte [5].
-    *   Expressões regulares (usando a biblioteca `re` [2]) podem ser empregadas para buscar padrões textuais que indiquem títulos de seções.
+    *   Após a separação das partes, a estratégia para extrair o título pode envolver a leitura do texto no início de cada seção. Poderiam ser utilizados padrões (como texto em tamanho de fonte maior, em negrito, ou centralizado) para identificar o título de cada parte.
+    *   Expressões regulares (usando a biblioteca `re`) podem ser empregadas para buscar padrões textuais que indiquem títulos de seções.
 *   **Formato de Saída:**
-    *   A biblioteca `json` [2] é utilizada para estruturar a saída dos dados no formato JSON esperado, contendo as páginas de início e fim e o título de cada regulamento, anexo e apêndice [6].
+    *   A biblioteca `json` é utilizada para estruturar a saída dos dados no formato JSON esperado, contendo as páginas de início e fim e o título de cada regulamento, anexo e apêndice.
 
 #### 3.2. Etapa 2: Identificação de Assuntos/Tópicos
 
 *   **Análise de Conteúdo:**
-    *   Para identificar os principais assuntos/tópicos, podem ter sido utilizadas técnicas de Processamento de Linguagem Natural (PLN).
-    *   Uma estratégia pode envolver a tokenização do texto de cada parte, a remoção de stopwords (palavras comuns sem muito significado) e a contagem da frequência das palavras restantes. Os termos mais frequentes poderiam ser considerados como tópicos principais [6].
-    *   Modelos de Machine Learning para análise de texto, como a identificação de entidades nomeadas ou a aplicação de algoritmos de agrupamento (clustering) de palavras, também poderiam ter sido utilizados (embora não explicitamente listados em `requirements.txt`, outras ferramentas são permitidas [3]).
+    *   Para identificar os principais assuntos/tópicos, podem ter sido utilizadas técnicas de NLP.
+    *   Uma estratégia pode envolver a tokenização do texto de cada parte, a remoção de stopwords (palavras comuns sem muito significado) e a contagem da frequência das palavras restantes. Os termos mais frequentes poderiam ser considerados como tópicos principais.
+    *   Modelos de Machine Learning para análise de texto, como a identificação de entidades nomeadas ou a aplicação de algoritmos de agrupamento (clustering) de palavras, também poderiam ter sido utilizados (embora não explicitamente listados em `requirements.txt`, outras ferramentas são permitidas).
     *   A seleção dos 5 principais tópicos pode ser baseada na frequência dos termos ou na relevância identificada por modelos de PLN.
 *   **Formato de Saída:**
-    *   A saída desta etapa é novamente um JSON, estendendo a estrutura da Etapa 1 para incluir uma lista dos 5 principais tópicos identificados para cada parte do documento [7-9].
+    *   A saída desta etapa é novamente um JSON, estendendo a estrutura da Etapa 1 para incluir uma lista dos 5 principais tópicos identificados para cada parte do documento.
     ---
     #### Etapa 2: Identificação de Assuntos/Tópicos (Estratégia 1)
 
-    Nesta etapa, o conteúdo textual extraído e segmentado na Etapa 1 foi analisado utilizando técnicas de Processamento de Linguagem Natural (PLN):
+    Nesta etapa, o conteúdo textual extraído e segmentado na Etapa 1 foi analisado utilizando técnicas de NLP:
 
     - **Tokenização e TF-IDF:** Para identificar as palavras mais relevantes em cada segmento, utilizou-se a técnica TF-IDF (`TfidfVectorizer`) com a remoção de stopwords em português, obtidas através do pacote `nltk`.
-
+      
+    - **Latent Dirichlet Allocation:** Identificar tópicos e palavras relevantes de cada trecho é uma estratégia. Para o teste foi utilizada a biblioteca gensim.
+ 
     - **Redução de Dimensionalidade:** Com a aplicação de `TruncatedSVD`, foi possível reduzir a dimensionalidade dos dados textuais, destacando assim os tópicos mais relevantes para cada parte do documento.
 
     - **Seleção dos tópicos principais:** Para cada segmento (regulamento, anexos, apêndices), foram extraídas automaticamente as 5 palavras mais significativas que representam os principais tópicos ou assuntos tratados na parte analisada.
